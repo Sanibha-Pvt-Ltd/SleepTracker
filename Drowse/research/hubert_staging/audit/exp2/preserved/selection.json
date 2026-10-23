@@ -1,0 +1,38 @@
+{
+ "context": {
+  "run": "context-02-L12-mean-lr0.001",
+  "val_macro_f1": 0.473641951101882,
+  "hparams": {
+   "context_past": 4,
+   "context_future": 4,
+   "batch_size": 16,
+   "max_epochs": 15,
+   "patience": 4,
+   "lr": 0.001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "hidden": 128,
+   "pool": "mean",
+   "layer": 12,
+   "class_weighting": "balanced"
+  }
+ },
+ "pool": {
+  "run": "pool-01-L6-attention-lr0.001",
+  "val_macro_f1": 0.4474018793566973,
+  "hparams": {
+   "context_past": 4,
+   "context_future": 4,
+   "batch_size": 16,
+   "max_epochs": 15,
+   "patience": 4,
+   "lr": 0.001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "hidden": 128,
+   "pool": "attention",
+   "layer": 6,
+   "class_weighting": "balanced"
+  }
+ }
+}

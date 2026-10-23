@@ -1,0 +1,34 @@
+{
+ "data/raw/mirror/APNEA_EDF": {
+  "exists": true,
+  "files": 153
+ },
+ "data/raw/mirror/APNEA_RML": {
+  "exists": true,
+  "files": 287
+ },
+ "data/work/audio16k": {
+  "exists": true,
+  "files": 23
+ },
+ "data/work/features": {
+  "exists": true,
+  "files": 92
+ },
+ "data/work/epochs": {
+  "exists": true,
+  "files": 46
+ },
+ "data/work/manifest": {
+  "exists": true,
+  "files": 3
+ },
+ "runs/exp2": {
+  "exists": true,
+  "files": 30
+ },
+ "runs/pilot": {
+  "exists": true,
+  "files": 30
+ }
+}

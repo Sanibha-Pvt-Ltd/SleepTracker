@@ -1,0 +1,4691 @@
+{
+ "context": {
+  "class_weights": {
+   "awake": 3.7376453488372094,
+   "light": 0.3229716151720673,
+   "deep": 3.275796178343949,
+   "rem": 3.0217391304347827
+  },
+  "train_class_counts": {
+   "awake": 688,
+   "light": 7962,
+   "deep": 785,
+   "rem": 851
+  }
+ },
+ "pool": {
+  "class_weights": {
+   "awake": 3.7376453488372094,
+   "light": 0.3229716151720673,
+   "deep": 3.275796178343949,
+   "rem": 3.0217391304347827
+  },
+  "train_class_counts": {
+   "awake": 688,
+   "light": 7962,
+   "deep": 785,
+   "rem": 851
+  }
+ },
+ "independent_reproduction_of_reported_confusions": {
+  "context/val": {
+   "identical_to_reported_confusion": true,
+   "n": 2839
+  },
+  "context/test": {
+   "identical_to_reported_confusion": true,
+   "n": 3149
+  },
+  "pool/val": {
+   "identical_to_reported_confusion": true,
+   "n": 2839
+  },
+  "pool/test": {
+   "identical_to_reported_confusion": true,
+   "n": 3149
+  }
+ },
+ "per_participant": {
+  "context/val": {
+   "P1069": {
+    "sessions": [
+     "00001059-100507"
+    ],
+    "epochs": 452,
+    "true_counts": {
+     "awake": 58,
+     "light": 394,
+     "deep": 0,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 48,
+     "light": 376,
+     "deep": 0,
+     "rem": 28
+    },
+    "confusion_true_by_pred": [
+     [
+      35,
+      23,
+      0,
+      0
+     ],
+     [
+      13,
+      353,
+      0,
+      28
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7291666666666666,
+      "recall": 0.603448275862069,
+      "f1": 0.6603773584905661,
+      "support": 58
+     },
+     "light": {
+      "precision": 0.9388297872340425,
+      "recall": 0.8959390862944162,
+      "f1": 0.9168831168831167,
+      "support": 394
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": 5.0,
+     "deep": 0.0,
+     "rem": 14.0
+    },
+    "abs_error_min": {
+     "tst": 5.0,
+     "deep": 0.0,
+     "rem": 14.0
+    },
+    "accuracy": 0.8584070796460177
+   },
+   "P1554": {
+    "sessions": [
+     "00001547-100507"
+    ],
+    "epochs": 698,
+    "true_counts": {
+     "awake": 11,
+     "light": 568,
+     "deep": 78,
+     "rem": 41
+    },
+    "pred_counts": {
+     "awake": 47,
+     "light": 642,
+     "deep": 0,
+     "rem": 9
+    },
+    "confusion_true_by_pred": [
+     [
+      6,
+      5,
+      0,
+      0
+     ],
+     [
+      36,
+      523,
+      0,
+      9
+     ],
+     [
+      1,
+      77,
+      0,
+      0
+     ],
+     [
+      4,
+      37,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.1276595744680851,
+      "recall": 0.5454545454545454,
+      "f1": 0.2068965517241379,
+      "support": 11
+     },
+     "light": {
+      "precision": 0.8146417445482866,
+      "recall": 0.920774647887324,
+      "f1": 0.8644628099173555,
+      "support": 568
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 78
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 41
+     }
+    },
+    "signed_error_min": {
+     "tst": -18.0,
+     "deep": -39.0,
+     "rem": -16.0
+    },
+    "abs_error_min": {
+     "tst": 18.0,
+     "deep": 39.0,
+     "rem": 16.0
+    },
+    "accuracy": 0.7578796561604585
+   },
+   "P1586": {
+    "sessions": [
+     "00001577-100507"
+    ],
+    "epochs": 852,
+    "true_counts": {
+     "awake": 60,
+     "light": 631,
+     "deep": 72,
+     "rem": 89
+    },
+    "pred_counts": {
+     "awake": 78,
+     "light": 656,
+     "deep": 87,
+     "rem": 31
+    },
+    "confusion_true_by_pred": [
+     [
+      52,
+      7,
+      1,
+      0
+     ],
+     [
+      26,
+      551,
+      32,
+      22
+     ],
+     [
+      0,
+      18,
+      54,
+      0
+     ],
+     [
+      0,
+      80,
+      0,
+      9
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8666666666666667,
+      "f1": 0.7536231884057971,
+      "support": 60
+     },
+     "light": {
+      "precision": 0.8399390243902439,
+      "recall": 0.873217115689382,
+      "f1": 0.8562548562548563,
+      "support": 631
+     },
+     "deep": {
+      "precision": 0.6206896551724138,
+      "recall": 0.75,
+      "f1": 0.679245283018868,
+      "support": 72
+     },
+     "rem": {
+      "precision": 0.2903225806451613,
+      "recall": 0.10112359550561797,
+      "f1": 0.15000000000000002,
+      "support": 89
+     }
+    },
+    "signed_error_min": {
+     "tst": -9.0,
+     "deep": 7.5,
+     "rem": -29.0
+    },
+    "abs_error_min": {
+     "tst": 9.0,
+     "deep": 7.5,
+     "rem": 29.0
+    },
+    "accuracy": 0.7816901408450704
+   },
+   "P1621": {
+    "sessions": [
+     "00001611-100507"
+    ],
+    "epochs": 837,
+    "true_counts": {
+     "awake": 82,
+     "light": 513,
+     "deep": 155,
+     "rem": 87
+    },
+    "pred_counts": {
+     "awake": 32,
+     "light": 597,
+     "deep": 77,
+     "rem": 131
+    },
+    "confusion_true_by_pred": [
+     [
+      20,
+      51,
+      0,
+      11
+     ],
+     [
+      11,
+      389,
+      29,
+      84
+     ],
+     [
+      0,
+      80,
+      48,
+      27
+     ],
+     [
+      1,
+      77,
+      0,
+      9
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.625,
+      "recall": 0.24390243902439024,
+      "f1": 0.3508771929824561,
+      "support": 82
+     },
+     "light": {
+      "precision": 0.6515912897822446,
+      "recall": 0.7582846003898636,
+      "f1": 0.700900900900901,
+      "support": 513
+     },
+     "deep": {
+      "precision": 0.6233766233766234,
+      "recall": 0.3096774193548387,
+      "f1": 0.41379310344827586,
+      "support": 155
+     },
+     "rem": {
+      "precision": 0.06870229007633588,
+      "recall": 0.10344827586206896,
+      "f1": 0.08256880733944956,
+      "support": 87
+     }
+    },
+    "signed_error_min": {
+     "tst": 25.0,
+     "deep": -39.0,
+     "rem": 22.0
+    },
+    "abs_error_min": {
+     "tst": 25.0,
+     "deep": 39.0,
+     "rem": 22.0
+    },
+    "accuracy": 0.5567502986857825
+   }
+  },
+  "context/test": {
+   "P1515": {
+    "sessions": [
+     "00001506-100507"
+    ],
+    "epochs": 704,
+    "true_counts": {
+     "awake": 37,
+     "light": 644,
+     "deep": 0,
+     "rem": 23
+    },
+    "pred_counts": {
+     "awake": 86,
+     "light": 518,
+     "deep": 5,
+     "rem": 95
+    },
+    "confusion_true_by_pred": [
+     [
+      26,
+      8,
+      0,
+      3
+     ],
+     [
+      60,
+      489,
+      5,
+      90
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      21,
+      0,
+      2
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.3023255813953488,
+      "recall": 0.7027027027027027,
+      "f1": 0.4227642276422764,
+      "support": 37
+     },
+     "light": {
+      "precision": 0.944015444015444,
+      "recall": 0.7593167701863354,
+      "f1": 0.8416523235800344,
+      "support": 644
+     },
+     "deep": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.021052631578947368,
+      "recall": 0.08695652173913043,
+      "f1": 0.03389830508474576,
+      "support": 23
+     }
+    },
+    "signed_error_min": {
+     "tst": -24.5,
+     "deep": 2.5,
+     "rem": 36.0
+    },
+    "abs_error_min": {
+     "tst": 24.5,
+     "deep": 2.5,
+     "rem": 36.0
+    },
+    "accuracy": 0.734375
+   },
+   "P1617": {
+    "sessions": [
+     "00001607-100507"
+    ],
+    "epochs": 867,
+    "true_counts": {
+     "awake": 63,
+     "light": 498,
+     "deep": 170,
+     "rem": 136
+    },
+    "pred_counts": {
+     "awake": 53,
+     "light": 693,
+     "deep": 56,
+     "rem": 65
+    },
+    "confusion_true_by_pred": [
+     [
+      31,
+      32,
+      0,
+      0
+     ],
+     [
+      22,
+      434,
+      5,
+      37
+     ],
+     [
+      0,
+      91,
+      51,
+      28
+     ],
+     [
+      0,
+      136,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5849056603773585,
+      "recall": 0.49206349206349204,
+      "f1": 0.5344827586206896,
+      "support": 63
+     },
+     "light": {
+      "precision": 0.6262626262626263,
+      "recall": 0.8714859437751004,
+      "f1": 0.72879932829555,
+      "support": 498
+     },
+     "deep": {
+      "precision": 0.9107142857142857,
+      "recall": 0.3,
+      "f1": 0.45132743362831856,
+      "support": 170
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 136
+     }
+    },
+    "signed_error_min": {
+     "tst": 5.0,
+     "deep": -57.0,
+     "rem": -35.5
+    },
+    "abs_error_min": {
+     "tst": 5.0,
+     "deep": 57.0,
+     "rem": 35.5
+    },
+    "accuracy": 0.5951557093425606
+   },
+   "P1619": {
+    "sessions": [
+     "00001609-100507"
+    ],
+    "epochs": 847,
+    "true_counts": {
+     "awake": 113,
+     "light": 590,
+     "deep": 72,
+     "rem": 72
+    },
+    "pred_counts": {
+     "awake": 115,
+     "light": 540,
+     "deep": 0,
+     "rem": 192
+    },
+    "confusion_true_by_pred": [
+     [
+      87,
+      26,
+      0,
+      0
+     ],
+     [
+      25,
+      409,
+      0,
+      156
+     ],
+     [
+      0,
+      72,
+      0,
+      0
+     ],
+     [
+      3,
+      33,
+      0,
+      36
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7565217391304347,
+      "recall": 0.7699115044247787,
+      "f1": 0.763157894736842,
+      "support": 113
+     },
+     "light": {
+      "precision": 0.7574074074074074,
+      "recall": 0.6932203389830508,
+      "f1": 0.7238938053097346,
+      "support": 590
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 72
+     },
+     "rem": {
+      "precision": 0.1875,
+      "recall": 0.5,
+      "f1": 0.2727272727272727,
+      "support": 72
+     }
+    },
+    "signed_error_min": {
+     "tst": -1.0,
+     "deep": -36.0,
+     "rem": 60.0
+    },
+    "abs_error_min": {
+     "tst": 1.0,
+     "deep": 36.0,
+     "rem": 60.0
+    },
+    "accuracy": 0.628099173553719
+   },
+   "P1669": {
+    "sessions": [
+     "00001658-100507"
+    ],
+    "epochs": 731,
+    "true_counts": {
+     "awake": 34,
+     "light": 506,
+     "deep": 135,
+     "rem": 56
+    },
+    "pred_counts": {
+     "awake": 43,
+     "light": 244,
+     "deep": 0,
+     "rem": 444
+    },
+    "confusion_true_by_pred": [
+     [
+      19,
+      4,
+      0,
+      11
+     ],
+     [
+      21,
+      204,
+      0,
+      281
+     ],
+     [
+      1,
+      3,
+      0,
+      131
+     ],
+     [
+      2,
+      33,
+      0,
+      21
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.4418604651162791,
+      "recall": 0.5588235294117647,
+      "f1": 0.49350649350649345,
+      "support": 34
+     },
+     "light": {
+      "precision": 0.8360655737704918,
+      "recall": 0.4031620553359684,
+      "f1": 0.5439999999999999,
+      "support": 506
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 135
+     },
+     "rem": {
+      "precision": 0.0472972972972973,
+      "recall": 0.375,
+      "f1": 0.08399999999999999,
+      "support": 56
+     }
+    },
+    "signed_error_min": {
+     "tst": -4.5,
+     "deep": -67.5,
+     "rem": 194.0
+    },
+    "abs_error_min": {
+     "tst": 4.5,
+     "deep": 67.5,
+     "rem": 194.0
+    },
+    "accuracy": 0.3337893296853625
+   }
+  },
+  "context/train": {
+   "P1258": {
+    "sessions": [
+     "00001250-100507"
+    ],
+    "epochs": 704,
+    "true_counts": {
+     "awake": 70,
+     "light": 475,
+     "deep": 118,
+     "rem": 41
+    },
+    "pred_counts": {
+     "awake": 76,
+     "light": 418,
+     "deep": 143,
+     "rem": 67
+    },
+    "confusion_true_by_pred": [
+     [
+      58,
+      10,
+      0,
+      2
+     ],
+     [
+      18,
+      404,
+      29,
+      24
+     ],
+     [
+      0,
+      4,
+      114,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      41
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7631578947368421,
+      "recall": 0.8285714285714286,
+      "f1": 0.7945205479452055,
+      "support": 70
+     },
+     "light": {
+      "precision": 0.9665071770334929,
+      "recall": 0.8505263157894737,
+      "f1": 0.9048152295632699,
+      "support": 475
+     },
+     "deep": {
+      "precision": 0.7972027972027972,
+      "recall": 0.9661016949152542,
+      "f1": 0.8735632183908045,
+      "support": 118
+     },
+     "rem": {
+      "precision": 0.6119402985074627,
+      "recall": 1.0,
+      "f1": 0.7592592592592593,
+      "support": 41
+     }
+    },
+    "signed_error_min": {
+     "tst": -3.0,
+     "deep": 12.5,
+     "rem": 13.0
+    },
+    "abs_error_min": {
+     "tst": 3.0,
+     "deep": 12.5,
+     "rem": 13.0
+    },
+    "accuracy": 0.8764204545454546
+   },
+   "P1339": {
+    "sessions": [
+     "00001331-100507"
+    ],
+    "epochs": 490,
+    "true_counts": {
+     "awake": 22,
+     "light": 358,
+     "deep": 41,
+     "rem": 69
+    },
+    "pred_counts": {
+     "awake": 24,
+     "light": 328,
+     "deep": 53,
+     "rem": 85
+    },
+    "confusion_true_by_pred": [
+     [
+      21,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      326,
+      12,
+      17
+     ],
+     [
+      0,
+      0,
+      41,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      68
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.875,
+      "recall": 0.9545454545454546,
+      "f1": 0.9130434782608695,
+      "support": 22
+     },
+     "light": {
+      "precision": 0.9939024390243902,
+      "recall": 0.9106145251396648,
+      "f1": 0.9504373177842566,
+      "support": 358
+     },
+     "deep": {
+      "precision": 0.7735849056603774,
+      "recall": 1.0,
+      "f1": 0.8723404255319149,
+      "support": 41
+     },
+     "rem": {
+      "precision": 0.8,
+      "recall": 0.9855072463768116,
+      "f1": 0.8831168831168831,
+      "support": 69
+     }
+    },
+    "signed_error_min": {
+     "tst": -1.0,
+     "deep": 6.0,
+     "rem": 8.0
+    },
+    "abs_error_min": {
+     "tst": 1.0,
+     "deep": 6.0,
+     "rem": 8.0
+    },
+    "accuracy": 0.9306122448979591
+   },
+   "P1400": {
+    "sessions": [
+     "00001392-100507"
+    ],
+    "epochs": 689,
+    "true_counts": {
+     "awake": 30,
+     "light": 646,
+     "deep": 0,
+     "rem": 13
+    },
+    "pred_counts": {
+     "awake": 41,
+     "light": 635,
+     "deep": 0,
+     "rem": 13
+    },
+    "confusion_true_by_pred": [
+     [
+      19,
+      11,
+      0,
+      0
+     ],
+     [
+      22,
+      618,
+      0,
+      6
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      6,
+      0,
+      7
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.4634146341463415,
+      "recall": 0.6333333333333333,
+      "f1": 0.5352112676056339,
+      "support": 30
+     },
+     "light": {
+      "precision": 0.9732283464566929,
+      "recall": 0.9566563467492261,
+      "f1": 0.9648711943793912,
+      "support": 646
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.5384615384615384,
+      "recall": 0.5384615384615384,
+      "f1": 0.5384615384615384,
+      "support": 13
+     }
+    },
+    "signed_error_min": {
+     "tst": -5.5,
+     "deep": 0.0,
+     "rem": 0.0
+    },
+    "abs_error_min": {
+     "tst": 5.5,
+     "deep": 0.0,
+     "rem": 0.0
+    },
+    "accuracy": 0.9346879535558781
+   },
+   "P1468": {
+    "sessions": [
+     "00001459-100507"
+    ],
+    "epochs": 662,
+    "true_counts": {
+     "awake": 83,
+     "light": 570,
+     "deep": 0,
+     "rem": 9
+    },
+    "pred_counts": {
+     "awake": 76,
+     "light": 561,
+     "deep": 0,
+     "rem": 25
+    },
+    "confusion_true_by_pred": [
+     [
+      55,
+      28,
+      0,
+      0
+     ],
+     [
+      21,
+      533,
+      0,
+      16
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      9
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7236842105263158,
+      "recall": 0.6626506024096386,
+      "f1": 0.6918238993710693,
+      "support": 83
+     },
+     "light": {
+      "precision": 0.9500891265597148,
+      "recall": 0.9350877192982456,
+      "f1": 0.9425287356321838,
+      "support": 570
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.36,
+      "recall": 1.0,
+      "f1": 0.5294117647058824,
+      "support": 9
+     }
+    },
+    "signed_error_min": {
+     "tst": 3.5,
+     "deep": 0.0,
+     "rem": 8.0
+    },
+    "abs_error_min": {
+     "tst": 3.5,
+     "deep": 0.0,
+     "rem": 8.0
+    },
+    "accuracy": 0.9018126888217523
+   },
+   "P1548": {
+    "sessions": [
+     "00001541-100507"
+    ],
+    "epochs": 390,
+    "true_counts": {
+     "awake": 53,
+     "light": 316,
+     "deep": 21,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 68,
+     "light": 293,
+     "deep": 23,
+     "rem": 6
+    },
+    "confusion_true_by_pred": [
+     [
+      40,
+      13,
+      0,
+      0
+     ],
+     [
+      28,
+      280,
+      2,
+      6
+     ],
+     [
+      0,
+      0,
+      21,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5882352941176471,
+      "recall": 0.7547169811320755,
+      "f1": 0.6611570247933886,
+      "support": 53
+     },
+     "light": {
+      "precision": 0.9556313993174061,
+      "recall": 0.8860759493670886,
+      "f1": 0.9195402298850575,
+      "support": 316
+     },
+     "deep": {
+      "precision": 0.9130434782608695,
+      "recall": 1.0,
+      "f1": 0.9545454545454545,
+      "support": 21
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -7.5,
+     "deep": 1.0,
+     "rem": 3.0
+    },
+    "abs_error_min": {
+     "tst": 7.5,
+     "deep": 1.0,
+     "rem": 3.0
+    },
+    "accuracy": 0.8743589743589744
+   },
+   "P1565": {
+    "sessions": [
+     "00001557-100507"
+    ],
+    "epochs": 542,
+    "true_counts": {
+     "awake": 49,
+     "light": 438,
+     "deep": 55,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 83,
+     "light": 385,
+     "deep": 58,
+     "rem": 16
+    },
+    "confusion_true_by_pred": [
+     [
+      44,
+      5,
+      0,
+      0
+     ],
+     [
+      39,
+      374,
+      9,
+      16
+     ],
+     [
+      0,
+      6,
+      49,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5301204819277109,
+      "recall": 0.8979591836734694,
+      "f1": 0.6666666666666667,
+      "support": 49
+     },
+     "light": {
+      "precision": 0.9714285714285714,
+      "recall": 0.8538812785388128,
+      "f1": 0.9088699878493316,
+      "support": 438
+     },
+     "deep": {
+      "precision": 0.8448275862068966,
+      "recall": 0.8909090909090909,
+      "f1": 0.8672566371681416,
+      "support": 55
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -17.0,
+     "deep": 1.5,
+     "rem": 8.0
+    },
+    "abs_error_min": {
+     "tst": 17.0,
+     "deep": 1.5,
+     "rem": 8.0
+    },
+    "accuracy": 0.8616236162361623
+   },
+   "P1606": {
+    "sessions": [
+     "00001596-100507"
+    ],
+    "epochs": 842,
+    "true_counts": {
+     "awake": 19,
+     "light": 683,
+     "deep": 63,
+     "rem": 77
+    },
+    "pred_counts": {
+     "awake": 13,
+     "light": 640,
+     "deep": 55,
+     "rem": 134
+    },
+    "confusion_true_by_pred": [
+     [
+      13,
+      6,
+      0,
+      0
+     ],
+     [
+      0,
+      624,
+      2,
+      57
+     ],
+     [
+      0,
+      10,
+      53,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      77
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 1.0,
+      "recall": 0.6842105263157895,
+      "f1": 0.8125000000000001,
+      "support": 19
+     },
+     "light": {
+      "precision": 0.975,
+      "recall": 0.9136163982430454,
+      "f1": 0.9433106575963718,
+      "support": 683
+     },
+     "deep": {
+      "precision": 0.9636363636363636,
+      "recall": 0.8412698412698413,
+      "f1": 0.8983050847457628,
+      "support": 63
+     },
+     "rem": {
+      "precision": 0.5746268656716418,
+      "recall": 1.0,
+      "f1": 0.7298578199052133,
+      "support": 77
+     }
+    },
+    "signed_error_min": {
+     "tst": 3.0,
+     "deep": -4.0,
+     "rem": 28.5
+    },
+    "abs_error_min": {
+     "tst": 3.0,
+     "deep": 4.0,
+     "rem": 28.5
+    },
+    "accuracy": 0.9109263657957245
+   },
+   "P1618": {
+    "sessions": [
+     "00001608-100507"
+    ],
+    "epochs": 841,
+    "true_counts": {
+     "awake": 39,
+     "light": 704,
+     "deep": 48,
+     "rem": 50
+    },
+    "pred_counts": {
+     "awake": 38,
+     "light": 586,
+     "deep": 78,
+     "rem": 139
+    },
+    "confusion_true_by_pred": [
+     [
+      34,
+      2,
+      1,
+      2
+     ],
+     [
+      4,
+      580,
+      32,
+      88
+     ],
+     [
+      0,
+      3,
+      45,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      49
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8947368421052632,
+      "recall": 0.8717948717948718,
+      "f1": 0.8831168831168831,
+      "support": 39
+     },
+     "light": {
+      "precision": 0.9897610921501706,
+      "recall": 0.8238636363636364,
+      "f1": 0.8992248062015503,
+      "support": 704
+     },
+     "deep": {
+      "precision": 0.5769230769230769,
+      "recall": 0.9375,
+      "f1": 0.7142857142857143,
+      "support": 48
+     },
+     "rem": {
+      "precision": 0.35251798561151076,
+      "recall": 0.98,
+      "f1": 0.5185185185185185,
+      "support": 50
+     }
+    },
+    "signed_error_min": {
+     "tst": 0.5,
+     "deep": 15.0,
+     "rem": 44.5
+    },
+    "abs_error_min": {
+     "tst": 0.5,
+     "deep": 15.0,
+     "rem": 44.5
+    },
+    "accuracy": 0.8418549346016647
+   },
+   "P1624": {
+    "sessions": [
+     "00001614-100507"
+    ],
+    "epochs": 875,
+    "true_counts": {
+     "awake": 18,
+     "light": 698,
+     "deep": 22,
+     "rem": 137
+    },
+    "pred_counts": {
+     "awake": 24,
+     "light": 680,
+     "deep": 29,
+     "rem": 142
+    },
+    "confusion_true_by_pred": [
+     [
+      17,
+      1,
+      0,
+      0
+     ],
+     [
+      6,
+      675,
+      7,
+      10
+     ],
+     [
+      0,
+      0,
+      22,
+      0
+     ],
+     [
+      1,
+      4,
+      0,
+      132
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7083333333333334,
+      "recall": 0.9444444444444444,
+      "f1": 0.8095238095238096,
+      "support": 18
+     },
+     "light": {
+      "precision": 0.9926470588235294,
+      "recall": 0.9670487106017192,
+      "f1": 0.9796806966618288,
+      "support": 698
+     },
+     "deep": {
+      "precision": 0.7586206896551724,
+      "recall": 1.0,
+      "f1": 0.8627450980392156,
+      "support": 22
+     },
+     "rem": {
+      "precision": 0.9295774647887324,
+      "recall": 0.9635036496350365,
+      "f1": 0.946236559139785,
+      "support": 137
+     }
+    },
+    "signed_error_min": {
+     "tst": -3.0,
+     "deep": 3.5,
+     "rem": 2.5
+    },
+    "abs_error_min": {
+     "tst": 3.0,
+     "deep": 3.5,
+     "rem": 2.5
+    },
+    "accuracy": 0.9668571428571429
+   },
+   "P1628": {
+    "sessions": [
+     "00001618-100507"
+    ],
+    "epochs": 842,
+    "true_counts": {
+     "awake": 25,
+     "light": 516,
+     "deep": 140,
+     "rem": 161
+    },
+    "pred_counts": {
+     "awake": 36,
+     "light": 472,
+     "deep": 139,
+     "rem": 195
+    },
+    "confusion_true_by_pred": [
+     [
+      21,
+      3,
+      0,
+      1
+     ],
+     [
+      15,
+      459,
+      6,
+      36
+     ],
+     [
+      0,
+      7,
+      133,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      158
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5833333333333334,
+      "recall": 0.84,
+      "f1": 0.6885245901639344,
+      "support": 25
+     },
+     "light": {
+      "precision": 0.972457627118644,
+      "recall": 0.8895348837209303,
+      "f1": 0.9291497975708501,
+      "support": 516
+     },
+     "deep": {
+      "precision": 0.9568345323741008,
+      "recall": 0.95,
+      "f1": 0.953405017921147,
+      "support": 140
+     },
+     "rem": {
+      "precision": 0.8102564102564103,
+      "recall": 0.9813664596273292,
+      "f1": 0.8876404494382022,
+      "support": 161
+     }
+    },
+    "signed_error_min": {
+     "tst": -5.5,
+     "deep": -0.5,
+     "rem": 17.0
+    },
+    "abs_error_min": {
+     "tst": 5.5,
+     "deep": 0.5,
+     "rem": 17.0
+    },
+    "accuracy": 0.9156769596199525
+   },
+   "P1640": {
+    "sessions": [
+     "00001629-100507"
+    ],
+    "epochs": 893,
+    "true_counts": {
+     "awake": 37,
+     "light": 724,
+     "deep": 71,
+     "rem": 61
+    },
+    "pred_counts": {
+     "awake": 40,
+     "light": 725,
+     "deep": 73,
+     "rem": 55
+    },
+    "confusion_true_by_pred": [
+     [
+      30,
+      6,
+      0,
+      1
+     ],
+     [
+      9,
+      699,
+      13,
+      3
+     ],
+     [
+      0,
+      11,
+      60,
+      0
+     ],
+     [
+      1,
+      9,
+      0,
+      51
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.75,
+      "recall": 0.8108108108108109,
+      "f1": 0.7792207792207791,
+      "support": 37
+     },
+     "light": {
+      "precision": 0.9641379310344828,
+      "recall": 0.9654696132596685,
+      "f1": 0.9648033126293994,
+      "support": 724
+     },
+     "deep": {
+      "precision": 0.821917808219178,
+      "recall": 0.8450704225352113,
+      "f1": 0.8333333333333333,
+      "support": 71
+     },
+     "rem": {
+      "precision": 0.9272727272727272,
+      "recall": 0.8360655737704918,
+      "f1": 0.8793103448275862,
+      "support": 61
+     }
+    },
+    "signed_error_min": {
+     "tst": -1.5,
+     "deep": 1.0,
+     "rem": -3.0
+    },
+    "abs_error_min": {
+     "tst": 1.5,
+     "deep": 1.0,
+     "rem": 3.0
+    },
+    "accuracy": 0.9406494960806271
+   },
+   "P1649": {
+    "sessions": [
+     "00001638-100507"
+    ],
+    "epochs": 410,
+    "true_counts": {
+     "awake": 123,
+     "light": 287,
+     "deep": 0,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 136,
+     "light": 274,
+     "deep": 0,
+     "rem": 0
+    },
+    "confusion_true_by_pred": [
+     [
+      106,
+      17,
+      0,
+      0
+     ],
+     [
+      30,
+      257,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7794117647058824,
+      "recall": 0.8617886178861789,
+      "f1": 0.8185328185328187,
+      "support": 123
+     },
+     "light": {
+      "precision": 0.9379562043795621,
+      "recall": 0.8954703832752613,
+      "f1": 0.9162210338680927,
+      "support": 287
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -6.5,
+     "deep": 0.0,
+     "rem": 0.0
+    },
+    "abs_error_min": {
+     "tst": 6.5,
+     "deep": 0.0,
+     "rem": 0.0
+    },
+    "accuracy": 0.8853658536585366
+   },
+   "P1660": {
+    "sessions": [
+     "00001649-100507"
+    ],
+    "epochs": 693,
+    "true_counts": {
+     "awake": 15,
+     "light": 512,
+     "deep": 48,
+     "rem": 118
+    },
+    "pred_counts": {
+     "awake": 24,
+     "light": 228,
+     "deep": 36,
+     "rem": 405
+    },
+    "confusion_true_by_pred": [
+     [
+      15,
+      0,
+      0,
+      0
+     ],
+     [
+      9,
+      214,
+      0,
+      289
+     ],
+     [
+      0,
+      12,
+      36,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      116
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693,
+      "support": 15
+     },
+     "light": {
+      "precision": 0.9385964912280702,
+      "recall": 0.41796875,
+      "f1": 0.5783783783783784,
+      "support": 512
+     },
+     "deep": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 48
+     },
+     "rem": {
+      "precision": 0.28641975308641976,
+      "recall": 0.9830508474576272,
+      "f1": 0.4435946462715105,
+      "support": 118
+     }
+    },
+    "signed_error_min": {
+     "tst": -4.5,
+     "deep": -6.0,
+     "rem": 143.5
+    },
+    "abs_error_min": {
+     "tst": 4.5,
+     "deep": 6.0,
+     "rem": 143.5
+    },
+    "accuracy": 0.5497835497835498
+   },
+   "P1696": {
+    "sessions": [
+     "00001683-100507"
+    ],
+    "epochs": 694,
+    "true_counts": {
+     "awake": 50,
+     "light": 473,
+     "deep": 111,
+     "rem": 60
+    },
+    "pred_counts": {
+     "awake": 59,
+     "light": 370,
+     "deep": 188,
+     "rem": 77
+    },
+    "confusion_true_by_pred": [
+     [
+      42,
+      8,
+      0,
+      0
+     ],
+     [
+      17,
+      362,
+      77,
+      17
+     ],
+     [
+      0,
+      0,
+      111,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      60
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.711864406779661,
+      "recall": 0.84,
+      "f1": 0.7706422018348624,
+      "support": 50
+     },
+     "light": {
+      "precision": 0.9783783783783784,
+      "recall": 0.7653276955602537,
+      "f1": 0.8588374851720048,
+      "support": 473
+     },
+     "deep": {
+      "precision": 0.5904255319148937,
+      "recall": 1.0,
+      "f1": 0.7424749163879599,
+      "support": 111
+     },
+     "rem": {
+      "precision": 0.7792207792207793,
+      "recall": 1.0,
+      "f1": 0.8759124087591241,
+      "support": 60
+     }
+    },
+    "signed_error_min": {
+     "tst": -4.5,
+     "deep": 38.5,
+     "rem": 8.5
+    },
+    "abs_error_min": {
+     "tst": 4.5,
+     "deep": 38.5,
+     "rem": 8.5
+    },
+    "accuracy": 0.8285302593659942
+   },
+   "P1700": {
+    "sessions": [
+     "00001687-100507"
+    ],
+    "epochs": 719,
+    "true_counts": {
+     "awake": 55,
+     "light": 562,
+     "deep": 47,
+     "rem": 55
+    },
+    "pred_counts": {
+     "awake": 50,
+     "light": 505,
+     "deep": 55,
+     "rem": 109
+    },
+    "confusion_true_by_pred": [
+     [
+      44,
+      11,
+      0,
+      0
+     ],
+     [
+      6,
+      491,
+      8,
+      57
+     ],
+     [
+      0,
+      0,
+      47,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      52
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.88,
+      "recall": 0.8,
+      "f1": 0.8380952380952381,
+      "support": 55
+     },
+     "light": {
+      "precision": 0.9722772277227723,
+      "recall": 0.8736654804270463,
+      "f1": 0.9203373945641986,
+      "support": 562
+     },
+     "deep": {
+      "precision": 0.8545454545454545,
+      "recall": 1.0,
+      "f1": 0.9215686274509803,
+      "support": 47
+     },
+     "rem": {
+      "precision": 0.47706422018348627,
+      "recall": 0.9454545454545454,
+      "f1": 0.6341463414634146,
+      "support": 55
+     }
+    },
+    "signed_error_min": {
+     "tst": 2.5,
+     "deep": 4.0,
+     "rem": 27.0
+    },
+    "abs_error_min": {
+     "tst": 2.5,
+     "deep": 4.0,
+     "rem": 27.0
+    },
+    "accuracy": 0.8817802503477051
+   }
+  },
+  "pool/val": {
+   "P1069": {
+    "sessions": [
+     "00001059-100507"
+    ],
+    "epochs": 452,
+    "true_counts": {
+     "awake": 58,
+     "light": 394,
+     "deep": 0,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 60,
+     "light": 363,
+     "deep": 0,
+     "rem": 29
+    },
+    "confusion_true_by_pred": [
+     [
+      31,
+      20,
+      0,
+      7
+     ],
+     [
+      29,
+      343,
+      0,
+      22
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5166666666666667,
+      "recall": 0.5344827586206896,
+      "f1": 0.5254237288135593,
+      "support": 58
+     },
+     "light": {
+      "precision": 0.9449035812672176,
+      "recall": 0.8705583756345178,
+      "f1": 0.9062087186261558,
+      "support": 394
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -1.0,
+     "deep": 0.0,
+     "rem": 14.5
+    },
+    "abs_error_min": {
+     "tst": 1.0,
+     "deep": 0.0,
+     "rem": 14.5
+    },
+    "accuracy": 0.827433628318584
+   },
+   "P1554": {
+    "sessions": [
+     "00001547-100507"
+    ],
+    "epochs": 698,
+    "true_counts": {
+     "awake": 11,
+     "light": 568,
+     "deep": 78,
+     "rem": 41
+    },
+    "pred_counts": {
+     "awake": 15,
+     "light": 649,
+     "deep": 5,
+     "rem": 29
+    },
+    "confusion_true_by_pred": [
+     [
+      5,
+      6,
+      0,
+      0
+     ],
+     [
+      8,
+      539,
+      4,
+      17
+     ],
+     [
+      0,
+      76,
+      1,
+      1
+     ],
+     [
+      2,
+      28,
+      0,
+      11
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.3333333333333333,
+      "recall": 0.45454545454545453,
+      "f1": 0.3846153846153846,
+      "support": 11
+     },
+     "light": {
+      "precision": 0.8305084745762712,
+      "recall": 0.948943661971831,
+      "f1": 0.885784716516023,
+      "support": 568
+     },
+     "deep": {
+      "precision": 0.2,
+      "recall": 0.01282051282051282,
+      "f1": 0.024096385542168672,
+      "support": 78
+     },
+     "rem": {
+      "precision": 0.3793103448275862,
+      "recall": 0.2682926829268293,
+      "f1": 0.3142857142857143,
+      "support": 41
+     }
+    },
+    "signed_error_min": {
+     "tst": -2.0,
+     "deep": -36.5,
+     "rem": -6.0
+    },
+    "abs_error_min": {
+     "tst": 2.0,
+     "deep": 36.5,
+     "rem": 6.0
+    },
+    "accuracy": 0.7965616045845272
+   },
+   "P1586": {
+    "sessions": [
+     "00001577-100507"
+    ],
+    "epochs": 852,
+    "true_counts": {
+     "awake": 60,
+     "light": 631,
+     "deep": 72,
+     "rem": 89
+    },
+    "pred_counts": {
+     "awake": 78,
+     "light": 742,
+     "deep": 10,
+     "rem": 22
+    },
+    "confusion_true_by_pred": [
+     [
+      45,
+      15,
+      0,
+      0
+     ],
+     [
+      28,
+      584,
+      2,
+      17
+     ],
+     [
+      1,
+      63,
+      8,
+      0
+     ],
+     [
+      4,
+      80,
+      0,
+      5
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5769230769230769,
+      "recall": 0.75,
+      "f1": 0.6521739130434783,
+      "support": 60
+     },
+     "light": {
+      "precision": 0.7870619946091644,
+      "recall": 0.9255150554675119,
+      "f1": 0.8506919155134742,
+      "support": 631
+     },
+     "deep": {
+      "precision": 0.8,
+      "recall": 0.1111111111111111,
+      "f1": 0.19512195121951217,
+      "support": 72
+     },
+     "rem": {
+      "precision": 0.22727272727272727,
+      "recall": 0.056179775280898875,
+      "f1": 0.09009009009009009,
+      "support": 89
+     }
+    },
+    "signed_error_min": {
+     "tst": -9.0,
+     "deep": -31.0,
+     "rem": -33.5
+    },
+    "abs_error_min": {
+     "tst": 9.0,
+     "deep": 31.0,
+     "rem": 33.5
+    },
+    "accuracy": 0.7535211267605634
+   },
+   "P1621": {
+    "sessions": [
+     "00001611-100507"
+    ],
+    "epochs": 837,
+    "true_counts": {
+     "awake": 82,
+     "light": 513,
+     "deep": 155,
+     "rem": 87
+    },
+    "pred_counts": {
+     "awake": 31,
+     "light": 517,
+     "deep": 147,
+     "rem": 142
+    },
+    "confusion_true_by_pred": [
+     [
+      16,
+      52,
+      0,
+      14
+     ],
+     [
+      13,
+      323,
+      91,
+      86
+     ],
+     [
+      0,
+      101,
+      48,
+      6
+     ],
+     [
+      2,
+      41,
+      8,
+      36
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5161290322580645,
+      "recall": 0.1951219512195122,
+      "f1": 0.28318584070796465,
+      "support": 82
+     },
+     "light": {
+      "precision": 0.6247582205029013,
+      "recall": 0.6296296296296297,
+      "f1": 0.6271844660194175,
+      "support": 513
+     },
+     "deep": {
+      "precision": 0.32653061224489793,
+      "recall": 0.3096774193548387,
+      "f1": 0.3178807947019867,
+      "support": 155
+     },
+     "rem": {
+      "precision": 0.2535211267605634,
+      "recall": 0.41379310344827586,
+      "f1": 0.314410480349345,
+      "support": 87
+     }
+    },
+    "signed_error_min": {
+     "tst": 25.5,
+     "deep": -4.0,
+     "rem": 27.5
+    },
+    "abs_error_min": {
+     "tst": 25.5,
+     "deep": 4.0,
+     "rem": 27.5
+    },
+    "accuracy": 0.5053763440860215
+   }
+  },
+  "pool/test": {
+   "P1515": {
+    "sessions": [
+     "00001506-100507"
+    ],
+    "epochs": 704,
+    "true_counts": {
+     "awake": 37,
+     "light": 644,
+     "deep": 0,
+     "rem": 23
+    },
+    "pred_counts": {
+     "awake": 75,
+     "light": 475,
+     "deep": 98,
+     "rem": 56
+    },
+    "confusion_true_by_pred": [
+     [
+      23,
+      12,
+      0,
+      2
+     ],
+     [
+      52,
+      444,
+      95,
+      53
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      19,
+      3,
+      1
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.30666666666666664,
+      "recall": 0.6216216216216216,
+      "f1": 0.41071428571428564,
+      "support": 37
+     },
+     "light": {
+      "precision": 0.9347368421052632,
+      "recall": 0.6894409937888198,
+      "f1": 0.7935656836461126,
+      "support": 644
+     },
+     "deep": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.017857142857142856,
+      "recall": 0.043478260869565216,
+      "f1": 0.02531645569620253,
+      "support": 23
+     }
+    },
+    "signed_error_min": {
+     "tst": -19.0,
+     "deep": 49.0,
+     "rem": 16.5
+    },
+    "abs_error_min": {
+     "tst": 19.0,
+     "deep": 49.0,
+     "rem": 16.5
+    },
+    "accuracy": 0.6647727272727273
+   },
+   "P1617": {
+    "sessions": [
+     "00001607-100507"
+    ],
+    "epochs": 867,
+    "true_counts": {
+     "awake": 63,
+     "light": 498,
+     "deep": 170,
+     "rem": 136
+    },
+    "pred_counts": {
+     "awake": 53,
+     "light": 664,
+     "deep": 1,
+     "rem": 149
+    },
+    "confusion_true_by_pred": [
+     [
+      30,
+      25,
+      0,
+      8
+     ],
+     [
+      22,
+      391,
+      1,
+      84
+     ],
+     [
+      1,
+      134,
+      0,
+      35
+     ],
+     [
+      0,
+      114,
+      0,
+      22
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5660377358490566,
+      "recall": 0.47619047619047616,
+      "f1": 0.5172413793103449,
+      "support": 63
+     },
+     "light": {
+      "precision": 0.588855421686747,
+      "recall": 0.785140562248996,
+      "f1": 0.6729776247848537,
+      "support": 498
+     },
+     "deep": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 170
+     },
+     "rem": {
+      "precision": 0.1476510067114094,
+      "recall": 0.16176470588235295,
+      "f1": 0.15438596491228074,
+      "support": 136
+     }
+    },
+    "signed_error_min": {
+     "tst": 5.0,
+     "deep": -84.5,
+     "rem": 6.5
+    },
+    "abs_error_min": {
+     "tst": 5.0,
+     "deep": 84.5,
+     "rem": 6.5
+    },
+    "accuracy": 0.510957324106113
+   },
+   "P1619": {
+    "sessions": [
+     "00001609-100507"
+    ],
+    "epochs": 847,
+    "true_counts": {
+     "awake": 113,
+     "light": 590,
+     "deep": 72,
+     "rem": 72
+    },
+    "pred_counts": {
+     "awake": 86,
+     "light": 517,
+     "deep": 6,
+     "rem": 238
+    },
+    "confusion_true_by_pred": [
+     [
+      72,
+      31,
+      0,
+      10
+     ],
+     [
+      13,
+      428,
+      2,
+      147
+     ],
+     [
+      0,
+      38,
+      4,
+      30
+     ],
+     [
+      1,
+      20,
+      0,
+      51
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8372093023255814,
+      "recall": 0.6371681415929203,
+      "f1": 0.7236180904522613,
+      "support": 113
+     },
+     "light": {
+      "precision": 0.8278529980657641,
+      "recall": 0.7254237288135593,
+      "f1": 0.7732610659439928,
+      "support": 590
+     },
+     "deep": {
+      "precision": 0.6666666666666666,
+      "recall": 0.05555555555555555,
+      "f1": 0.10256410256410256,
+      "support": 72
+     },
+     "rem": {
+      "precision": 0.21428571428571427,
+      "recall": 0.7083333333333334,
+      "f1": 0.3290322580645161,
+      "support": 72
+     }
+    },
+    "signed_error_min": {
+     "tst": 13.5,
+     "deep": -33.0,
+     "rem": 83.0
+    },
+    "abs_error_min": {
+     "tst": 13.5,
+     "deep": 33.0,
+     "rem": 83.0
+    },
+    "accuracy": 0.6552538370720189
+   },
+   "P1669": {
+    "sessions": [
+     "00001658-100507"
+    ],
+    "epochs": 731,
+    "true_counts": {
+     "awake": 34,
+     "light": 506,
+     "deep": 135,
+     "rem": 56
+    },
+    "pred_counts": {
+     "awake": 22,
+     "light": 325,
+     "deep": 1,
+     "rem": 383
+    },
+    "confusion_true_by_pred": [
+     [
+      13,
+      15,
+      0,
+      6
+     ],
+     [
+      7,
+      240,
+      1,
+      258
+     ],
+     [
+      2,
+      31,
+      0,
+      102
+     ],
+     [
+      0,
+      39,
+      0,
+      17
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5909090909090909,
+      "recall": 0.38235294117647056,
+      "f1": 0.46428571428571425,
+      "support": 34
+     },
+     "light": {
+      "precision": 0.7384615384615385,
+      "recall": 0.4743083003952569,
+      "f1": 0.5776173285198556,
+      "support": 506
+     },
+     "deep": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": NaN,
+      "support": 135
+     },
+     "rem": {
+      "precision": 0.044386422976501305,
+      "recall": 0.30357142857142855,
+      "f1": 0.0774487471526196,
+      "support": 56
+     }
+    },
+    "signed_error_min": {
+     "tst": 6.0,
+     "deep": -67.0,
+     "rem": 163.5
+    },
+    "abs_error_min": {
+     "tst": 6.0,
+     "deep": 67.0,
+     "rem": 163.5
+    },
+    "accuracy": 0.3693570451436389
+   }
+  },
+  "pool/train": {
+   "P1258": {
+    "sessions": [
+     "00001250-100507"
+    ],
+    "epochs": 704,
+    "true_counts": {
+     "awake": 70,
+     "light": 475,
+     "deep": 118,
+     "rem": 41
+    },
+    "pred_counts": {
+     "awake": 74,
+     "light": 462,
+     "deep": 119,
+     "rem": 49
+    },
+    "confusion_true_by_pred": [
+     [
+      56,
+      14,
+      0,
+      0
+     ],
+     [
+      18,
+      435,
+      13,
+      9
+     ],
+     [
+      0,
+      12,
+      106,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      40
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7567567567567568,
+      "recall": 0.8,
+      "f1": 0.7777777777777778,
+      "support": 70
+     },
+     "light": {
+      "precision": 0.9415584415584416,
+      "recall": 0.9157894736842105,
+      "f1": 0.928495197438634,
+      "support": 475
+     },
+     "deep": {
+      "precision": 0.8907563025210085,
+      "recall": 0.8983050847457628,
+      "f1": 0.8945147679324895,
+      "support": 118
+     },
+     "rem": {
+      "precision": 0.8163265306122449,
+      "recall": 0.975609756097561,
+      "f1": 0.888888888888889,
+      "support": 41
+     }
+    },
+    "signed_error_min": {
+     "tst": -2.0,
+     "deep": 0.5,
+     "rem": 4.0
+    },
+    "abs_error_min": {
+     "tst": 2.0,
+     "deep": 0.5,
+     "rem": 4.0
+    },
+    "accuracy": 0.9048295454545454
+   },
+   "P1339": {
+    "sessions": [
+     "00001331-100507"
+    ],
+    "epochs": 490,
+    "true_counts": {
+     "awake": 22,
+     "light": 358,
+     "deep": 41,
+     "rem": 69
+    },
+    "pred_counts": {
+     "awake": 19,
+     "light": 351,
+     "deep": 42,
+     "rem": 78
+    },
+    "confusion_true_by_pred": [
+     [
+      16,
+      6,
+      0,
+      0
+     ],
+     [
+      3,
+      342,
+      1,
+      12
+     ],
+     [
+      0,
+      0,
+      41,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      66
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8421052631578947,
+      "recall": 0.7272727272727273,
+      "f1": 0.7804878048780488,
+      "support": 22
+     },
+     "light": {
+      "precision": 0.9743589743589743,
+      "recall": 0.9553072625698324,
+      "f1": 0.9647390691114245,
+      "support": 358
+     },
+     "deep": {
+      "precision": 0.9761904761904762,
+      "recall": 1.0,
+      "f1": 0.9879518072289156,
+      "support": 41
+     },
+     "rem": {
+      "precision": 0.8461538461538461,
+      "recall": 0.9565217391304348,
+      "f1": 0.8979591836734695,
+      "support": 69
+     }
+    },
+    "signed_error_min": {
+     "tst": 1.5,
+     "deep": 0.5,
+     "rem": 4.5
+    },
+    "abs_error_min": {
+     "tst": 1.5,
+     "deep": 0.5,
+     "rem": 4.5
+    },
+    "accuracy": 0.9489795918367347
+   },
+   "P1400": {
+    "sessions": [
+     "00001392-100507"
+    ],
+    "epochs": 689,
+    "true_counts": {
+     "awake": 30,
+     "light": 646,
+     "deep": 0,
+     "rem": 13
+    },
+    "pred_counts": {
+     "awake": 35,
+     "light": 634,
+     "deep": 0,
+     "rem": 20
+    },
+    "confusion_true_by_pred": [
+     [
+      21,
+      9,
+      0,
+      0
+     ],
+     [
+      14,
+      623,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      11
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6,
+      "recall": 0.7,
+      "f1": 0.6461538461538462,
+      "support": 30
+     },
+     "light": {
+      "precision": 0.9826498422712934,
+      "recall": 0.9643962848297214,
+      "f1": 0.9734375,
+      "support": 646
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.55,
+      "recall": 0.8461538461538461,
+      "f1": 0.6666666666666667,
+      "support": 13
+     }
+    },
+    "signed_error_min": {
+     "tst": -2.5,
+     "deep": 0.0,
+     "rem": 3.5
+    },
+    "abs_error_min": {
+     "tst": 2.5,
+     "deep": 0.0,
+     "rem": 3.5
+    },
+    "accuracy": 0.9506531204644412
+   },
+   "P1468": {
+    "sessions": [
+     "00001459-100507"
+    ],
+    "epochs": 662,
+    "true_counts": {
+     "awake": 83,
+     "light": 570,
+     "deep": 0,
+     "rem": 9
+    },
+    "pred_counts": {
+     "awake": 55,
+     "light": 593,
+     "deep": 0,
+     "rem": 14
+    },
+    "confusion_true_by_pred": [
+     [
+      47,
+      36,
+      0,
+      0
+     ],
+     [
+      8,
+      555,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      7
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8545454545454545,
+      "recall": 0.5662650602409639,
+      "f1": 0.6811594202898551,
+      "support": 83
+     },
+     "light": {
+      "precision": 0.9359190556492412,
+      "recall": 0.9736842105263158,
+      "f1": 0.9544282029234739,
+      "support": 570
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.5,
+      "recall": 0.7777777777777778,
+      "f1": 0.6086956521739131,
+      "support": 9
+     }
+    },
+    "signed_error_min": {
+     "tst": 14.0,
+     "deep": 0.0,
+     "rem": 2.5
+    },
+    "abs_error_min": {
+     "tst": 14.0,
+     "deep": 0.0,
+     "rem": 2.5
+    },
+    "accuracy": 0.9199395770392749
+   },
+   "P1548": {
+    "sessions": [
+     "00001541-100507"
+    ],
+    "epochs": 390,
+    "true_counts": {
+     "awake": 53,
+     "light": 316,
+     "deep": 21,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 60,
+     "light": 306,
+     "deep": 24,
+     "rem": 0
+    },
+    "confusion_true_by_pred": [
+     [
+      36,
+      17,
+      0,
+      0
+     ],
+     [
+      24,
+      289,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      21,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6,
+      "recall": 0.6792452830188679,
+      "f1": 0.6371681415929203,
+      "support": 53
+     },
+     "light": {
+      "precision": 0.9444444444444444,
+      "recall": 0.9145569620253164,
+      "f1": 0.9292604501607717,
+      "support": 316
+     },
+     "deep": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333,
+      "support": 21
+     },
+     "rem": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -3.5,
+     "deep": 1.5,
+     "rem": 0.0
+    },
+    "abs_error_min": {
+     "tst": 3.5,
+     "deep": 1.5,
+     "rem": 0.0
+    },
+    "accuracy": 0.8871794871794871
+   },
+   "P1565": {
+    "sessions": [
+     "00001557-100507"
+    ],
+    "epochs": 542,
+    "true_counts": {
+     "awake": 49,
+     "light": 438,
+     "deep": 55,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 83,
+     "light": 397,
+     "deep": 58,
+     "rem": 4
+    },
+    "confusion_true_by_pred": [
+     [
+      44,
+      5,
+      0,
+      0
+     ],
+     [
+      39,
+      386,
+      9,
+      4
+     ],
+     [
+      0,
+      6,
+      49,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5301204819277109,
+      "recall": 0.8979591836734694,
+      "f1": 0.6666666666666667,
+      "support": 49
+     },
+     "light": {
+      "precision": 0.9722921914357683,
+      "recall": 0.8812785388127854,
+      "f1": 0.9245508982035929,
+      "support": 438
+     },
+     "deep": {
+      "precision": 0.8448275862068966,
+      "recall": 0.8909090909090909,
+      "f1": 0.8672566371681416,
+      "support": 55
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -17.0,
+     "deep": 1.5,
+     "rem": 2.0
+    },
+    "abs_error_min": {
+     "tst": 17.0,
+     "deep": 1.5,
+     "rem": 2.0
+    },
+    "accuracy": 0.8837638376383764
+   },
+   "P1606": {
+    "sessions": [
+     "00001596-100507"
+    ],
+    "epochs": 842,
+    "true_counts": {
+     "awake": 19,
+     "light": 683,
+     "deep": 63,
+     "rem": 77
+    },
+    "pred_counts": {
+     "awake": 13,
+     "light": 642,
+     "deep": 54,
+     "rem": 133
+    },
+    "confusion_true_by_pred": [
+     [
+      11,
+      6,
+      0,
+      2
+     ],
+     [
+      2,
+      622,
+      3,
+      56
+     ],
+     [
+      0,
+      12,
+      51,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      75
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8461538461538461,
+      "recall": 0.5789473684210527,
+      "f1": 0.6875,
+      "support": 19
+     },
+     "light": {
+      "precision": 0.9688473520249221,
+      "recall": 0.9106881405563689,
+      "f1": 0.9388679245283018,
+      "support": 683
+     },
+     "deep": {
+      "precision": 0.9444444444444444,
+      "recall": 0.8095238095238095,
+      "f1": 0.8717948717948718,
+      "support": 63
+     },
+     "rem": {
+      "precision": 0.5639097744360902,
+      "recall": 0.974025974025974,
+      "f1": 0.7142857142857143,
+      "support": 77
+     }
+    },
+    "signed_error_min": {
+     "tst": 3.0,
+     "deep": -4.5,
+     "rem": 28.0
+    },
+    "abs_error_min": {
+     "tst": 3.0,
+     "deep": 4.5,
+     "rem": 28.0
+    },
+    "accuracy": 0.9014251781472684
+   },
+   "P1618": {
+    "sessions": [
+     "00001608-100507"
+    ],
+    "epochs": 841,
+    "true_counts": {
+     "awake": 39,
+     "light": 704,
+     "deep": 48,
+     "rem": 50
+    },
+    "pred_counts": {
+     "awake": 33,
+     "light": 666,
+     "deep": 69,
+     "rem": 73
+    },
+    "confusion_true_by_pred": [
+     [
+      29,
+      10,
+      0,
+      0
+     ],
+     [
+      4,
+      652,
+      22,
+      26
+     ],
+     [
+      0,
+      1,
+      47,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      47
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8787878787878788,
+      "recall": 0.7435897435897436,
+      "f1": 0.8055555555555556,
+      "support": 39
+     },
+     "light": {
+      "precision": 0.978978978978979,
+      "recall": 0.9261363636363636,
+      "f1": 0.9518248175182482,
+      "support": 704
+     },
+     "deep": {
+      "precision": 0.6811594202898551,
+      "recall": 0.9791666666666666,
+      "f1": 0.8034188034188035,
+      "support": 48
+     },
+     "rem": {
+      "precision": 0.6438356164383562,
+      "recall": 0.94,
+      "f1": 0.7642276422764229,
+      "support": 50
+     }
+    },
+    "signed_error_min": {
+     "tst": 3.0,
+     "deep": 10.5,
+     "rem": 11.5
+    },
+    "abs_error_min": {
+     "tst": 3.0,
+     "deep": 10.5,
+     "rem": 11.5
+    },
+    "accuracy": 0.9215219976218787
+   },
+   "P1624": {
+    "sessions": [
+     "00001614-100507"
+    ],
+    "epochs": 875,
+    "true_counts": {
+     "awake": 18,
+     "light": 698,
+     "deep": 22,
+     "rem": 137
+    },
+    "pred_counts": {
+     "awake": 28,
+     "light": 669,
+     "deep": 17,
+     "rem": 161
+    },
+    "confusion_true_by_pred": [
+     [
+      15,
+      3,
+      0,
+      0
+     ],
+     [
+      13,
+      656,
+      0,
+      29
+     ],
+     [
+      0,
+      5,
+      17,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      132
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.5357142857142857,
+      "recall": 0.8333333333333334,
+      "f1": 0.6521739130434783,
+      "support": 18
+     },
+     "light": {
+      "precision": 0.9805680119581465,
+      "recall": 0.9398280802292264,
+      "f1": 0.9597659107534747,
+      "support": 698
+     },
+     "deep": {
+      "precision": 1.0,
+      "recall": 0.7727272727272727,
+      "f1": 0.8717948717948718,
+      "support": 22
+     },
+     "rem": {
+      "precision": 0.8198757763975155,
+      "recall": 0.9635036496350365,
+      "f1": 0.8859060402684564,
+      "support": 137
+     }
+    },
+    "signed_error_min": {
+     "tst": -5.0,
+     "deep": -2.5,
+     "rem": 12.0
+    },
+    "abs_error_min": {
+     "tst": 5.0,
+     "deep": 2.5,
+     "rem": 12.0
+    },
+    "accuracy": 0.9371428571428572
+   },
+   "P1628": {
+    "sessions": [
+     "00001618-100507"
+    ],
+    "epochs": 842,
+    "true_counts": {
+     "awake": 25,
+     "light": 516,
+     "deep": 140,
+     "rem": 161
+    },
+    "pred_counts": {
+     "awake": 24,
+     "light": 446,
+     "deep": 150,
+     "rem": 222
+    },
+    "confusion_true_by_pred": [
+     [
+      17,
+      7,
+      0,
+      1
+     ],
+     [
+      7,
+      429,
+      11,
+      69
+     ],
+     [
+      0,
+      1,
+      139,
+      0
+     ],
+     [
+      0,
+      9,
+      0,
+      152
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.7083333333333334,
+      "recall": 0.68,
+      "f1": 0.6938775510204083,
+      "support": 25
+     },
+     "light": {
+      "precision": 0.9618834080717489,
+      "recall": 0.8313953488372093,
+      "f1": 0.891891891891892,
+      "support": 516
+     },
+     "deep": {
+      "precision": 0.9266666666666666,
+      "recall": 0.9928571428571429,
+      "f1": 0.9586206896551723,
+      "support": 140
+     },
+     "rem": {
+      "precision": 0.6846846846846847,
+      "recall": 0.9440993788819876,
+      "f1": 0.793733681462141,
+      "support": 161
+     }
+    },
+    "signed_error_min": {
+     "tst": 0.5,
+     "deep": 5.0,
+     "rem": 30.5
+    },
+    "abs_error_min": {
+     "tst": 0.5,
+     "deep": 5.0,
+     "rem": 30.5
+    },
+    "accuracy": 0.8752969121140143
+   },
+   "P1640": {
+    "sessions": [
+     "00001629-100507"
+    ],
+    "epochs": 893,
+    "true_counts": {
+     "awake": 37,
+     "light": 724,
+     "deep": 71,
+     "rem": 61
+    },
+    "pred_counts": {
+     "awake": 37,
+     "light": 684,
+     "deep": 86,
+     "rem": 86
+    },
+    "confusion_true_by_pred": [
+     [
+      31,
+      5,
+      0,
+      1
+     ],
+     [
+      6,
+      666,
+      22,
+      30
+     ],
+     [
+      0,
+      7,
+      64,
+      0
+     ],
+     [
+      0,
+      6,
+      0,
+      55
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8378378378378378,
+      "recall": 0.8378378378378378,
+      "f1": 0.8378378378378378,
+      "support": 37
+     },
+     "light": {
+      "precision": 0.9736842105263158,
+      "recall": 0.919889502762431,
+      "f1": 0.9460227272727273,
+      "support": 724
+     },
+     "deep": {
+      "precision": 0.7441860465116279,
+      "recall": 0.9014084507042254,
+      "f1": 0.8152866242038216,
+      "support": 71
+     },
+     "rem": {
+      "precision": 0.6395348837209303,
+      "recall": 0.9016393442622951,
+      "f1": 0.7482993197278911,
+      "support": 61
+     }
+    },
+    "signed_error_min": {
+     "tst": 0.0,
+     "deep": 7.5,
+     "rem": 12.5
+    },
+    "abs_error_min": {
+     "tst": 0.0,
+     "deep": 7.5,
+     "rem": 12.5
+    },
+    "accuracy": 0.9137737961926092
+   },
+   "P1649": {
+    "sessions": [
+     "00001638-100507"
+    ],
+    "epochs": 410,
+    "true_counts": {
+     "awake": 123,
+     "light": 287,
+     "deep": 0,
+     "rem": 0
+    },
+    "pred_counts": {
+     "awake": 155,
+     "light": 253,
+     "deep": 0,
+     "rem": 2
+    },
+    "confusion_true_by_pred": [
+     [
+      106,
+      17,
+      0,
+      0
+     ],
+     [
+      49,
+      236,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6838709677419355,
+      "recall": 0.8617886178861789,
+      "f1": 0.762589928057554,
+      "support": 123
+     },
+     "light": {
+      "precision": 0.932806324110672,
+      "recall": 0.8222996515679443,
+      "f1": 0.8740740740740741,
+      "support": 287
+     },
+     "deep": {
+      "precision": NaN,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     },
+     "rem": {
+      "precision": 0.0,
+      "recall": NaN,
+      "f1": NaN,
+      "support": 0
+     }
+    },
+    "signed_error_min": {
+     "tst": -16.0,
+     "deep": 0.0,
+     "rem": 1.0
+    },
+    "abs_error_min": {
+     "tst": 16.0,
+     "deep": 0.0,
+     "rem": 1.0
+    },
+    "accuracy": 0.8341463414634146
+   },
+   "P1660": {
+    "sessions": [
+     "00001649-100507"
+    ],
+    "epochs": 693,
+    "true_counts": {
+     "awake": 15,
+     "light": 512,
+     "deep": 48,
+     "rem": 118
+    },
+    "pred_counts": {
+     "awake": 20,
+     "light": 344,
+     "deep": 52,
+     "rem": 277
+    },
+    "confusion_true_by_pred": [
+     [
+      12,
+      3,
+      0,
+      0
+     ],
+     [
+      7,
+      327,
+      6,
+      172
+     ],
+     [
+      0,
+      2,
+      46,
+      0
+     ],
+     [
+      1,
+      12,
+      0,
+      105
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6,
+      "recall": 0.8,
+      "f1": 0.6857142857142857,
+      "support": 15
+     },
+     "light": {
+      "precision": 0.9505813953488372,
+      "recall": 0.638671875,
+      "f1": 0.764018691588785,
+      "support": 512
+     },
+     "deep": {
+      "precision": 0.8846153846153846,
+      "recall": 0.9583333333333334,
+      "f1": 0.9199999999999999,
+      "support": 48
+     },
+     "rem": {
+      "precision": 0.37906137184115524,
+      "recall": 0.8898305084745762,
+      "f1": 0.5316455696202531,
+      "support": 118
+     }
+    },
+    "signed_error_min": {
+     "tst": -2.5,
+     "deep": 2.0,
+     "rem": 79.5
+    },
+    "abs_error_min": {
+     "tst": 2.5,
+     "deep": 2.0,
+     "rem": 79.5
+    },
+    "accuracy": 0.7070707070707071
+   },
+   "P1696": {
+    "sessions": [
+     "00001683-100507"
+    ],
+    "epochs": 694,
+    "true_counts": {
+     "awake": 50,
+     "light": 473,
+     "deep": 111,
+     "rem": 60
+    },
+    "pred_counts": {
+     "awake": 52,
+     "light": 459,
+     "deep": 99,
+     "rem": 84
+    },
+    "confusion_true_by_pred": [
+     [
+      34,
+      16,
+      0,
+      0
+     ],
+     [
+      18,
+      417,
+      13,
+      25
+     ],
+     [
+      0,
+      24,
+      86,
+      1
+     ],
+     [
+      0,
+      2,
+      0,
+      58
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.6538461538461539,
+      "recall": 0.68,
+      "f1": 0.6666666666666666,
+      "support": 50
+     },
+     "light": {
+      "precision": 0.9084967320261438,
+      "recall": 0.8816067653276956,
+      "f1": 0.8948497854077254,
+      "support": 473
+     },
+     "deep": {
+      "precision": 0.8686868686868687,
+      "recall": 0.7747747747747747,
+      "f1": 0.8190476190476191,
+      "support": 111
+     },
+     "rem": {
+      "precision": 0.6904761904761905,
+      "recall": 0.9666666666666667,
+      "f1": 0.8055555555555556,
+      "support": 60
+     }
+    },
+    "signed_error_min": {
+     "tst": -1.0,
+     "deep": -6.0,
+     "rem": 12.0
+    },
+    "abs_error_min": {
+     "tst": 1.0,
+     "deep": 6.0,
+     "rem": 12.0
+    },
+    "accuracy": 0.8573487031700289
+   },
+   "P1700": {
+    "sessions": [
+     "00001687-100507"
+    ],
+    "epochs": 719,
+    "true_counts": {
+     "awake": 55,
+     "light": 562,
+     "deep": 47,
+     "rem": 55
+    },
+    "pred_counts": {
+     "awake": 51,
+     "light": 531,
+     "deep": 54,
+     "rem": 83
+    },
+    "confusion_true_by_pred": [
+     [
+      44,
+      9,
+      0,
+      2
+     ],
+     [
+      7,
+      518,
+      8,
+      29
+     ],
+     [
+      0,
+      1,
+      46,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      52
+     ]
+    ],
+    "per_stage": {
+     "awake": {
+      "precision": 0.8627450980392157,
+      "recall": 0.8,
+      "f1": 0.8301886792452831,
+      "support": 55
+     },
+     "light": {
+      "precision": 0.975517890772128,
+      "recall": 0.9217081850533808,
+      "f1": 0.9478499542543458,
+      "support": 562
+     },
+     "deep": {
+      "precision": 0.8518518518518519,
+      "recall": 0.9787234042553191,
+      "f1": 0.9108910891089108,
+      "support": 47
+     },
+     "rem": {
+      "precision": 0.6265060240963856,
+      "recall": 0.9454545454545454,
+      "f1": 0.753623188405797,
+      "support": 55
+     }
+    },
+    "signed_error_min": {
+     "tst": 2.0,
+     "deep": 3.5,
+     "rem": 14.0
+    },
+    "abs_error_min": {
+     "tst": 2.0,
+     "deep": 3.5,
+     "rem": 14.0
+    },
+    "accuracy": 0.9179415855354659
+   }
+  }
+ },
+ "probability_distributions": {
+  "context/val": {
+   "p_deep_when_predicted_deep_and_correct": {
+    "n": 102,
+    "p10": 0.9656553983688354,
+    "median": 0.9889154136180878,
+    "p90": 0.9988506734371185
+   },
+   "p_deep_when_predicted_deep_and_wrong": {
+    "n": 62,
+    "p10": 0.5984805166721344,
+    "median": 0.9395574927330017,
+    "p90": 0.9984103441238403
+   },
+   "p_deep_on_true_deep_epochs": {
+    "n": 305,
+    "p10": 0.0005152105004526675,
+    "median": 0.0035717724822461605,
+    "p90": 0.9972867131233215
+   },
+   "p_deep_on_true_light_epochs": {
+    "n": 2106,
+    "p10": 0.00021657657634932548,
+    "median": 0.0007251558708958328,
+    "p90": 0.017244800925254822
+   },
+   "reliability_deep": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2657,
+     "fraction_true_deep": 0.07602559277380504
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 18,
+     "fraction_true_deep": 0.05555555555555555
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 18,
+     "fraction_true_deep": 0.2777777777777778
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 146,
+     "fraction_true_deep": 0.6643835616438356
+    }
+   ],
+   "p_rem_when_predicted_rem_and_correct": {
+    "n": 18,
+    "p10": 0.5148101091384888,
+    "median": 0.6419828534126282,
+    "p90": 0.8627395868301392
+   },
+   "p_rem_when_predicted_rem_and_wrong": {
+    "n": 181,
+    "p10": 0.5472866296768188,
+    "median": 0.7373236417770386,
+    "p90": 0.9550654292106628
+   },
+   "p_rem_on_true_rem_epochs": {
+    "n": 217,
+    "p10": 0.0007628351566381753,
+    "median": 0.010569949634373188,
+    "p90": 0.4486116349697115
+   },
+   "p_rem_on_true_light_epochs": {
+    "n": 2106,
+    "p10": 0.0002527785545680672,
+    "median": 0.0036614284617826343,
+    "p90": 0.2518683224916458
+   },
+   "reliability_rem": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2554,
+     "fraction_true_rem": 0.07165231010180109
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 89,
+     "fraction_true_rem": 0.19101123595505617
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 87,
+     "fraction_true_rem": 0.13793103448275862
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 109,
+     "fraction_true_rem": 0.045871559633027525
+    }
+   ]
+  },
+  "context/test": {
+   "p_deep_when_predicted_deep_and_correct": {
+    "n": 51,
+    "p10": 0.6955706477165222,
+    "median": 0.9217184782028198,
+    "p90": 0.9691286683082581
+   },
+   "p_deep_when_predicted_deep_and_wrong": {
+    "n": 10,
+    "p10": 0.617351871728897,
+    "median": 0.733311653137207,
+    "p90": 0.8047593891620636
+   },
+   "p_deep_on_true_deep_epochs": {
+    "n": 377,
+    "p10": 0.00012064743787050247,
+    "median": 0.002588328905403614,
+    "p90": 0.8543243646621704
+   },
+   "p_deep_on_true_light_epochs": {
+    "n": 2238,
+    "p10": 0.00010910560013144277,
+    "median": 0.000512410479132086,
+    "p90": 0.005936405574902892
+   },
+   "reliability_deep": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 3081,
+     "fraction_true_deep": 0.10418695228821812
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 7,
+     "fraction_true_deep": 0.7142857142857143
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 11,
+     "fraction_true_deep": 0.6363636363636364
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 50,
+     "fraction_true_deep": 0.88
+    }
+   ],
+   "p_rem_when_predicted_rem_and_correct": {
+    "n": 59,
+    "p10": 0.7262673139572144,
+    "median": 0.9992654919624329,
+    "p90": 0.9997573256492615
+   },
+   "p_rem_when_predicted_rem_and_wrong": {
+    "n": 737,
+    "p10": 0.6085596561431885,
+    "median": 0.8992859125137329,
+    "p90": 0.9946372747421265
+   },
+   "p_rem_on_true_rem_epochs": {
+    "n": 287,
+    "p10": 0.0006663279491476715,
+    "median": 0.035206153988838196,
+    "p90": 0.999288022518158
+   },
+   "p_rem_on_true_light_epochs": {
+    "n": 2238,
+    "p10": 0.0004482908581849188,
+    "median": 0.022210989147424698,
+    "p90": 0.9313859879970551
+   },
+   "reliability_rem": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2194,
+     "fraction_true_rem": 0.08751139471285324
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 174,
+     "fraction_true_rem": 0.20689655172413793
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 115,
+     "fraction_true_rem": 0.05217391304347826
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 666,
+     "fraction_true_rem": 0.07957957957957958
+    }
+   ]
+  },
+  "pool/val": {
+   "p_deep_when_predicted_deep_and_correct": {
+    "n": 57,
+    "p10": 0.5550970315933228,
+    "median": 0.8377553820610046,
+    "p90": 0.9417803525924683
+   },
+   "p_deep_when_predicted_deep_and_wrong": {
+    "n": 105,
+    "p10": 0.5465920448303223,
+    "median": 0.7505272626876831,
+    "p90": 0.9639287471771241
+   },
+   "p_deep_on_true_deep_epochs": {
+    "n": 305,
+    "p10": 2.7565510026761335e-05,
+    "median": 0.002679996658116579,
+    "p90": 0.7816453218460084
+   },
+   "p_deep_on_true_light_epochs": {
+    "n": 2106,
+    "p10": 7.884526382895274e-07,
+    "median": 0.0002919589460361749,
+    "p90": 0.09008678048849106
+   },
+   "reliability_deep": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2630,
+     "fraction_true_deep": 0.08973384030418251
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 51,
+     "fraction_true_deep": 0.27450980392156865
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 56,
+     "fraction_true_deep": 0.30357142857142855
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 102,
+     "fraction_true_deep": 0.37254901960784315
+    }
+   ],
+   "p_rem_when_predicted_rem_and_correct": {
+    "n": 52,
+    "p10": 0.5469403326511383,
+    "median": 0.7495549619197845,
+    "p90": 0.9677813529968262
+   },
+   "p_rem_when_predicted_rem_and_wrong": {
+    "n": 170,
+    "p10": 0.5243979156017303,
+    "median": 0.7084775269031525,
+    "p90": 0.9479915261268616
+   },
+   "p_rem_on_true_rem_epochs": {
+    "n": 217,
+    "p10": 0.0012012320803478362,
+    "median": 0.08304806798696518,
+    "p90": 0.7621905326843262
+   },
+   "p_rem_on_true_light_epochs": {
+    "n": 2106,
+    "p10": 7.894725786172785e-05,
+    "median": 0.011667393613606691,
+    "p90": 0.37637878954410553
+   },
+   "reliability_rem": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2469,
+     "fraction_true_rem": 0.059943296881328476
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 153,
+     "fraction_true_rem": 0.11764705882352941
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 93,
+     "fraction_true_rem": 0.1827956989247312
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 124,
+     "fraction_true_rem": 0.27419354838709675
+    }
+   ]
+  },
+  "pool/test": {
+   "p_deep_when_predicted_deep_and_correct": {
+    "n": 4,
+    "p10": 0.48601793348789213,
+    "median": 0.4987766593694687,
+    "p90": 0.5841735422611237
+   },
+   "p_deep_when_predicted_deep_and_wrong": {
+    "n": 102,
+    "p10": 0.6843214273452759,
+    "median": 0.9852077662944794,
+    "p90": 0.9996514558792114
+   },
+   "p_deep_on_true_deep_epochs": {
+    "n": 377,
+    "p10": 1.1934420854231575e-06,
+    "median": 0.00042657414451241493,
+    "p90": 0.022889161109924384
+   },
+   "p_deep_on_true_light_epochs": {
+    "n": 2238,
+    "p10": 8.978673520232406e-07,
+    "median": 0.00025826638739090413,
+    "p90": 0.032801736146211596
+   },
+   "reliability_deep": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 3028,
+     "fraction_true_deep": 0.12285336856010567
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 19,
+     "fraction_true_deep": 0.15789473684210525
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 13,
+     "fraction_true_deep": 0.15384615384615385
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 89,
+     "fraction_true_deep": 0.0
+    }
+   ],
+   "p_rem_when_predicted_rem_and_correct": {
+    "n": 91,
+    "p10": 0.5660060048103333,
+    "median": 0.761576771736145,
+    "p90": 0.9644122123718262
+   },
+   "p_rem_when_predicted_rem_and_wrong": {
+    "n": 735,
+    "p10": 0.545675528049469,
+    "median": 0.6894717812538147,
+    "p90": 0.904641354084015
+   },
+   "p_rem_on_true_rem_epochs": {
+    "n": 287,
+    "p10": 0.0011980055598542097,
+    "median": 0.1759132593870163,
+    "p90": 0.8400755405426027
+   },
+   "p_rem_on_true_light_epochs": {
+    "n": 2238,
+    "p10": 1.902592612168519e-05,
+    "median": 0.07320242375135422,
+    "p90": 0.703520405292511
+   },
+   "reliability_rem": [
+    {
+     "p_range": [
+      0.0,
+      0.3
+     ],
+     "n": 2034,
+     "fraction_true_rem": 0.084070796460177
+    },
+    {
+     "p_range": [
+      0.3,
+      0.5
+     ],
+     "n": 299,
+     "fraction_true_rem": 0.08695652173913043
+    },
+    {
+     "p_range": [
+      0.5,
+      0.7
+     ],
+     "n": 412,
+     "fraction_true_rem": 0.0703883495145631
+    },
+    {
+     "p_range": [
+      0.7,
+      1.0
+     ],
+     "n": 404,
+     "fraction_true_rem": 0.15099009900990099
+    }
+   ]
+  }
+ },
+ "error_composition": {
+  "context/val": {
+   "false_rem_total": 181,
+   "false_rem_true_stage": {
+    "light": 143,
+    "awake": 11,
+    "deep": 27
+   },
+   "false_rem_by_rml_type": {
+    "NonREM2": 134,
+    "Wake": 11,
+    "NonREM3": 27,
+    "NonREM1": 9
+   },
+   "false_rem_by_participant": {
+    "P1069": 28,
+    "P1554": 9,
+    "P1586": 22,
+    "P1621": 122
+   },
+   "false_rem_position_in_night_quartiles": [
+    43,
+    96,
+    18,
+    24
+   ],
+   "false_rem_within_20_epochs_of_a_true_rem_epoch": 0.13812154696132597,
+   "false_rem_median_rms_dbfs": -36.35,
+   "all_epochs_median_rms_dbfs": -42.99,
+   "missed_deep_total": 203,
+   "missed_deep_predicted_as": {
+    "light": 175,
+    "awake": 1,
+    "rem": 27
+   },
+   "missed_deep_by_participant": {
+    "P1554": 78,
+    "P1586": 18,
+    "P1621": 107
+   },
+   "true_deep_by_participant": {
+    "P1554": 78,
+    "P1586": 72,
+    "P1621": 155
+   }
+  },
+  "context/test": {
+   "false_rem_total": 737,
+   "false_rem_true_stage": {
+    "light": 564,
+    "awake": 14,
+    "deep": 159
+   },
+   "false_rem_by_rml_type": {
+    "NonREM2": 510,
+    "NonREM1": 54,
+    "Wake": 14,
+    "NonREM3": 159
+   },
+   "false_rem_by_participant": {
+    "P1515": 93,
+    "P1617": 65,
+    "P1619": 156,
+    "P1669": 423
+   },
+   "false_rem_position_in_night_quartiles": [
+    163,
+    173,
+    153,
+    248
+   ],
+   "false_rem_within_20_epochs_of_a_true_rem_epoch": 0.14111261872455902,
+   "false_rem_median_rms_dbfs": -35.63,
+   "all_epochs_median_rms_dbfs": -35.2,
+   "missed_deep_total": 326,
+   "missed_deep_predicted_as": {
+    "light": 166,
+    "rem": 159,
+    "awake": 1
+   },
+   "missed_deep_by_participant": {
+    "P1617": 119,
+    "P1619": 72,
+    "P1669": 135
+   },
+   "true_deep_by_participant": {
+    "P1617": 170,
+    "P1619": 72,
+    "P1669": 135
+   }
+  },
+  "pool/val": {
+   "false_rem_total": 170,
+   "false_rem_true_stage": {
+    "awake": 21,
+    "light": 142,
+    "deep": 7
+   },
+   "false_rem_by_rml_type": {
+    "Wake": 21,
+    "NonREM2": 130,
+    "NonREM1": 12,
+    "NonREM3": 7
+   },
+   "false_rem_by_participant": {
+    "P1069": 29,
+    "P1554": 18,
+    "P1586": 17,
+    "P1621": 106
+   },
+   "false_rem_position_in_night_quartiles": [
+    34,
+    68,
+    46,
+    22
+   ],
+   "false_rem_within_20_epochs_of_a_true_rem_epoch": 0.09411764705882353,
+   "false_rem_median_rms_dbfs": -36.269999999999996,
+   "all_epochs_median_rms_dbfs": -42.99,
+   "missed_deep_total": 248,
+   "missed_deep_predicted_as": {
+    "light": 240,
+    "rem": 7,
+    "awake": 1
+   },
+   "missed_deep_by_participant": {
+    "P1554": 77,
+    "P1586": 64,
+    "P1621": 107
+   },
+   "true_deep_by_participant": {
+    "P1554": 78,
+    "P1586": 72,
+    "P1621": 155
+   }
+  },
+  "pool/test": {
+   "false_rem_total": 735,
+   "false_rem_true_stage": {
+    "light": 542,
+    "awake": 26,
+    "deep": 167
+   },
+   "false_rem_by_rml_type": {
+    "NonREM1": 104,
+    "NonREM2": 438,
+    "Wake": 26,
+    "NonREM3": 167
+   },
+   "false_rem_by_participant": {
+    "P1515": 55,
+    "P1617": 127,
+    "P1619": 187,
+    "P1669": 366
+   },
+   "false_rem_position_in_night_quartiles": [
+    178,
+    248,
+    178,
+    131
+   ],
+   "false_rem_within_20_epochs_of_a_true_rem_epoch": 0.13333333333333333,
+   "false_rem_median_rms_dbfs": -35.51,
+   "all_epochs_median_rms_dbfs": -35.2,
+   "missed_deep_total": 373,
+   "missed_deep_predicted_as": {
+    "light": 203,
+    "rem": 167,
+    "awake": 3
+   },
+   "missed_deep_by_participant": {
+    "P1617": 170,
+    "P1619": 68,
+    "P1669": 135
+   },
+   "true_deep_by_participant": {
+    "P1617": 170,
+    "P1619": 72,
+    "P1669": 135
+   }
+  }
+ },
+ "class_weight_prior_shift_hypothesis": {
+  "context/train": {
+   "reference_share": {
+    "awake": 0.0669,
+    "light": 0.7741,
+    "deep": 0.0763,
+    "rem": 0.0827
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0766,
+    "light": 0.6903,
+    "deep": 0.0904,
+    "rem": 0.1427
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.039,
+    "light": 0.7902,
+    "deep": 0.0755,
+    "rem": 0.0953
+   },
+   "macro_f1_as_trained": null
+  },
+  "context/val": {
+   "reference_share": {
+    "awake": 0.0743,
+    "light": 0.7418,
+    "deep": 0.1074,
+    "rem": 0.0764
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0722,
+    "light": 0.7999,
+    "deep": 0.0578,
+    "rem": 0.0701
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.0345,
+    "light": 0.907,
+    "deep": 0.0465,
+    "rem": 0.012
+   },
+   "macro_f1_as_trained": null
+  },
+  "context/test": {
+   "reference_share": {
+    "awake": 0.0784,
+    "light": 0.7107,
+    "deep": 0.1197,
+    "rem": 0.0911
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0943,
+    "light": 0.6335,
+    "deep": 0.0194,
+    "rem": 0.2528
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.0432,
+    "light": 0.8085,
+    "deep": 0.0124,
+    "rem": 0.1359
+   },
+   "macro_f1_as_trained": null
+  },
+  "pool/train": {
+   "reference_share": {
+    "awake": 0.0669,
+    "light": 0.7741,
+    "deep": 0.0763,
+    "rem": 0.0827
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0718,
+    "light": 0.723,
+    "deep": 0.0801,
+    "rem": 0.125
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.0344,
+    "light": 0.8391,
+    "deep": 0.0582,
+    "rem": 0.0682
+   },
+   "macro_f1_as_trained": null
+  },
+  "pool/val": {
+   "reference_share": {
+    "awake": 0.0743,
+    "light": 0.7418,
+    "deep": 0.1074,
+    "rem": 0.0764
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0648,
+    "light": 0.7999,
+    "deep": 0.0571,
+    "rem": 0.0782
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.0289,
+    "light": 0.9451,
+    "deep": 0.0137,
+    "rem": 0.0123
+   },
+   "macro_f1_as_trained": null
+  },
+  "pool/test": {
+   "reference_share": {
+    "awake": 0.0784,
+    "light": 0.7107,
+    "deep": 0.1197,
+    "rem": 0.0911
+   },
+   "predicted_share_as_trained": {
+    "awake": 0.0749,
+    "light": 0.6291,
+    "deep": 0.0337,
+    "rem": 0.2623
+   },
+   "predicted_share_if_class_weights_removed": {
+    "awake": 0.0365,
+    "light": 0.9108,
+    "deep": 0.0222,
+    "rem": 0.0305
+   },
+   "macro_f1_as_trained": null
+  }
+ },
+ "context_boundaries": {
+  "windows": 16274,
+  "windows_with_any_masked_neighbour": 184,
+  "masked_only_because_outside_session": 440,
+  "masked_because_unusable_audio": 20,
+  "window_indices_outside_own_session": 0,
+  "windows_first_epochs_have_masked_past": true
+ },
+ "checkpoint_selection": {
+  "context": {
+   "run": "context-02-L12-mean-lr0.001",
+   "best_epoch": 5,
+   "epochs_trained": 10,
+   "val_macro_f1_by_epoch": [
+    0.449,
+    0.377,
+    0.337,
+    0.416,
+    0.457,
+    0.474,
+    0.409,
+    0.437,
+    0.454,
+    0.45
+   ],
+   "val_kappa_by_epoch": [
+    0.2,
+    0.187,
+    0.155,
+    0.218,
+    0.296,
+    0.286,
+    0.261,
+    0.244,
+    0.277,
+    0.262
+   ],
+   "train_loss_by_epoch": [
+    0.94,
+    0.58,
+    0.468,
+    0.42,
+    0.357,
+    0.329,
+    0.3,
+    0.288,
+    0.26,
+    0.248
+   ],
+   "val_best_macro_f1_all_sweep_runs": {
+    "context-03-L12-attention-lr0.001": 0.463,
+    "context-01-L6-attention-lr0.001": 0.465,
+    "context-00-L6-mean-lr0.001": 0.46,
+    "context-02-L12-mean-lr0.001": 0.474
+   }
+  },
+  "pool": {
+   "run": "pool-01-L6-attention-lr0.001",
+   "best_epoch": 11,
+   "epochs_trained": 15,
+   "val_macro_f1_by_epoch": [
+    0.39,
+    0.369,
+    0.403,
+    0.41,
+    0.406,
+    0.405,
+    0.419,
+    0.441,
+    0.444,
+    0.447,
+    0.406,
+    0.447,
+    0.412,
+    0.415,
+    0.415
+   ],
+   "val_kappa_by_epoch": [
+    0.172,
+    0.153,
+    0.173,
+    0.2,
+    0.192,
+    0.187,
+    0.213,
+    0.23,
+    0.245,
+    0.227,
+    0.184,
+    0.237,
+    0.206,
+    0.203,
+    0.202
+   ],
+   "train_loss_by_epoch": [
+    0.954,
+    0.672,
+    0.594,
+    0.544,
+    0.51,
+    0.474,
+    0.448,
+    0.419,
+    0.416,
+    0.394,
+    0.372,
+    0.368,
+    0.347,
+    0.336,
+    0.317
+   ],
+   "val_best_macro_f1_all_sweep_runs": {
+    "pool-02-L12-mean-lr0.001": 0.353,
+    "pool-01-L6-attention-lr0.001": 0.447,
+    "pool-00-L6-mean-lr0.001": 0.367,
+    "pool-03-L12-attention-lr0.001": 0.428
+   }
+  }
+ }
+}
