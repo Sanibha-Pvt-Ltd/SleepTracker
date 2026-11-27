@@ -1,0 +1,815 @@
+{"roots_installed":0,"app_name":"LinkedIn","timestamp":"2026-10-23 02:46:36.00 +0530","app_version":"2026.1016.1546","slice_uuid":"40B5E4CB-FE6D-3171-BC70-5E457889B58E","adam_id":"288429040","build_version":"9.32.4918","bundleID":"com.linkedin.LinkedIn","duration_ms":"21399078","is_first_party":0,"share_with_app_devs":0,"bug_type":"145","os_version":"iPhone OS 27.0.1 (24A446)","distributor_id":"com.apple.AppStore","name":"LinkedIn","incident_id":"B9C82003-A6F4-403B-BCA1-E7555F457494"}
+Date/Time:        2026-10-22 20:49:47.836 +0530
+End time:         2026-10-23 02:46:26.913 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: B9C82003-A6F4-403B-BCA1-E7555F457494
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+
+Command:          LinkedIn
+Path:             /private/var/containers/Bundle/Application/9FDF1A0A-54FB-4DC1-991F-ECA25D52BA98/LinkedIn.app/LinkedIn
+Identifier:       com.linkedin.LinkedIn
+Version:          2026.1016.1546 (9.32.4918)
+Adam ID:          288429040
+Is First Party:   No
+Beta Identifier:  799159A2-2741-49A1-BCFF-A8DB100B3EC4
+Resource Coalition: "com.linkedin.LinkedIn"(2682)
+On Behalf Of:     24 samples UNKNOWN [37, 328] (20 samples originated by UNKNOWN [37, 8780, 10195], 4 samples originated by LinkedIn [9378])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+PID:              9378
+
+Event:            disk writes
+Action taken:     none
+Writes:           4294.97 MB of file backed memory dirtied over 21399 seconds (200.71 KB per second average), exceeding limit of 49.71 KB per second over 86400 seconds
+Writes limit:     4294.97 MB
+Limit duration:   86400s
+Writes caused:    4294.97 MB
+Writes duration:  21399s
+Duration:         21399.08s
+Duration Sampled: 19069.45s (event starts 2328.18s before samples, event ends 1.45s after samples)
+Steps:            299 (2095 samples lost, 10.49 MB/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 8.66% (592.39 MB / 6840.47 MB)
+
+Advisory levels:  Battery -> 2, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  5668.96 MB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 62.87% (12574/20000, 10021 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  298  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+  276  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+  276  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+  276  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+  276  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+  149  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+  149  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+  148  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+  126  ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 4844268) [0x1134feaec]
+  57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27946756) [0x114b06f04]
+  57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+  57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+  57   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+  33   ??? (libsqlite3.dylib + 208236) [0x1a8c90d6c]
+  24   ??? (libsqlite3.dylib + 314500) [0x1a8caac84]
+  24   ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+  24   ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+  24   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+  24   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+
+
+Powerstats for:   LinkedIn [9378]
+UUID:             40B5E4CB-FE6D-3171-BC70-5E457889B58E
+Path:             /private/var/containers/Bundle/Application/9FDF1A0A-54FB-4DC1-991F-ECA25D52BA98/LinkedIn.app/LinkedIn
+Identifier:       com.linkedin.LinkedIn
+Version:          2026.1016.1546 (9.32.4918)
+Adam ID:          288429040
+Is First Party:   No
+Beta Identifier:  799159A2-2741-49A1-BCFF-A8DB100B3EC4
+Resource Coalition: 299 samples "com.linkedin.LinkedIn"(2682)
+On Behalf Of:     24 samples UNKNOWN [37, 328] (20 samples originated by UNKNOWN [37, 8780, 10195], 4 samples originated by LinkedIn [9378])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+UID:              501
+Footprint:        41.05 MB -> 2131.41 MB (+2090.36 MB)
+Pageins:          40289 pages
+Start time:       2026-10-22 21:28:36.020 +0530
+End time:         2026-10-23 02:46:25.465 +0530
+Num samples:      299 (100%)
+Energy:           506.50 mWh
+Num threads:      244
+Primary state:    166 samples Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Default, Requested Thread QoS Default, Override Thread QoS Unspecified, p-core
+User Activity:    0 samples Idle, 299 samples Active
+Power Source:     299 samples on Battery, 0 samples on AC
+  298  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    276  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+      276  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+        276  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+          276  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+            149  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+              149  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                148  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  126  ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 4844268) [0x1134feaec]
+                    57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27946756) [0x114b06f04]
+                      57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                        57   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                          57   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            33   ??? (libsqlite3.dylib + 208236) [0x1a8c90d6c]
+                              24   ??? (libsqlite3.dylib + 314500) [0x1a8caac84]
+                                24   ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                  24   ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                    24   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      24   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        4    <e-core>
+                                        1    <on behalf of UNKNOWN [37] (originated by LinkedIn [9378])>
+                              9    ??? (libsqlite3.dylib + 314704) [0x1a8caad50]
+                                6    ??? (libsqlite3.dylib + 325992) [0x1a8cad968]
+                                  6    ??? (libsqlite3.dylib + 413700) [0x1a8cc3004]
+                                    6    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                      6    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                        6    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          6    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            1    <e-core>
+                                3    ??? (libsqlite3.dylib + 323068) [0x1a8cacdfc]
+                                  3    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                    3    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                      3    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                        3    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                            24   ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                              24   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                24   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  24   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    23   ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                      23   ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                        23   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          23   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            3    <on behalf of UNKNOWN [37] (originated by LinkedIn [9378])>
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Non-Frontmost App, Effective Thread QoS Background, e-core>
+                                            1    <e-core>
+                                    1    ??? (libsqlite3.dylib + 331448) [0x1a8caeeb8]
+                                      1    ??? (libsqlite3.dylib + 373584) [0x1a8cb9350]
+                                        1    ??? (libsystem_kernel.dylib + 33388) [0x2428c026c]
+                    54   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27943772) [0x114b0635c]
+                      54   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                        54   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                          54   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            24   ??? (libsqlite3.dylib + 209468) [0x1a8c9123c]
+                              24   ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                24   ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                  24   ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                    24   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      24   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        4    <e-core>
+                                        2    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37])>
+                                        1    <on behalf of UNKNOWN [328] (originated by UNKNOWN [8780])>
+                            16   ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                              16   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                16   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  16   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    13   ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                      13   ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                        13   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          13   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            2    <e-core>
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37])>
+                                    3    ??? (libsqlite3.dylib + 331448) [0x1a8caeeb8]
+                                      3    ??? (libsqlite3.dylib + 373584) [0x1a8cb9350]
+                                        3    ??? (libsystem_kernel.dylib + 33388) [0x2428c026c]
+                                          1    <e-core>
+                            14   ??? (libsqlite3.dylib + 220316) [0x1a8c93c9c]
+                              13   ??? (libsqlite3.dylib + 328748) [0x1a8cae42c]
+                                10   ??? (libsqlite3.dylib + 317604) [0x1a8cab8a4]
+                                  10   ??? (libsqlite3.dylib + 355536) [0x1a8cb4cd0]
+                                    10   ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                      10   ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                        10   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          10   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            5    <e-core>
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37])>
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [10195]), e-core>
+                                2    ??? (libsqlite3.dylib + 317904) [0x1a8cab9d0]
+                                  2    ??? (libsqlite3.dylib + 355536) [0x1a8cb4cd0]
+                                    2    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                      2    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                        2    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          2    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                1    ??? (libsqlite3.dylib + 317472) [0x1a8cab820]
+                                  1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                    1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                      1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                        1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                          1    <e-core>
+                              1    ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                  1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                    1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        1    <e-core>
+                    11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27953636) [0x114b089e4]
+                      11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                        11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                          11   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            6    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                              6    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                6    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  6    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    6    ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                      6    ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                        6    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          6    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37])>
+                                            1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Non-Frontmost App, Effective Thread QoS Background, e-core>
+                            5    ??? (libsqlite3.dylib + 220316) [0x1a8c93c9c]
+                              5    ??? (libsqlite3.dylib + 781124) [0x1a8d1cb44]
+                                4    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                  4    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                    4    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      4    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        1    <e-core>
+                                1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                  1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                    1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                    2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27910004) [0x114afdf74]
+                      2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879776) [0x114beaba0]
+                        2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28878860) [0x114bea80c]
+                          2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                            2    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                              2    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                                  2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879004) [0x114bea89c]
+                                    2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28880084) [0x114beacd4]
+                                      2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28860748) [0x114be614c]
+                                        2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                          2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                            2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                              2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                                1    ??? (libsqlite3.dylib + 191240) [0x1a8c8cb08]
+                                                  1    ??? (libsqlite3.dylib + 333292) [0x1a8caf5ec]
+                                                    1    ??? (libsqlite3.dylib + 572232) [0x1a8ce9b48]
+                                                      1    ??? (libsqlite3.dylib + 1233348) [0x1a8d8b1c4]
+                                                        1    ??? (libsqlite3.dylib + 412596) [0x1a8cc2bb4]
+                                                          1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                            1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                                  1    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                                    1    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                      1    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                        1    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                          1    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                            1    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                              1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                                1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                    1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27951260) [0x114b0809c]
+                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                          1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            1    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                              1    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                1    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  1    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    1    ??? (libsqlite3.dylib + 331448) [0x1a8caeeb8]
+                                      1    ??? (libsqlite3.dylib + 373584) [0x1a8cb9350]
+                                        1    ??? (libsystem_kernel.dylib + 33388) [0x2428c026c]
+                                          1    <e-core>
+                    1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27908116) [0x114afd814]
+                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879776) [0x114beaba0]
+                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28878860) [0x114bea80c]
+                          1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                            1    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                              1    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                                  1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879004) [0x114bea89c]
+                                    1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28880084) [0x114beacd4]
+                                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28860748) [0x114be614c]
+                                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                          1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                            1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                              1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                                1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                                  1    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                                    1    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                      1    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                        1    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                          1    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                            1    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                              1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                                1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                                  1    <e-core>
+                  11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26769412) [0x1149e7804]
+                    11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                      11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                        11   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                          11   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            7    ??? (libsqlite3.dylib + 208236) [0x1a8c90d6c]
+                              6    ??? (libsqlite3.dylib + 314500) [0x1a8caac84]
+                                3    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                  3    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                    3    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      3    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        3    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                3    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                  3    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                    3    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      3    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                        1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                              1    ??? (libsqlite3.dylib + 314704) [0x1a8caad50]
+                                1    ??? (libsqlite3.dylib + 325992) [0x1a8cad968]
+                                  1    ??? (libsqlite3.dylib + 413700) [0x1a8cc3004]
+                                    1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                      1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                        1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                            4    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                              4    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                4    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  4    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    2    ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                      2    ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                        2    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          2    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                    2    ??? (libsqlite3.dylib + 331448) [0x1a8caeeb8]
+                                      2    ??? (libsqlite3.dylib + 373584) [0x1a8cb9350]
+                                        2    ??? (libsystem_kernel.dylib + 33388) [0x2428c026c]
+                                          2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27100636) [0x114a385dc]
+                    6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27103676) [0x114a391bc]
+                      6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26757532) [0x1149e499c]
+                        6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26770476) [0x1149e7c2c]
+                          6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26754552) [0x1149e3df8]
+                            6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26770884) [0x1149e7dc4]
+                              6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                  6    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                    6    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                      4    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                                        4    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                          4    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                            4    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                              3    ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                                3    ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                                  3    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                    3    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                      3    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                              1    ??? (libsqlite3.dylib + 331416) [0x1a8caee98]
+                                                1    ??? (libsqlite3.dylib + 723196) [0x1a8d0e8fc]
+                                                  1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                                    1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                                      1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                        1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                          1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                      1    ??? (libsqlite3.dylib + 220316) [0x1a8c93c9c]
+                                        1    ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                          1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                            1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                              1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                  1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                      1    ??? (libsqlite3.dylib + 209468) [0x1a8c9123c]
+                                        1    ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                          1    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                            1    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                              1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                  1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  5    ??? (LinkedIn + 77951132) [0x108ddf09c]
+                    5    ??? (LinkedIn + 77944224) [0x108ddd5a0]
+                      5    ??? (LinkedIn + 77942892) [0x108ddd06c]
+                        5    ??? (LinkedIn + 77980896) [0x108de64e0]
+                          5    ??? (LinkedIn + 77980432) [0x108de6310]
+                            5    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30261620) [0x114d3c174]
+                              5    ??? (LinkedIn + 77980664) [0x108de63f8]
+                                5    ??? (LinkedIn + 77973128) [0x108de4688]
+                                  5    ??? (LinkedIn + 78066184) [0x108dfb208]
+                                    5    ??? (LinkedIn + 78026864) [0x108df1870]
+                                      5    ??? (LinkedIn + 78032076) [0x108df2ccc]
+                                        5    ??? (LinkedIn + 78027932) [0x108df1c9c]
+                                          5    ??? (Foundation + 550828) [0x18b5247ac]
+                                            5    ??? (Foundation + 578184) [0x18b52b288]
+                                              5    ??? (Foundation + 565908) [0x18b528294]
+                                                5    ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                                  5    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                1    ??? (libdispatch.dylib + 72912) [0x1b94c2cd0]
+                  1    ??? (CFNetwork + 557392) [0x1977b3150]
+                    1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                      1    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                        1    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                          1    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                            1    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                              1    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                1    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                  1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                    1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                      1    <Effective Thread QoS Utility, Requested Thread QoS Utility>
+            125  ??? (libdispatch.dylib + 43508) [0x1b94bb9f4]
+              125  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                125  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  49   ??? (LinkedIn + 78031032) [0x108df28b8]
+                    49   ??? (LinkedIn + 78027932) [0x108df1c9c]
+                      49   ??? (Foundation + 550828) [0x18b5247ac]
+                        49   ??? (Foundation + 578184) [0x18b52b288]
+                          49   ??? (Foundation + 565908) [0x18b528294]
+                            49   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                              11   <e-core>
+                              4    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                              2    <Effective Thread QoS User Initiated>
+                              1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                              1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                  23   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22550288) [0x1145e1710]
+                    23   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22555860) [0x1145e2cd4]
+                      23   ??? (Foundation + 550828) [0x18b5247ac]
+                        23   ??? (Foundation + 578184) [0x18b52b288]
+                          21   ??? (Foundation + 565908) [0x18b528294]
+                            21   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                              20   <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                              1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                          2    ??? (Foundation + 569436) [0x18b52905c]
+                            2    ??? (Foundation + 455252) [0x18b50d254]
+                              2    ??? (libsystem_kernel.dylib + 21680) [0x2428bd4b0]
+                                2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  16   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 29834904) [0x114cd3e98]
+                    9    ??? (LinkedIn + 75547592) [0x108b943c8]
+                      8    ??? (LinkedIn + 75552444) [0x108b956bc]
+                        8    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                          6    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                          1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                          1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                      1    ??? (LinkedIn + 75552472) [0x108b956d8]
+                        1    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                          1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                    7    ??? (LinkedIn + 75547684) [0x108b94424]
+                      7    ??? (LinkedIn + 75544996) [0x108b939a4]
+                        7    ??? (LinkedIn + 75544380) [0x108b9373c]
+                          7    ??? (LinkedIn + 75528504) [0x108b8f938]
+                            7    ??? (LinkedIn + 75547592) [0x108b943c8]
+                              7    ??? (LinkedIn + 75552444) [0x108b956bc]
+                                7    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                                  5    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                  2    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Non-Frontmost App, Effective Thread QoS Background, Requested Thread QoS User Initiated, e-core>
+                  11   ??? (LinkedIn + 830324) [0x104452b74]
+                    9    ??? (LinkedIn + 71118900) [0x10875b034]
+                      9    ??? (LinkedIn + 71130072) [0x10875dbd8]
+                        6    ??? (LinkedIn + 75547592) [0x108b943c8]
+                          6    ??? (LinkedIn + 75552444) [0x108b956bc]
+                            5    ??? (libsystem_kernel.dylib + 29384) [0x2428bf2c8]
+                              4    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                              1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                            1    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                              1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                        3    ??? (LinkedIn + 75547684) [0x108b94424]
+                          3    ??? (LinkedIn + 75544996) [0x108b939a4]
+                            3    ??? (LinkedIn + 75544380) [0x108b9373c]
+                              3    ??? (LinkedIn + 75528504) [0x108b8f938]
+                                3    ??? (LinkedIn + 75547592) [0x108b943c8]
+                                  2    ??? (LinkedIn + 75552472) [0x108b956d8]
+                                    2    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                                      2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                  1    ??? (LinkedIn + 75552444) [0x108b956bc]
+                                    1    ??? (libsystem_kernel.dylib + 29384) [0x2428bf2c8]
+                                      1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                    2    ??? (LinkedIn + 19135992) [0x1055c7df8]
+                      2    ??? (LinkedIn + 75547684) [0x108b94424]
+                        2    ??? (LinkedIn + 75544996) [0x108b939a4]
+                          2    ??? (LinkedIn + 75544380) [0x108b9373c]
+                            2    ??? (LinkedIn + 75528504) [0x108b8f938]
+                              2    ??? (LinkedIn + 75547592) [0x108b943c8]
+                                2    ??? (LinkedIn + 75552444) [0x108b956bc]
+                                  2    ??? (libsystem_kernel.dylib + 28000) [0x2428bed60]
+                                    2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  10   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 5117560) [0x113541678]
+                    10   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 5057940) [0x113532d94]
+                      10   ??? (Foundation + 1458692) [0x18b602204]
+                        10   ??? (Foundation + 2245316) [0x18b6c22c4]
+                          10   ??? (Foundation + 187388) [0x18b4cbbfc]
+                            10   ??? (Foundation + 624932) [0x18b536924]
+                              10   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                6    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                2    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                                1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Non-Frontmost App, Effective Thread QoS Background, Requested Thread QoS User Initiated, e-core>
+                                1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                  8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30169712) [0x114d25a70]
+                    8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30168096) [0x114d25420]
+                      8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22220096) [0x114590d40]
+                        8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22218500) [0x114590704]
+                          8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22186208) [0x1145888e0]
+                            8    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 22193512) [0x11458a568]
+                              8    ??? (Foundation + 550828) [0x18b5247ac]
+                                8    ??? (Foundation + 578184) [0x18b52b288]
+                                  8    ??? (Foundation + 565908) [0x18b528294]
+                                    7    ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                      5    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                      2    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                                    1    ??? (libsystem_kernel.dylib + 33388) [0x2428c026c]
+                                      1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  5    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 1926852) [0x1132366c4]
+                    5    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 1927140) [0x1132367e4]
+                      5    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296816) [0x114d44af0]
+                        5    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                          5    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                            3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30297124) [0x114d44c24]
+                              3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                  3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                    3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                      3    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                        3    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                          3    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                            3    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                              3    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                3    ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                                  3    ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                                    3    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                      3    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                        3    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                            2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30297072) [0x114d44bf0]
+                              2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 1927456) [0x113236920]
+                                2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 2286204) [0x11328e27c]
+                                  2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 1903868) [0x113230cfc]
+                                    2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 2047548) [0x113253e3c]
+                                      2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                        2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                          2    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                            2    ??? (libsqlite3.dylib + 214668) [0x1a8c9268c]
+                                              2    ??? (libsqlite3.dylib + 314500) [0x1a8caac84]
+                                                1    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                                  1    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                                    1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                      1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                        1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                                1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                                  1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                                    1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                      1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                        1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                  3    ??? (LinkedIn + 77962492) [0x108de1cfc]
+                    3    ??? (LinkedIn + 78056128) [0x108df8ac0]
+                      3    ??? (Foundation + 889804) [0x18b5773cc]
+                        3    ??? (Foundation + 7120768) [0x18bb68780]
+                          3    ??? (Foundation + 4008816) [0x18b870b70]
+                            3    ??? (Foundation + 880828) [0x18b5750bc]
+                              3    ??? (Foundation + 881032) [0x18b575188]
+                                3    ??? (libremovefile.dylib + 2744) [0x2cd676ab8]
+                                  3    ??? (libremovefile.dylib + 3760) [0x2cd676eb0]
+                                    3    ??? (libsystem_kernel.dylib + 25796) [0x2428be4c4]
+                                      1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                      1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+                                      1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, e-core>
+            2    ??? (libdispatch.dylib + 42768) [0x1b94bb710]
+              2    ??? (libdispatch.dylib + 100980) [0x1b94c9a74]
+                2    ??? (libdispatch.dylib + 105392) [0x1b94cabb0]
+                  2    ??? (libdispatch.dylib + 26368) [0x1b94b7700]
+                    2    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28858628) [0x114be5904]
+                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28850892) [0x114be3acc]
+                          1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                            1    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                              1    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                                  1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28851172) [0x114be3be4]
+                                    1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28865988) [0x114be75c4]
+                                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                          1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                            1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                              1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                                1    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                                  1    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                    1    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                      1    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                        1    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                          1    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                            1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                              1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27101256) [0x114a38848]
+                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27103676) [0x114a391bc]
+                          1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26757532) [0x1149e499c]
+                            1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26770476) [0x1149e7c2c]
+                              1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26754552) [0x1149e3df8]
+                                1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 26770884) [0x1149e7dc4]
+                                  1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                    1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                      1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                        1    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                          1    ??? (libsqlite3.dylib + 209468) [0x1a8c9123c]
+                                            1    ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                              1    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                                1    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                                  1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                    1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                      1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+    22   ??? (libsystem_pthread.dylib + 4604) [0x18aefb1fc]
+      22   ??? (libdispatch.dylib + 86244) [0x1b94c60e4]
+        18   ??? (libdispatch.dylib + 84320) [0x1b94c5960]
+          18   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+            18   ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+              14   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 27145536) [0x114a43540]
+                14   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879776) [0x114beaba0]
+                  14   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28878860) [0x114bea80c]
+                    14   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                      12   ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                        12   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                          12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                            12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879004) [0x114bea89c]
+                              12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28880084) [0x114beacd4]
+                                12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28860748) [0x114be614c]
+                                  12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                    12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                      12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                        12   ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                          12   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                            12   ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                              12   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                12   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                  12   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                    12   ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                      12   ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                        12   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                          12   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                            12   <Effective Thread QoS Utility, Requested Thread QoS Utility, e-core>
+                      2    ??? (libdispatch.dylib + 73704) [0x1b94c2fe8]
+                        2    ??? (libdispatch.dylib + 75264) [0x1b94c3600]
+                          2    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                            2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                              2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28879004) [0x114bea89c]
+                                2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28880084) [0x114beacd4]
+                                  2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28860748) [0x114be614c]
+                                    2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                      2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                        2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                          2    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                            2    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                              2    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                                2    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                  2    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                    2    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                      2    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                        1    ??? (libsqlite3.dylib + 722396) [0x1a8d0e5dc]
+                                                          1    ??? (libsqlite3.dylib + 724608) [0x1a8d0ee80]
+                                                            1    ??? (libsystem_kernel.dylib + 33628) [0x2428c035c]
+                                                              1    <Effective Thread QoS Utility, Requested Thread QoS Utility>
+                                                        1    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                          1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                            1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                              1    <Effective Thread QoS Utility, Requested Thread QoS Utility, e-core>
+              4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28878420) [0x114bea654]
+                4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                  4    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                    4    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                      4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                        4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28878544) [0x114bea6d0]
+                          4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28881224) [0x114beb148]
+                            4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 28863588) [0x114be6c64]
+                              4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30277912) [0x114d40118]
+                                4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30276136) [0x114d3fa28]
+                                  4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                    4    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                      4    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                        4    ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                          4    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                            4    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                              4    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                4    ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                  4    ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                    4    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                      4    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                        4    <Effective Thread QoS Utility, Requested Thread QoS Utility, e-core>
+        4    ??? (libdispatch.dylib + 84472) [0x1b94c59f8]
+          3    ??? (libdispatch.dylib + 25680) [0x1b94b7450]
+            3    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+              3    ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                3    ??? (LinkedIn + 62992232) [0x107f9af68]
+                  3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296488) [0x114d449a8]
+                    3    ??? (libdispatch.dylib + 73704) [0x1b94c2fe8]
+                      3    ??? (libdispatch.dylib + 75264) [0x1b94c3600]
+                        3    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                          3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30296616) [0x114d44a28]
+                            3    ??? (LinkedIn + 62992724) [0x107f9b154]
+                              3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30275968) [0x114d3f980]
+                                3    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30301576) [0x114d45d88]
+                                  3    ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                    2    ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                                      2    ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                        2    ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                          2    ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                            1    ??? (libsqlite3.dylib + 331472) [0x1a8caeed0]
+                                              1    ??? (libsqlite3.dylib + 374084) [0x1a8cb9544]
+                                                1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                  1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                    1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                            1    ??? (libsqlite3.dylib + 331416) [0x1a8caee98]
+                                              1    ??? (libsqlite3.dylib + 723196) [0x1a8d0e8fc]
+                                                1    ??? (libsqlite3.dylib + 315624) [0x1a8cab0e8]
+                                                  1    ??? (libsqlite3.dylib + 719096) [0x1a8d0d8f8]
+                                                    1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                      1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                        1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                                    1    ??? (libsqlite3.dylib + 209468) [0x1a8c9123c]
+                                      1    ??? (libsqlite3.dylib + 328692) [0x1a8cae3f4]
+                                        1    ??? (libsqlite3.dylib + 316176) [0x1a8cab310]
+                                          1    ??? (libsqlite3.dylib + 371816) [0x1a8cb8c68]
+                                            1    ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                              1    ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                1    <on behalf of UNKNOWN [37] (originated by UNKNOWN [37]), Effective Thread QoS User Interactive, Requested Thread QoS User Initiated>
+          1    ??? (libdispatch.dylib + 23996) [0x1b94b6dbc]
+            1    ??? (libdispatch.dylib + 26368) [0x1b94b7700]
+              1    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                1    ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  1    ??? (LinkedIn + 77951132) [0x108ddf09c]
+                    1    ??? (LinkedIn + 77944224) [0x108ddd5a0]
+                      1    ??? (LinkedIn + 77942892) [0x108ddd06c]
+                        1    ??? (LinkedIn + 77980896) [0x108de64e0]
+                          1    ??? (LinkedIn + 77980432) [0x108de6310]
+                            1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30261620) [0x114d3c174]
+                              1    ??? (LinkedIn + 77980664) [0x108de63f8]
+                                1    ??? (LinkedIn + 77973128) [0x108de4688]
+                                  1    ??? (LinkedIn + 78066184) [0x108dfb208]
+                                    1    ??? (LinkedIn + 78026864) [0x108df1870]
+                                      1    ??? (LinkedIn + 78032076) [0x108df2ccc]
+                                        1    ??? (LinkedIn + 78027932) [0x108df1c9c]
+                                          1    ??? (Foundation + 550828) [0x18b5247ac]
+                                            1    ??? (Foundation + 578184) [0x18b52b288]
+                                              1    ??? (Foundation + 565908) [0x18b528294]
+                                                1    ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                                  1    <Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+  1    ??? (dyld + 21944) [0x18ae475b8]
+    1    ??? (LinkedIn + 164068) [0x1043b00e4]
+      1    ??? (UIKitCore + 762316) [0x18f2d41cc]
+        1    ??? (GraphicsServices + 3876) [0x2356b8f24]
+          1    ??? (CoreFoundation + 243700) [0x18aff67f4]
+            1    ??? (CoreFoundation + 239756) [0x18aff588c]
+              1    ??? (CoreFoundation + 300960) [0x18b0047a0]
+                1    ??? (libdispatch.dylib + 69700) [0x1b94c2044]
+                  1    ??? (libdispatch.dylib + 70516) [0x1b94c2374]
+                    1    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                      1    ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                        1    ??? (UIKitCore + 6357692) [0x18f82a2bc]
+                          1    ??? (UIKitCore + 6358652) [0x18f82a67c]
+                            1    ??? (UIKitCore + 3382428) [0x18f553c9c]
+                              1    ??? (UIKitCore + 11398076) [0x18fcf8bbc]
+                                1    ??? (UIKitCore + 3251468) [0x18f533d0c]
+                                  1    ??? (UIKitCore + 148196) [0x18f23e2e4]
+                                    1    ??? (UIKitCore + 11397400) [0x18fcf8918]
+                                      1    ??? (UIKitCore + 4503752) [0x18f6658c8]
+                                        1    ??? (UIKitCore + 4503500) [0x18f6657cc]
+                                          1    ??? (UIKitCore + 3275996) [0x18f539cdc]
+                                            1    ??? (UIKitCore + 4504080) [0x18f665a10]
+                                              1    ??? (UIKitCore + 4504528) [0x18f665bd0]
+                                                1    ??? (UIKitCore + 4504400) [0x18f665b50]
+                                                  1    ??? (LinkedIn + 70398208) [0x1086ab100]
+                                                    1    ??? (LinkedIn + 70398600) [0x1086ab288]
+                                                      1    ??? (LinkedIn + 70399140) [0x1086ab4a4]
+                                                        1    ??? (LinkedIn + 70762148) [0x108703ea4]
+                                                          1    ??? (LinkedIn + 70761820) [0x108703d5c]
+                                                            1    ??? (LinkedIn + 70765264) [0x108704ad0]
+                                                              1    ??? (LinkedIn + 70770176) [0x108705e00]
+                                                                1    ??? (LinkedIn + 70775092) [0x108707134]
+                                                                  1    ??? (LinkedIn + 70817240) [0x1087115d8]
+                                                                    1    ??? (LinkedIn + 70817920) [0x108711880]
+                                                                      1    ??? (LinkedIn + 68902176) [0x10853dd20]
+                                                                        1    ??? (LinkedIn + 68910628) [0x10853fe24]
+                                                                          1    ??? (LinkedIn + 68846924) [0x10853054c]
+                                                                            1    ??? (LinkedIn + 68849144) [0x108530df8]
+                                                                              1    ??? (LinkedIn + 70109624) [0x1086649b8]
+                                                                                1    ??? (LinkedIn + 70092252) [0x1086605dc]
+                                                                                  1    ??? (LinkedIn + 60238000) [0x107cfa8b0]
+                                                                                    1    ??? (LinkedIn + 77256648) [0x108d357c8]
+                                                                                      1    ??? (LinkedIn + 77253684) [0x108d34c34]
+                                                                                        1    ??? (<303ACF56-4309-3563-BBAC-1EBD82E2555D> + 30262692) [0x114d3c5a4]
+                                                                                          1    ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                                                                                            1    ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                                                                              1    ??? (LinkedIn + 77253848) [0x108d34cd8]
+                                                                                                1    ??? (LinkedIn + 60212252) [0x107cf441c]
+                                                                                                  1    ??? (LinkedIn + 77656524) [0x108d971cc]
+                                                                                                    1    ??? (LinkedIn + 77931144) [0x108dda288]
+                                                                                                      1    ??? (libobjc.A.dylib + 23508) [0x18adc9bd4]
+                                                                                                        1    ??? (libobjc.A.dylib + 15284) [0x18adc7bb4]
+                                                                                                          1    ??? (libobjc.A.dylib + 33704) [0x18adcc3a8]
+                                                                                                            1    ??? (LinkedIn + 78019524) [0x108defbc4]
+                                                                                                              1    ??? (LinkedIn + 77988484) [0x108de8284]
+                                                                                                                1    ??? (libobjc.A.dylib + 23508) [0x18adc9bd4]
+                                                                                                                  1    ??? (libobjc.A.dylib + 15284) [0x18adc7bb4]
+                                                                                                                    1    ??? (libobjc.A.dylib + 33704) [0x18adcc3a8]
+                                                                                                                      1    ??? (LinkedIn + 78000408) [0x108deb118]
+                                                                                                                        1    ??? (LinkedIn + 78025220) [0x108df1204]
+                                                                                                                          1    ??? (Foundation + 889804) [0x18b5773cc]
+                                                                                                                            1    ??? (Foundation + 7120768) [0x18bb68780]
+                                                                                                                              1    ??? (Foundation + 4008816) [0x18b870b70]
+                                                                                                                                1    ??? (Foundation + 880828) [0x18b5750bc]
+                                                                                                                                  1    ??? (Foundation + 881032) [0x18b575188]
+                                                                                                                                    1    ??? (libremovefile.dylib + 2744) [0x2cd676ab8]
+                                                                                                                                      1    ??? (libremovefile.dylib + 3760) [0x2cd676eb0]
+                                                                                                                                        1    ??? (libsystem_kernel.dylib + 25796) [0x2428be4c4]
+                                                                                                                                          1    <Effective Thread QoS User Interactive, Requested Thread QoS User Interactive>
+
+  Binary Images:
+           0x104388000 -                ???  com.linkedin.LinkedIn 2026.1016.1546 (9.32.4918) <40B5E4CB-FE6D-3171-BC70-5E457889B58E>  /private/var/containers/Bundle/Application/9FDF1A0A-54FB-4DC1-991F-ECA25D52BA98/LinkedIn.app/LinkedIn
+           0x113060000 -                ???  ???                                              <303ACF56-4309-3563-BBAC-1EBD82E2555D>
+           0x18adc4000 -        0x18ae11a57  libobjc.A.dylib                                  <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x18ae42000 -        0x18aef9737  dyld                                             <D3F59B02-EE07-371B-B091-3F150A078ED8>  /usr/lib/dyld
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib                          <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x18afbb000 -        0x18b49d777  CoreFoundation                                   <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x18b49e000 -        0x18c5d4153  Foundation                                       <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18f21a000 -        0x191250937  UIKitCore                                        <AAC84A00-13AB-3B06-B622-A4E676971EB8>  /System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore
+           0x19772b000 -        0x197aa1933  CFNetwork                                        <0DA1F378-7A96-3E21-8F6C-938253EA2AC5>  /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+           0x1a8c5e000 -        0x1a8e1676f  libsqlite3.dylib                                 <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib                                <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x2356b8000 -        0x2356bfea3  GraphicsServices                                 <D0170165-A973-3DBB-86EA-8EB7D0EA9ACB>  /System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices
+           0x2428b8000 -        0x2428f521b  libsystem_kernel.dylib                           <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+           0x2cd676000 -        0x2cd6788df  libremovefile.dylib                              <11E5262A-3DC7-38B8-88E5-81AFCA7F0FEA>  /usr/lib/system/libremovefile.dylib

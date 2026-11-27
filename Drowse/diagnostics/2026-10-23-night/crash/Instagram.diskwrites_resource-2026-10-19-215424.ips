@@ -1,0 +1,444 @@
+{"roots_installed":0,"app_name":"Instagram","timestamp":"2026-10-19 21:54:24.00 +0530","app_version":"451.0.0","slice_uuid":"4C4C44BF-5555-3144-A158-D3F66A2852E8","adam_id":"389801252","build_version":"1088109557","bundleID":"com.burbn.instagram","duration_ms":"34331629","is_first_party":0,"share_with_app_devs":0,"bug_type":"145","os_version":"iPhone OS 27.0.1 (24A446)","distributor_id":"com.apple.AppStore","name":"Instagram","incident_id":"D4356757-EB70-43DB-95F1-3E54F9563443"}
+Date/Time:        2026-10-19 12:22:04.531 +0530
+End time:         2026-10-19 21:54:16.160 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: D4356757-EB70-43DB-95F1-3E54F9563443
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x186828000
+
+Command:          Instagram
+Path:             /private/var/containers/Bundle/Application/1C614C23-FE68-444D-BFE6-AC863FC4F82F/Instagram.app/Instagram
+Identifier:       com.burbn.instagram
+Version:          451.0.0 (1088109557)
+Adam ID:          389801252
+Is First Party:   No
+Beta Identifier:  82AE83CA-A2FD-418A-B055-F6533092E010
+Resource Coalition: "com.burbn.instagram"(11433)
+On Behalf Of:     5 samples UNKNOWN [39] (5 samples originated by UNKNOWN [39])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+PID:              61220
+
+Event:            disk writes
+Action taken:     none
+Writes:           1073.77 MB of file backed memory dirtied over 34332 seconds (31.28 KB per second average), exceeding limit of 12.43 KB per second over 86400 seconds
+Writes limit:     1073.74 MB
+Limit duration:   86400s
+Writes caused:    1073.77 MB
+Writes duration:  34332s
+Duration:         34331.63s
+Duration Sampled: 4295.62s (event starts 29446.89s before samples, event ends 589.12s after samples)
+Steps:            45 (201 samples lost, 10.49 MB/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 8.79% (601.56 MB / 6840.47 MB)
+
+Advisory levels:  Battery -> 2, User -> 3, ThermalPressure -> 0, Combined -> 2
+Free disk space:  6205.42 MB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 56.24% (11248/20000, 10004 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  42  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+  41  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+  41  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+  41  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+  41  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+  36  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+  36  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+  36  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7373144) [0x1182bc158]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 1131172) [0x117cc82a4]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7373144) [0x1182bc158]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7448304) [0x1182ce6f0]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7442884) [0x1182cd1c4]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441400) [0x1182ccbf8]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441488) [0x1182ccc50]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441644) [0x1182cccec]
+  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7442292) [0x1182ccf74]
+  20  ??? (CoreFoundation + 217328) [0x186e580f0]
+  20  ??? (CoreFoundation + 1093936) [0x186f2e130]
+  20  ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+
+
+Powerstats for:   Instagram [61220]
+UUID:             4C4C44BF-5555-3144-A158-D3F66A2852E8
+Path:             /private/var/containers/Bundle/Application/1C614C23-FE68-444D-BFE6-AC863FC4F82F/Instagram.app/Instagram
+Identifier:       com.burbn.instagram
+Version:          451.0.0 (1088109557)
+Adam ID:          389801252
+Is First Party:   No
+Beta Identifier:  82AE83CA-A2FD-418A-B055-F6533092E010
+Resource Coalition: 45 samples "com.burbn.instagram"(11433)
+On Behalf Of:     5 samples UNKNOWN [39] (5 samples originated by UNKNOWN [39])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+UID:              501
+Footprint:        388.03 MB -> 468.80 MB (+80.77 MB) (max 885.88 MB )
+Pageins:          10714 pages
+Start time:       2026-10-19 20:32:51.424 +0530
+End time:         2026-10-19 21:44:27.043 +0530
+Num samples:      45 (100%)
+Energy:           52.55 mWh
+Num threads:      29
+Primary state:    17 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Default, Override Thread QoS Unspecified, e-core
+User Activity:    19 samples Idle, 26 samples Active
+Power Source:     45 samples on Battery, 0 samples on AC
+  42  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    41  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      41  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        41  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          41  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            36  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+              36  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                36  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7373144) [0x1182bc158]
+                    20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 1131172) [0x117cc82a4]
+                      20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7373144) [0x1182bc158]
+                        20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7448304) [0x1182ce6f0]
+                          20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7442884) [0x1182cd1c4]
+                            20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441400) [0x1182ccbf8]
+                              20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441488) [0x1182ccc50]
+                                20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7441644) [0x1182cccec]
+                                  20  ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7442292) [0x1182ccf74]
+                                    20  ??? (CoreFoundation + 217328) [0x186e580f0]
+                                      20  ??? (CoreFoundation + 1093936) [0x186f2e130]
+                                        20  ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                          2   <Frontmost App, Effective Thread QoS Default, p-core>
+                                          1   <Frontmost App, Effective Thread QoS Default>
+                  5   ??? (Instagram + 164261744) [0x10a28af70]
+                    3   ??? (Instagram + 58094404) [0x103d4b344]
+                      3   ??? (Instagram + 139994220) [0x108b6646c]
+                        3   ??? (Instagram + 82114792) [0x1054338e8]
+                          3   ??? (libdispatch.dylib + 74032) [0x1b532b130]
+                            3   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                              3   ??? (Instagram + 82114908) [0x10543395c]
+                                3   ??? (Instagram + 82086456) [0x10542ca38]
+                                  2   ??? (libsqlite3.dylib + 191240) [0x1a4af4b08]
+                                    2   ??? (libsqlite3.dylib + 333292) [0x1a4b175ec]
+                                      2   ??? (libsqlite3.dylib + 572232) [0x1a4b51b48]
+                                        2   ??? (libsqlite3.dylib + 1233348) [0x1a4bf31c4]
+                                          2   ??? (libsqlite3.dylib + 412596) [0x1a4b2abb4]
+                                            2   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                              2   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                2   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Frontmost App, Effective Thread QoS User Interactive, Requested Thread QoS User Interactive, p-core>
+                                  1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                                    1   ??? (libsqlite3.dylib + 235416) [0x1a4aff798]
+                                      1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                                        1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                                          1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                                            1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                              1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                                1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                                  1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                    1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Frontmost App, Effective Thread QoS User Interactive, Requested Thread QoS User Interactive>
+                    1   ??? (Instagram + 148037408) [0x109311f20]
+                      1   ??? (Instagram + 82114792) [0x1054338e8]
+                        1   ??? (libdispatch.dylib + 74032) [0x1b532b130]
+                          1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                            1   ??? (Instagram + 82114908) [0x10543395c]
+                              1   ??? (Instagram + 82086456) [0x10542ca38]
+                                1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                                  1   ??? (libsqlite3.dylib + 235416) [0x1a4aff798]
+                                    1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                                      1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                                        1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                                          1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                            1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                              1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                                1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                  1   <Effective Thread QoS User Interactive, Requested Thread QoS User Interactive, p-core>
+                    1   ??? (Instagram + 82100492) [0x10543010c]
+                      1   ??? (Instagram + 88125956) [0x1059ef204]
+                        1   ??? (Instagram + 117251724) [0x1075b5e8c]
+                          1   ??? (Instagram + 80470912) [0x1052a2380]
+                            1   ??? (Instagram + 12676544) [0x1011fadc0]
+                              1   ??? (Instagram + 8797680) [0x100e47df0]
+                                1   ??? (Instagram + 75024136) [0x104d70708]
+                                  1   ??? (Instagram + 74793268) [0x104d38134]
+                                    1   ??? (Instagram + 21196148) [0x101a1ad74]
+                                      1   ??? (Instagram + 88126512) [0x1059ef430]
+                                        1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                                          1   ??? (libsqlite3.dylib + 220316) [0x1a4afbc9c]
+                                            1   ??? (libsqlite3.dylib + 329104) [0x1a4b16590]
+                                              1   ??? (libsqlite3.dylib + 315624) [0x1a4b130e8]
+                                                1   ??? (libsqlite3.dylib + 719096) [0x1a4b758f8]
+                                                  1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                                    1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                      1   <Frontmost App, Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, p-core>
+                  4   ??? (Instagram + 86189952) [0x105816780]
+                    4   ??? (Foundation + 550828) [0x18738c7ac]
+                      4   ??? (Foundation + 578184) [0x187393288]
+                        4   ??? (Foundation + 565908) [0x187390294]
+                          4   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                            3   <Frontmost App, Effective Thread QoS Utility, Requested Thread QoS Utility>
+                            1   <Frontmost App, Effective Thread QoS Utility, Requested Thread QoS Utility, p-core>
+                  3   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 24351208) [0x1192ed1e8]
+                    2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 13164384) [0x118841f60]
+                      2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7455132) [0x1182d019c]
+                        2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5704500) [0x118124b34]
+                          2   ??? (Foundation + 550828) [0x18738c7ac]
+                            2   ??? (Foundation + 578136) [0x187393258]
+                              1   ??? (Foundation + 2104320) [0x187507c00]
+                                1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                  1   <Frontmost App, Effective Thread QoS Default>
+                              1   ??? (Foundation + 2104068) [0x187507b04]
+                                1   ??? (Foundation + 553684) [0x18738d2d4]
+                                  1   ??? (libsystem_kernel.dylib + 26516) [0x23e726794]
+                                    1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Effective Thread QoS Utility, Requested Thread QoS Utility>
+                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 24645796) [0x1193350a4]
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7379028) [0x1182bd854]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7382044) [0x1182be41c]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7387728) [0x1182bfa50]
+                            1   ??? (CoreFoundation + 217328) [0x186e580f0]
+                              1   ??? (CoreFoundation + 1093936) [0x186f2e130]
+                                1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                  1   <Requested Thread QoS User Initiated>
+                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 24096556) [0x1192aef2c]
+                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 24096556) [0x1192aef2c]
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7376436) [0x1182bce34]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7447204) [0x1182ce2a4]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7442764) [0x1182cd14c]
+                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7448108) [0x1182ce62c]
+                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5704500) [0x118124b34]
+                                1   ??? (Foundation + 550828) [0x18738c7ac]
+                                  1   ??? (Foundation + 578184) [0x187393288]
+                                    1   ??? (Foundation + 565908) [0x187390294]
+                                      1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                        1   <Frontmost App, Effective Thread QoS Default, p-core>
+                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5118452) [0x1180959f4]
+                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5126428) [0x11809791c]
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5127796) [0x118097e74]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5131428) [0x118098ca4]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5132276) [0x118098ff4]
+                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5317272) [0x1180c6298]
+                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319372) [0x1180c6acc]
+                                                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5319360) [0x1180c6ac0]
+                                                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7102288) [0x118279f50]
+                                                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 8994472) [0x118447ea8]
+                                                                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 8994892) [0x11844804c]
+                                                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5261924) [0x1180b8a64]
+                                                                      1   ??? (Instagram + 88259240) [0x105a0faa8]
+                                                                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5704500) [0x118124b34]
+                                                                          1   ??? (Foundation + 550828) [0x18738c7ac]
+                                                                            1   ??? (Foundation + 578184) [0x187393288]
+                                                                              1   ??? (Foundation + 565908) [0x187390294]
+                                                                                1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                                                                  1   <Frontmost App, Effective Thread QoS Default, p-core>
+                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 2377764) [0x117df8824]
+                    1   ??? (libsystem_kernel.dylib + 21492) [0x23e7253f4]
+                      1   <Frontmost App, Effective Thread QoS Utility, Requested Thread QoS Utility>
+                  1   ??? (Instagram + 93320288) [0x105ee3460]
+                    1   ??? (Instagram + 78042748) [0x10505167c]
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5261924) [0x1180b8a64]
+                        1   ??? (Instagram + 78053912) [0x105054218]
+                          1   ??? (Instagram + 78053868) [0x1050541ec]
+                            1   ??? (libsqlite3.dylib + 33000) [0x1a4ace0e8]
+                              1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                                1   ??? (libsqlite3.dylib + 235476) [0x1a4aff7d4]
+                                  1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                                    1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                                      1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                                        1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                          1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                            1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                              1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Effective Thread QoS Default, p-core>
+            5   ??? (libdispatch.dylib + 42768) [0x1b5323710]
+              4   ??? (libdispatch.dylib + 46192) [0x1b5324470]
+                3   ??? (libdispatch.dylib + 43132) [0x1b532387c]
+                  3   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                    3   ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                      2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7150448) [0x118285b70]
+                        2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7151740) [0x11828607c]
+                          2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7151128) [0x118285e18]
+                            2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7151188) [0x118285e54]
+                              2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7152092) [0x1182861dc]
+                                2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7152312) [0x1182862b8]
+                                  2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6420228) [0x1181d3704]
+                                    2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6420724) [0x1181d38f4]
+                                      2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5644240) [0x118115fd0]
+                                        2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5261924) [0x1180b8a64]
+                                          2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6421116) [0x1181d3a7c]
+                                            2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5645088) [0x118116320]
+                                              2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5651884) [0x118117dac]
+                                                2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5649352) [0x1181173c8]
+                                                  2   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5649940) [0x118117614]
+                                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5651016) [0x118117a48]
+                                                      1   ??? (libsystem_kernel.dylib + 21680) [0x23e7254b0]
+                                                        1   <Frontmost App, Effective Thread QoS Default, p-core>
+                                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5650932) [0x1181179f4]
+                                                      1   ??? (libsystem_c.dylib + 55872) [0x18e735a40]
+                                                        1   ??? (libsystem_c.dylib + 18392) [0x18e72c7d8]
+                                                          1   ??? (libsystem_c.dylib + 56076) [0x18e735b0c]
+                                                            1   ??? (libsystem_kernel.dylib + 29624) [0x23e7273b8]
+                                                              1   <Frontmost App, Effective Thread QoS Default, p-core>
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 4295664) [0x117fccbf0]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6319052) [0x1181babcc]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6319260) [0x1181bac9c]
+                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6312592) [0x1181b9290]
+                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5911180) [0x11815728c]
+                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5905812) [0x118155d94]
+                                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5911700) [0x118157494]
+                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5910284) [0x118156f0c]
+                                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5905260) [0x118155b6c]
+                                        1   ??? (libsystem_c.dylib + 55872) [0x18e735a40]
+                                          1   ??? (libsystem_c.dylib + 18392) [0x18e72c7d8]
+                                            1   ??? (libsystem_c.dylib + 56076) [0x18e735b0c]
+                                              1   ??? (libsystem_kernel.dylib + 29624) [0x23e7273b8]
+                                                1   <Frontmost App, Effective Thread QoS User Initiated, Requested Thread QoS User Initiated>
+                1   ??? (libdispatch.dylib + 42768) [0x1b5323710]
+                  1   ??? (libdispatch.dylib + 100980) [0x1b5331a74]
+                    1   ??? (libdispatch.dylib + 105392) [0x1b5332bb0]
+                      1   ??? (libdispatch.dylib + 26368) [0x1b531f700]
+                        1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 3898664) [0x117f6bd28]
+                            1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 7675756) [0x118305f6c]
+                              1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 22471608) [0x1191223b8]
+                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5717260) [0x118127d0c]
+                                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5718236) [0x1181280dc]
+                                    1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5718724) [0x1181282c4]
+                                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 3961200) [0x117f7b170]
+                                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 3961576) [0x117f7b2e8]
+                                          1   ??? (libsqlite3.dylib + 34140) [0x1a4ace55c]
+                                            1   ??? (libsqlite3.dylib + 35080) [0x1a4ace908]
+                                              1   ??? (libsqlite3.dylib + 37372) [0x1a4acf1fc]
+                                                1   ??? (libsqlite3.dylib + 48796) [0x1a4ad1e9c]
+                                                  1   ??? (libsqlite3.dylib + 813316) [0x1a4b8c904]
+                                                    1   ??? (libsqlite3.dylib + 76268) [0x1a4ad89ec]
+                                                      1   ??? (libsqlite3.dylib + 703272) [0x1a4b71b28]
+                                                        1   ??? (libsqlite3.dylib + 95940) [0x1a4add6c4]
+                                                          1   ??? (libsqlite3.dylib + 100172) [0x1a4ade74c]
+                                                            1   ??? (libsqlite3.dylib + 102692) [0x1a4adf124]
+                                                              1   ??? (libsqlite3.dylib + 709084) [0x1a4b731dc]
+                                                                1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                                  1   <Frontmost App, Effective Thread QoS Utility, Requested Thread QoS Utility>
+              1   ??? (libdispatch.dylib + 100980) [0x1b5331a74]
+                1   ??? (libdispatch.dylib + 105392) [0x1b5332bb0]
+                  1   ??? (libdispatch.dylib + 26368) [0x1b531f700]
+                    1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                      1   ??? (Instagram + 76520144) [0x104eddad0]
+                        1   ??? (Instagram + 79375792) [0x105196db0]
+                          1   ??? (Instagram + 79375972) [0x105196e64]
+                            1   ??? (Instagram + 79376072) [0x105196ec8]
+                              1   ??? (Foundation + 3617076) [0x187679134]
+                                1   ??? (Foundation + 550828) [0x18738c7ac]
+                                  1   ??? (Foundation + 578184) [0x187393288]
+                                    1   ??? (Foundation + 565908) [0x187390294]
+                                      1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                        1   <Frontmost App, Requested Thread QoS Background>
+    1   ??? (libsystem_pthread.dylib + 4604) [0x186d631fc]
+      1   ??? (libdispatch.dylib + 86244) [0x1b532e0e4]
+        1   ??? (libdispatch.dylib + 84472) [0x1b532d9f8]
+          1   ??? (libdispatch.dylib + 24360) [0x1b531ef28]
+            1   ??? (libdispatch.dylib + 26368) [0x1b531f700]
+              1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                1   ??? (libdispatch.dylib + 72912) [0x1b532acd0]
+                  1   ??? (Foundation + 498036) [0x18737f974]
+                    1   ??? (Foundation + 497864) [0x18737f8c8]
+                      1   ??? (Foundation + 499296) [0x18737fe60]
+                        1   ??? (Foundation + 500008) [0x187380128]
+                          1   ??? (Foundation + 498376) [0x18737fac8]
+                            1   ??? (Foundation + 243080) [0x187341588]
+                              1   ??? (Instagram + 79746284) [0x1051f14ec]
+                                1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 5261924) [0x1180b8a64]
+                                  1   ??? (Instagram + 79747016) [0x1051f17c8]
+                                    1   ??? (Instagram + 79746708) [0x1051f1694]
+                                      1   ??? (Foundation + 550828) [0x18738c7ac]
+                                        1   ??? (Foundation + 578184) [0x187393288]
+                                          1   ??? (Foundation + 565908) [0x187390294]
+                                            1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                              1   <Requested Thread QoS User Initiated>
+  3   ??? (libsystem_pthread.dylib + 2332) [0x186d6291c]
+    3   ??? (libsystem_pthread.dylib + 16440) [0x186d66038]
+      3   ??? (Instagram + 79484164) [0x1051b1504]
+        3   ??? (Instagram + 79485104) [0x1051b18b0]
+          1   ??? (Instagram + 79507664) [0x1051b70d0]
+            1   ??? (Instagram + 79520332) [0x1051ba24c]
+              1   ??? (Instagram + 79518944) [0x1051b9ce0]
+                1   ??? (Instagram + 79573156) [0x1051c70a4]
+                  1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6620772) [0x118204664]
+                    1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                      1   ??? (libsqlite3.dylib + 235416) [0x1a4aff798]
+                        1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                          1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                            1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                              1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                  1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                    1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                      1   <Frontmost App, Requested Thread QoS Background>
+          1   ??? (Instagram + 79503848) [0x1051b61e8]
+            1   ??? (Instagram + 79508792) [0x1051b7538]
+              1   ??? (Instagram + 79518732) [0x1051b9c0c]
+                1   ??? (Instagram + 79503248) [0x1051b5f90]
+                  1   ??? (Instagram + 79490648) [0x1051b2e58]
+                    1   ??? (Instagram + 79490872) [0x1051b2f38]
+                      1   ??? (Instagram + 79491316) [0x1051b30f4]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6620544) [0x118204580]
+                          1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6620772) [0x118204664]
+                            1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                              1   ??? (libsqlite3.dylib + 235476) [0x1a4aff7d4]
+                                1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                                  1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                                    1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                                      1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                        1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                          1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                            1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                              1   <Requested Thread QoS Background, p-core>
+          1   ??? (Instagram + 79499884) [0x1051b526c]
+            1   ??? (Instagram + 79501828) [0x1051b5a04]
+              1   ??? (Instagram + 79503248) [0x1051b5f90]
+                1   ??? (Instagram + 79490648) [0x1051b2e58]
+                  1   ??? (Instagram + 79490872) [0x1051b2f38]
+                    1   ??? (Instagram + 79491316) [0x1051b30f4]
+                      1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6620544) [0x118204580]
+                        1   ??? (<4C4C4410-5555-3144-A197-1029311D8AEB> + 6620772) [0x118204664]
+                          1   ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                            1   ??? (libsqlite3.dylib + 235476) [0x1a4aff7d4]
+                              1   ??? (libsqlite3.dylib + 93984) [0x1a4adcf20]
+                                1   ??? (libsqlite3.dylib + 261960) [0x1a4b05f48]
+                                  1   ??? (libsqlite3.dylib + 263060) [0x1a4b06394]
+                                    1   ??? (libsqlite3.dylib + 331368) [0x1a4b16e68]
+                                      1   ??? (libsqlite3.dylib + 720604) [0x1a4b75edc]
+                                        1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                          1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                            1   <Frontmost App, Requested Thread QoS Background>
+
+  Binary Images:
+           0x1005e4000 -                ???  com.burbn.instagram 451.0.0 (1088109557) <4C4C44BF-5555-3144-A158-D3F66A2852E8>  /private/var/containers/Bundle/Application/1C614C23-FE68-444D-BFE6-AC863FC4F82F/Instagram.app/Instagram
+           0x117bb4000 -                ???  ???                                      <4C4C4410-5555-3144-A197-1029311D8AEB>
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib                  <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186e23000 -        0x187305777  CoreFoundation                           <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x187306000 -        0x18843c153  Foundation                               <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18e728000 -        0x18e7a8feb  libsystem_c.dylib                        <28AF3269-1C11-3E0E-A0DE-3C428D05CEE6>  /usr/lib/system/libsystem_c.dylib
+           0x1a4ac6000 -        0x1a4c7e76f  libsqlite3.dylib                         <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib                        <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x23e720000 -        0x23e75d21b  libsystem_kernel.dylib                   <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib

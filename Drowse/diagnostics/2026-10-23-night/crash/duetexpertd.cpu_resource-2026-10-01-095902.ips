@@ -1,0 +1,590 @@
+{"duration_ms":"168123","share_with_app_devs":0,"roots_installed":0,"bug_type":"202","os_version":"iPhone OS 27.0 (24A437)","slice_uuid":"DEB164D7-AD65-3C90-9182-03FD77AB30CB","is_first_party":1,"incident_id":"0DC79B87-C45F-4534-95F1-14195352C356","timestamp":"2026-10-01 09:59:02.00 +0530","app_name":"duetexpertd","name":"duetexpertd"}
+Date/Time:        2026-10-01 09:56:11.169 +0530
+End time:         2026-10-01 09:58:59.292 +0530
+OS Version:       iPhone OS 27.0 (Build 24A437)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 0DC79B87-C45F-4534-95F1-14195352C356
+
+Data Source:      Microstackshots
+Shared Cache:     56F12AF8-1E70-3098-AF18-4E55ADC63488 slid base address 0x19222c000
+
+Command:          duetexpertd
+Path:             /usr/libexec/duetexpertd
+Resource Coalition: "com.apple.duetexpertd"(361)
+On Behalf Of:     15 samples UNKNOWN [87] (15 samples originated by UNKNOWN [87])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              516
+
+Event:            cpu usage
+Action taken:     none
+CPU:              90 seconds cpu time over 168 seconds (54% cpu average), exceeding limit of 50% cpu over 180 seconds
+CPU limit:        90s
+Limit duration:   180s
+CPU used:         90s
+CPU duration:     168s
+Duration:         168.12s
+Duration Sampled: 159.00s (event starts 8.62s before samples, event ends 0.51s after samples)
+Steps:            32 (10 gigacycles/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 7.30% (499.34 MB / 6840.33 MB)
+
+Time Since Boot:  318205s
+Time Awake Since Boot: 162120s
+Time Since Wake:  135s
+
+Total CPU Time:   120.311s
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  18.06 GB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 55.41% (11082/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN QWERTY;ml=103
+OS Cryptex File Extents: 9782
+
+Heaviest stack for the target process:
+  15  ??? (libsystem_pthread.dylib + 2320) [0x192766910]
+  15  ??? (libsystem_pthread.dylib + 4664) [0x192767238]
+  15  ??? (libdispatch.dylib + 87728) [0x1c0d2f6b0]
+  15  ??? (libdispatch.dylib + 89228) [0x1c0d2fc8c]
+  15  ??? (libdispatch.dylib + 46192) [0x1c0d25470]
+  15  ??? (libdispatch.dylib + 43132) [0x1c0d2487c]
+  15  ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+  15  ??? (libdispatch.dylib + 7372) [0x1c0d1bccc]
+  15  ??? (BackgroundSystemTasks + 51992) [0x1bfc20b18]
+  15  ??? (AppPredictionInternal + 3806284) [0x23ed6444c]
+  15  ??? (AppPredictionInternal + 3806684) [0x23ed645dc]
+  15  ??? (AppPredictionInternal + 2363944) [0x23ec04228]
+  15  ??? (AppPredictionInternal + 3347704) [0x23ecf44f8]
+  15  ??? (AppPredictionInternal + 3348076) [0x23ecf466c]
+  15  ??? (AppPredictionInternal + 3348424) [0x23ecf47c8]
+  15  ??? (AppPredictionInternal + 3349268) [0x23ecf4b14]
+  9   ??? (AppPredictionInternal + 3354224) [0x23ecf5e70]
+  9   ??? (AppPredictionInternal + 3356228) [0x23ecf6644]
+  9   ??? (AppPredictionInternal + 937204) [0x23eaa7cf4]
+  9   ??? (AppPredictionInternal + 931184) [0x23eaa6570]
+  9   ??? (AppPredictionInternal + 934964) [0x23eaa7434]
+  9   ??? (AppPredictionInternal + 935864) [0x23eaa77b8]
+  9   ??? (BiomePubSub + 8052) [0x1d4100f74]
+  9   ??? (BiomePubSub + 13508) [0x1d41024c4]
+  7   ??? (BiomePubSub + 6644) [0x1d41009f4]
+  5   ??? (BiomePubSub + 8260) [0x1d4101044]
+  5   ??? (AppPredictionInternal + 935056) [0x23eaa7490]
+  5   ??? (BiomeStorage + 26928) [0x218cc0930]
+  5   ??? (BiomeLibrary + 17280) [0x1a0281380]
+  3   ??? (BiomeLibrary + 7752) [0x1a027ee48]
+  2   ??? (ProtocolBuffer + 9460) [0x219f204f4]
+  1   ??? (libobjcMsgSend.dylib + 2080) [0x19a22c820]
+
+
+Powerstats for:   duetexpertd [516]
+UUID:             DEB164D7-AD65-3C90-9182-03FD77AB30CB
+Path:             /usr/libexec/duetexpertd
+Resource Coalition: 15 samples "com.apple.duetexpertd"(361)
+On Behalf Of:     15 samples UNKNOWN [87] (15 samples originated by UNKNOWN [87])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              501
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        18.08 MB
+Pageins:          1803 pages
+Start time:       2026-10-01 09:57:32.054 +0530
+End time:         2026-10-01 09:58:58.787 +0530
+Num samples:      15 (47%)
+Energy:           3484.03 uWh
+Num threads:      1
+Primary state:    15 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    15 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 15 samples on AC
+  15  ??? (libsystem_pthread.dylib + 2320) [0x192766910]
+    15  ??? (libsystem_pthread.dylib + 4664) [0x192767238]
+      15  ??? (libdispatch.dylib + 87728) [0x1c0d2f6b0]
+        15  ??? (libdispatch.dylib + 89228) [0x1c0d2fc8c]
+          15  ??? (libdispatch.dylib + 46192) [0x1c0d25470]
+            15  ??? (libdispatch.dylib + 43132) [0x1c0d2487c]
+              15  ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+                15  ??? (libdispatch.dylib + 7372) [0x1c0d1bccc]
+                  15  ??? (BackgroundSystemTasks + 51992) [0x1bfc20b18]
+                    15  ??? (AppPredictionInternal + 3806284) [0x23ed6444c]
+                      15  ??? (AppPredictionInternal + 3806684) [0x23ed645dc]
+                        15  ??? (AppPredictionInternal + 2363944) [0x23ec04228]
+                          15  ??? (AppPredictionInternal + 3347704) [0x23ecf44f8]
+                            15  ??? (AppPredictionInternal + 3348076) [0x23ecf466c]
+                              15  ??? (AppPredictionInternal + 3348424) [0x23ecf47c8]
+                                15  ??? (AppPredictionInternal + 3349268) [0x23ecf4b14]
+                                  9   ??? (AppPredictionInternal + 3354224) [0x23ecf5e70]
+                                    9   ??? (AppPredictionInternal + 3356228) [0x23ecf6644]
+                                      9   ??? (AppPredictionInternal + 937204) [0x23eaa7cf4]
+                                        9   ??? (AppPredictionInternal + 931184) [0x23eaa6570]
+                                          9   ??? (AppPredictionInternal + 934964) [0x23eaa7434]
+                                            9   ??? (AppPredictionInternal + 935864) [0x23eaa77b8]
+                                              9   ??? (BiomePubSub + 8052) [0x1d4100f74]
+                                                9   ??? (BiomePubSub + 13508) [0x1d41024c4]
+                                                  7   ??? (BiomePubSub + 6644) [0x1d41009f4]
+                                                    5   ??? (BiomePubSub + 8260) [0x1d4101044]
+                                                      5   ??? (AppPredictionInternal + 935056) [0x23eaa7490]
+                                                        5   ??? (BiomeStorage + 26928) [0x218cc0930]
+                                                          5   ??? (BiomeLibrary + 17280) [0x1a0281380]
+                                                            3   ??? (BiomeLibrary + 7752) [0x1a027ee48]
+                                                              2   ??? (ProtocolBuffer + 9460) [0x219f204f4]
+                                                                1   ??? (libobjcMsgSend.dylib + 2080) [0x19a22c820]
+                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                                1   ??? (Foundation + 615916) [0x192da05ec]
+                                                                  1   ??? (libobjc.A.dylib + 17048) [0x192634298]
+                                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                              1   ??? [0x19a364520]
+                                                                1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                            1   ??? (ProtocolBuffer + 4628) [0x219f1f214]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                            1   ??? (libobjc.A.dylib + 176632) [0x19265b1f8]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                    1   ??? (BiomePubSub + 8292) [0x1d4101064]
+                                                      1   ??? (BiomeStreams + 20360) [0x198ac1f88]
+                                                        1   ??? (BiomeStorage + 34172) [0x218cc257c]
+                                                          1   ??? (BiomeStorage + 33676) [0x218cc238c]
+                                                            1   ??? (BiomeStorage + 49856) [0x218cc62c0]
+                                                              1   ??? (BiomeStorage + 24080) [0x218cbfe10]
+                                                                1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                    1   ??? (BiomePubSub + 8212) [0x1d4101014]
+                                                      1   ??? (BiomeStreams + 20360) [0x198ac1f88]
+                                                        1   ??? (BiomeStorage + 34172) [0x218cc257c]
+                                                          1   ??? (BiomeStorage + 33388) [0x218cc226c]
+                                                            1   ??? (BiomeStorage + 16476) [0x218cbe05c]
+                                                              1   ??? (BiomeStorage + 25204) [0x218cc0274]
+                                                                1   ??? (libsystem_blocks.dylib + 4480) [0x2d4ee6180]
+                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                  1   ??? (BiomePubSub + 6668) [0x1d4100a0c]
+                                                    1   ??? (libobjc.A.dylib + 12452) [0x1926330a4]
+                                                      1   ??? (libobjc.A.dylib + 13340) [0x19263341c]
+                                                        1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                  1   ??? (BiomePubSub + 6620) [0x1d41009dc]
+                                                    1   ??? (libobjcMsgSend17.dylib + 2236) [0x24222c8bc]
+                                                      1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                  5   ??? (AppPredictionInternal + 3353820) [0x23ecf5cdc]
+                                    5   ??? (AppPredictionInternal + 3356228) [0x23ecf6644]
+                                      5   ??? (AppPredictionInternal + 937204) [0x23eaa7cf4]
+                                        5   ??? (AppPredictionInternal + 931184) [0x23eaa6570]
+                                          5   ??? (AppPredictionInternal + 934964) [0x23eaa7434]
+                                            5   ??? (AppPredictionInternal + 935864) [0x23eaa77b8]
+                                              5   ??? (BiomePubSub + 8052) [0x1d4100f74]
+                                                5   ??? (BiomePubSub + 13508) [0x1d41024c4]
+                                                  5   ??? (BiomePubSub + 6644) [0x1d41009f4]
+                                                    3   ??? (BiomePubSub + 8260) [0x1d4101044]
+                                                      3   ??? (AppPredictionInternal + 935056) [0x23eaa7490]
+                                                        3   ??? (BiomeStorage + 26928) [0x218cc0930]
+                                                          2   ??? (BiomeLibrary + 17280) [0x1a0281380]
+                                                            1   ??? (BiomeLibrary + 8100) [0x1a027efa4]
+                                                              1   ??? [0x21a31ef70]
+                                                                1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                            1   ??? (BiomeLibrary + 7864) [0x1a027eeb8]
+                                                              1   ??? (ProtocolBuffer + 9492) [0x219f20514]
+                                                                1   ??? (CoreFoundation + 45920) [0x192832360]
+                                                                  1   ??? (CoreFoundation + 48592) [0x192832dd0]
+                                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                          1   ??? (BiomeLibrary + 17272) [0x1a0281378]
+                                                            1   ??? (libsystem_malloc.dylib + 4448) [0x192774160]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                    2   ??? (BiomePubSub + 8212) [0x1d4101014]
+                                                      2   ??? (BiomeStreams + 20360) [0x198ac1f88]
+                                                        2   ??? (BiomeStorage + 34172) [0x218cc257c]
+                                                          1   ??? (BiomeStorage + 33676) [0x218cc238c]
+                                                            1   ??? (libobjcMsgSend12.dylib + 2108) [0x21a22c83c]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                                          1   ??? (BiomeStorage + 33388) [0x218cc226c]
+                                                            1   ??? (BiomeStorage + 16476) [0x218cbe05c]
+                                                              1   ??? (BiomeStorage + 25204) [0x218cc0274]
+                                                                1   ??? (BiomeStorage + 11344) [0x218cbcc50]
+                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                  1   ??? (AppPredictionInternal + 3353708) [0x23ecf5c6c]
+                                    1   ??? (AppPredictionInternal + 930028) [0x23eaa60ec]
+                                      1   ??? (AppPredictionInternal + 934964) [0x23eaa7434]
+                                        1   ??? (AppPredictionInternal + 935864) [0x23eaa77b8]
+                                          1   ??? (BiomePubSub + 8052) [0x1d4100f74]
+                                            1   ??? (BiomePubSub + 13508) [0x1d41024c4]
+                                              1   ??? (BiomePubSub + 6644) [0x1d41009f4]
+                                                1   ??? (BiomePubSub + 8212) [0x1d4101014]
+                                                  1   ??? (BiomeStreams + 20360) [0x198ac1f88]
+                                                    1   ??? (BiomeStorage + 34172) [0x218cc257c]
+                                                      1   ??? (BiomeStorage + 33676) [0x218cc238c]
+                                                        1   ??? (BiomeStorage + 49856) [0x218cc62c0]
+                                                          1   ??? (libobjc.A.dylib + 9380) [0x1926324a4]
+                                                            1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+
+  Binary Images:
+           0x102ecc000 -        0x102ed7fff  duetexpertd             <DEB164D7-AD65-3C90-9182-03FD77AB30CB>  /usr/libexec/duetexpertd
+           0x192630000 -        0x19267da57  libobjc.A.dylib         <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x192766000 -        0x192772247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x192773000 -        0x1927c48ff  libsystem_malloc.dylib  <77F8A820-161C-35A7-A427-6F9840958C1F>  /usr/lib/system/libsystem_malloc.dylib
+           0x192827000 -        0x192d09777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x192d0a000 -        0x193e40153  Foundation              <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x198abd000 -        0x198ff7167  BiomeStreams            <397147EF-C795-3838-8AA7-9F16FC3BD728>  /System/Library/PrivateFrameworks/BiomeStreams.framework/BiomeStreams
+           0x19a22c000 -        0x19a22d0cf  libobjcMsgSend.dylib    <7FD10863-AD3E-3016-86B9-6BC22C40A170>  /usr/lib/objc/libobjcMsgSend.dylib
+           0x1a027d000 -        0x1a0a8a2b7  BiomeLibrary            <5CF0399C-28DD-3B78-91DE-E5469011F6DF>  /System/Library/PrivateFrameworks/BiomeLibrary.framework/BiomeLibrary
+           0x1bfc14000 -        0x1bfc2d03f  BackgroundSystemTasks   <B90ED63F-75CA-38C8-9F7D-BC15ED56C34C>  /System/Library/PrivateFrameworks/BackgroundSystemTasks.framework/BackgroundSystemTasks
+           0x1c0d1a000 -        0x1c0d60d17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x1d40ff000 -        0x1d414bf67  BiomePubSub             <02DA8A17-A9D3-3B22-9156-DCA052202B78>  /System/Library/PrivateFrameworks/BiomePubSub.framework/BiomePubSub
+           0x218cba000 -        0x218ced4f7  BiomeStorage            <55FDCE65-A7AA-3C31-8A23-21EE3B409858>  /System/Library/PrivateFrameworks/BiomeStorage.framework/BiomeStorage
+           0x219f1e000 -        0x219f33cb7  ProtocolBuffer          <C155C26E-EDB1-3DBC-8992-06C53EA1D60E>  /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
+           0x21a22c000 -        0x21a22d0cf  libobjcMsgSend12.dylib  <43C4A34D-CFCF-32EA-85DF-9FA8E29C493A>  /usr/lib/objc/libobjcMsgSend12.dylib
+           0x23e9c3000 -        0x23ef4ecab  AppPredictionInternal   <2CB08A55-CA06-3E8A-BF3A-643AEE82A03D>  /System/Library/PrivateFrameworks/AppPredictionInternal.framework/AppPredictionInternal
+           0x24222c000 -        0x24222d0cf  libobjcMsgSend17.dylib  <7199D8F8-CAC4-3D62-8726-C799ACDE7303>  /usr/lib/objc/libobjcMsgSend17.dylib
+           0x2d4ee5000 -        0x2d4ee7fe7  libsystem_blocks.dylib  <EEB02D1E-1D99-382A-80F0-D58F6B43E860>  /usr/lib/system/libsystem_blocks.dylib
+
+
+Powerstats for:   backupd
+UUID:             CDE21034-5010-32BF-841C-90F864D80C8C
+Path:             /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+Resource Coalition: 10 samples "com.apple.backupd"(619)
+On Behalf Of:     10 samples backupd [9695] (10 samples originated by backupd [9695])
+Architecture:     arm64e
+Pageins:          163 pages
+Start time:       2026-10-01 09:57:42.965 +0530
+End time:         2026-10-01 09:58:48.899 +0530
+Num samples:      10 (31%)
+Energy:           1485.80 uWh
+Primary state:    6 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    10 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 10 samples on AC
+  10  ??? (libsystem_pthread.dylib + 2320) [0x192766910]
+    9   ??? (libsystem_pthread.dylib + 4604) [0x1927671fc]
+      9   ??? (libdispatch.dylib + 86244) [0x1c0d2f0e4]
+        9   ??? (libdispatch.dylib + 84736) [0x1c0d2eb00]
+          9   ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+            9   ??? (libdispatch.dylib + 7372) [0x1c0d1bccc]
+              9   ??? (backupd + 494232) [0x102760a98]
+                9   ??? (backupd + 265228) [0x102728c0c]
+                  9   ??? (backupd + 188548) [0x102716084]
+                    9   ??? (backupd + 192688) [0x1027170b0]
+                      9   ??? (backupd + 192688) [0x1027170b0]
+                        9   ??? (backupd + 192688) [0x1027170b0]
+                          9   ??? (backupd + 192688) [0x1027170b0]
+                            9   ??? (backupd + 192652) [0x10271708c]
+                              9   ??? (backupd + 190700) [0x1027168ec]
+                                9   ??? (backupd + 290156) [0x10272ed6c]
+                                  8   ??? (backupd + 206300) [0x10271a5dc]
+                                    8   ??? (backupd + 1485344) [0x102852a20]
+                                      8   ??? (backupd + 1486316) [0x102852dec]
+                                        8   ??? (backupd + 1487232) [0x102853180]
+                                          8   ??? (backupd + 1367492) [0x102835dc4]
+                                            7   ??? (backupd + 1369856) [0x102836700]
+                                              7   ??? (backupd + 1378036) [0x1028386f4]
+                                                7   ??? (backupd + 1379416) [0x102838c58]
+                                                  5   ??? (backupd + 1381288) [0x1028393a8]
+                                                    3   ??? (backupd + 161216) [0x10270f5c0]
+                                                      3   ??? (backupd + 1382936) [0x102839a18]
+                                                        3   ??? (backupd + 1373384) [0x1028374c8]
+                                                          3   ??? (CoreFoundation + 333216) [0x1928785a0]
+                                                            3   ??? (CoreFoundation + 332320) [0x192878220]
+                                                              3   ??? (CoreServicesInternal + 3224) [0x1a21a9c98]
+                                                                3   ??? (CoreServicesInternal + 5032) [0x1a21aa3a8]
+                                                                  3   ??? (libsystem_kernel.dylib + 24608) [0x24a129020]
+                                                                    3   <on behalf of backupd [9695] (originated by backupd [9695])>
+                                                    2   ??? (libsystem_kernel.dylib + 32548) [0x24a12af24]
+                                                      2   <on behalf of backupd [9695] (originated by backupd [9695])>
+                                                  2   ??? (backupd + 1381752) [0x102839578]
+                                                    1   ??? (backupd + 1389212) [0x10283b29c]
+                                                      1   ??? (backupd + 1489236) [0x102853954]
+                                                        1   ??? (backupd + 1495660) [0x10285526c]
+                                                          1   ??? (backupd + 1713536) [0x10288a580]
+                                                            1   ??? (backupd + 1612132) [0x102871964]
+                                                              1   ??? (libprequelite.dylib + 15364) [0x2d497cc04]
+                                                                1   ??? (backupd + 1612376) [0x102871a58]
+                                                                  1   ??? (backupd + 1713732) [0x10288a644]
+                                                                    1   ??? (backupd + 1712212) [0x10288a054]
+                                                                      1   ??? (libprequelite.dylib + 49532) [0x2d498517c]
+                                                                        1   ??? (libprequelite.dylib + 11140) [0x2d497bb84]
+                                                                          1   ??? (libprequelite.dylib + 17840) [0x2d497d5b0]
+                                                                            1   ??? (libprequelite.dylib + 22480) [0x2d497e7d0]
+                                                                              1   ??? (libsqlite3.dylib + 34140) [0x1b04d255c]
+                                                                                1   ??? (libsqlite3.dylib + 35080) [0x1b04d2908]
+                                                                                  1   ??? (libsqlite3.dylib + 37372) [0x1b04d31fc]
+                                                                                    1   ??? (libsqlite3.dylib + 48824) [0x1b04d5eb8]
+                                                                                      1   ??? (libsqlite3.dylib + 119248) [0x1b04e71d0]
+                                                                                        1   ??? (libsqlite3.dylib + 948688) [0x1b05b19d0]
+                                                                                          1   ??? (libsqlite3.dylib + 746324) [0x1b0580354]
+                                                                                            1   ??? (libsqlite3.dylib + 26116) [0x1b04d0604]
+                                                                                              1   <on behalf of backupd [9695] (originated by backupd [9695]), User mode>
+                                                    1   ??? (backupd + 1388664) [0x10283b078]
+                                                      1   ??? (backupd + 1437900) [0x1028470cc]
+                                                        1   ??? (backupd + 1462244) [0x10284cfe4]
+                                                          1   ??? (libobjc.A.dylib + 12204) [0x192632fac]
+                                                            1   <on behalf of backupd [9695] (originated by backupd [9695]), User mode>
+                                            1   ??? (backupd + 1369956) [0x102836764]
+                                              1   ??? (backupd + 1377756) [0x1028385dc]
+                                                1   ??? (backupd + 1378036) [0x1028386f4]
+                                                  1   ??? (backupd + 1379416) [0x102838c58]
+                                                    1   ??? (backupd + 1381288) [0x1028393a8]
+                                                      1   ??? (backupd + 161232) [0x10270f5d0]
+                                                        1   ??? (libobjc.A.dylib + 12452) [0x1926330a4]
+                                                          1   ??? (libobjc.A.dylib + 6500) [0x192631964]
+                                                            1   <on behalf of backupd [9695] (originated by backupd [9695]), User mode>
+                                  1   ??? (backupd + 207392) [0x10271aa20]
+                                    1   ??? (backupd + 1361996) [0x10283484c]
+                                      1   ??? (backupd + 1346020) [0x1028309e4]
+                                        1   ??? (backupd + 1343160) [0x10282feb8]
+                                          1   ??? (backupd + 1339808) [0x10282f1a0]
+                                            1   ??? (backupd + 1340252) [0x10282f35c]
+                                              1   ??? (libdispatch.dylib + 74032) [0x1c0d2c130]
+                                                1   ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+                                                  1   ??? (backupd + 1340048) [0x10282f290]
+                                                    1   ??? (backupd + 1612724) [0x102871bb4]
+                                                      1   ??? (backupd + 1346140) [0x102830a5c]
+                                                        1   ??? (backupd + 1363040) [0x102834c60]
+                                                          1   ??? (backupd + 1349572) [0x1028317c4]
+                                                            1   ??? (backupd + 1340472) [0x10282f438]
+                                                              1   ??? (backupd + 1339808) [0x10282f1a0]
+                                                                1   ??? (backupd + 1340252) [0x10282f35c]
+                                                                  1   ??? (libdispatch.dylib + 74032) [0x1c0d2c130]
+                                                                    1   ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+                                                                      1   ??? (backupd + 1340048) [0x10282f290]
+                                                                        1   ??? (backupd + 1612132) [0x102871964]
+                                                                          1   ??? (libprequelite.dylib + 15364) [0x2d497cc04]
+                                                                            1   ??? (backupd + 1612376) [0x102871a58]
+                                                                              1   ??? (backupd + 1347072) [0x102830e00]
+                                                                                1   ??? (backupd + 1347256) [0x102830eb8]
+                                                                                  1   ??? (backupd + 1340752) [0x10282f550]
+                                                                                    1   ??? (backupd + 1339808) [0x10282f1a0]
+                                                                                      1   ??? (backupd + 1340292) [0x10282f384]
+                                                                                        1   ??? (backupd + 1340048) [0x10282f290]
+                                                                                          1   ??? (backupd + 1340840) [0x10282f5a8]
+                                                                                            1   ??? (libprequelite.dylib + 25356) [0x2d497f30c]
+                                                                                              1   ??? (libprequelite.dylib + 10876) [0x2d497ba7c]
+                                                                                                1   ??? (libprequelite.dylib + 12916) [0x2d497c274]
+                                                                                                  1   ??? (libprequelite.dylib + 10684) [0x2d497b9bc]
+                                                                                                    1   ??? (libsqlite3.dylib + 190468) [0x1b04f8804]
+                                                                                                      1   ??? (libsqlite3.dylib + 206256) [0x1b04fc5b0]
+                                                                                                        1   ??? (libsqlite3.dylib + 756468) [0x1b0582af4]
+                                                                                                          1   <on behalf of backupd [9695] (originated by backupd [9695]), User mode>
+    1   ??? (libsystem_pthread.dylib + 4664) [0x192767238]
+      1   ??? (libdispatch.dylib + 87728) [0x1c0d2f6b0]
+        1   ??? (libdispatch.dylib + 89228) [0x1c0d2fc8c]
+          1   ??? (libdispatch.dylib + 46192) [0x1c0d25470]
+            1   ??? (libdispatch.dylib + 43132) [0x1c0d2487c]
+              1   ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+                1   ??? (libdispatch.dylib + 7372) [0x1c0d1bccc]
+                  1   ??? (backupd + 1046932) [0x1027e7994]
+                    1   ??? (backupd + 1483600) [0x102852350]
+                      1   ??? (backupd + 1476812) [0x1028508cc]
+                        1   ??? (libsqlite3.dylib + 582068) [0x1b05581b4]
+                          1   ??? (libsqlite3.dylib + 425396) [0x1b0531db4]
+                            1   ??? (libsqlite3.dylib + 684112) [0x1b0571050]
+                              1   ??? (libsqlite3.dylib + 4976) [0x1b04cb370]
+                                1   ??? (libsqlite3.dylib + 15640) [0x1b04cdd18]
+                                  1   ??? (libsqlite3.dylib + 21132) [0x1b04cf28c]
+                                    1   ??? (libsqlite3.dylib + 668664) [0x1b056d3f8]
+                                      1   ??? (libsystem_kernel.dylib + 33480) [0x24a12b2c8]
+                                        1   <on behalf of backupd [9695] (originated by backupd [9695])>
+
+  Binary Images:
+           0x1026e8000 -                ???  backupd                 <CDE21034-5010-32BF-841C-90F864D80C8C>  /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+           0x192630000 -        0x19267da57  libobjc.A.dylib         <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x192766000 -        0x192772247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x192827000 -        0x192d09777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x1a21a9000 -        0x1a21dd3d3  CoreServicesInternal    <1D53F497-EE27-33E7-ADDB-38D64629A51D>  /System/Library/PrivateFrameworks/CoreServicesInternal.framework/CoreServicesInternal
+           0x1b04ca000 -        0x1b068276f  libsqlite3.dylib        <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1c0d1a000 -        0x1c0d60d17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x24a123000 -        0x24a16021b  libsystem_kernel.dylib  <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+           0x2d4979000 -        0x2d4989d6f  libprequelite.dylib     <69840ED5-6B3C-3219-BEBB-A3E1E90A754C>  /usr/lib/libprequelite.dylib
+
+
+Powerstats for:   kernel_task
+UUID:             1CAF4E75-9C63-3378-92CE-80CF3870345A
+Version:          Darwin Kernel Version 27.0.0: Thu Aug 13 21:41:29 PDT 2026; root:xnu-13432.2.10~2/RELEASE_ARM64_T8120
+Resource Coalition: 2 samples 1
+Architecture:     arm64
+Start time:       2026-10-01 09:57:23.700 +0530
+End time:         2026-10-01 09:57:29.775 +0530
+Num samples:      2 (6%)
+Energy:           35.40 uWh
+Primary state:    2 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Unspecified, Requested Thread QoS Unspecified, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 1 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+ *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 711868) [0xfffffff00a435cbc]
+   *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3470372) [0xfffffff00a6d7424]
+     *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3449396) [0xfffffff00a6d2234]
+       *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 1603008) [0xfffffff00a50f5c0]
+ *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 529588) [0xfffffff00a4094b4]
+   *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 528972) [0xfffffff00a40924c]
+     *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 1826104) [0xfffffff00a545d38]
+
+  Binary Images:
+   *0xfffffff00a388000 - 0xfffffff00ac1ffff  ??? (27.0.0) <1CAF4E75-9C63-3378-92CE-80CF3870345A>__TEXT_EXEC
+
+
+Powerstats for:   WhatsApp
+UUID:             4C4C441D-5555-3144-A1E0-8263D03373FA
+Path:             /private/var/containers/Bundle/Application/54B4F94B-7D17-43C4-8D4E-746B1B62DAD2/WhatsApp.app/WhatsApp
+Identifier:       net.whatsapp.WhatsApp
+Version:          26.37.76 (1074876167)
+Adam ID:          310633997
+Is First Party:   No
+Beta Identifier:  15D45D67-368F-4A00-9F1C-761627E077AF
+Resource Coalition: 2 samples "net.whatsapp.WhatsApp"(1999)
+On Behalf Of:     1 sample UNKNOWN [37] (1 sample originated by UNKNOWN [37])
+Architecture:     arm64
+Pageins:          209 pages
+Start time:       2026-10-01 09:56:19.791 +0530
+End time:         2026-10-01 09:57:24.220 +0530
+Num samples:      2 (6%)
+Energy:           164.03 uWh
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Default, Requested Thread QoS User Initiated, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 1 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x192766910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x192767238]
+      1  ??? (libdispatch.dylib + 87728) [0x1c0d2f6b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1c0d2fc8c]
+          1  ??? (libdispatch.dylib + 46192) [0x1c0d25470]
+            1  ??? (libdispatch.dylib + 43132) [0x1c0d2487c]
+              1  ??? (libdispatch.dylib + 114612) [0x1c0d35fb4]
+                1  ??? (CoreData + 7172) [0x19b8e5c04]
+                  1  ??? (libobjc.A.dylib + 12452) [0x1926330a4]
+                    1  ??? (libobjc.A.dylib + 13320) [0x192633408]
+                      1  ??? (libswiftCore.dylib + 31032) [0x193ed5938]
+                        1  <Frontmost App, Effective Thread QoS User Initiated>
+  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                                              1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                                                1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                                                  1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                                                    1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                                                      1  ??? (WhatsApp + 3783536) [0x100e33b70]
+                                                                                                                                                                                                                                                        1  ??? (WhatsApp + 3783532) [0x100e33b6c]
+                                                                                                                                                                                                                                                          1  ??? (WhatsApp + 4811992) [0x100f2ecd8]
+                                                                                                                                                                                                                                                            1  ??? (WhatsApp + 3783524) [0x100e33b64]
+                                                                                                                                                                                                                                                              1  ??? (WhatsApp + 3782860) [0x100e338cc]
+                                                                                                                                                                                                                                                                1  ??? (libswift_Concurrency.dylib + 17320) [0x193e453a8]
+                                                                                                                                                                                                                                                                  1  <on behalf of UNKNOWN [37] (originated by UNKNOWN [37])>
+
+  Binary Images:
+           0x100a98000 -                ???  net.whatsapp.WhatsApp 26.37.76 (1074876167) <4C4C441D-5555-3144-A1E0-8263D03373FA>  /private/var/containers/Bundle/Application/54B4F94B-7D17-43C4-8D4E-746B1B62DAD2/WhatsApp.app/WhatsApp
+           0x192630000 -        0x19267da57  libobjc.A.dylib                             <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x192766000 -        0x192772247  libsystem_pthread.dylib                     <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x193e41000 -        0x193ecd3b7  libswift_Concurrency.dylib                  <1672554C-5C48-3600-AEF8-97F330B62C02>  /usr/lib/swift/libswift_Concurrency.dylib
+           0x193ece000 -        0x194482737  libswiftCore.dylib                          <D65D98D2-5161-3FA0-9B03-7B7085A01DAC>  /usr/lib/swift/libswiftCore.dylib
+           0x19b8e4000 -        0x19bcc15ff  CoreData                                    <0930254E-071E-3D30-8D40-55F94849AAC0>  /System/Library/Frameworks/CoreData.framework/CoreData
+           0x1c0d1a000 -        0x1c0d60d17  libdispatch.dylib                           <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib

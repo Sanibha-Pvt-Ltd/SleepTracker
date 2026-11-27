@@ -93,7 +93,12 @@ nonisolated final class SoundMeter: @unchecked Sendable {
     }
 }
 
-enum MicrophoneAccess { case allowed, denied, notAsked }
+enum MicrophoneAccess {
+    case allowed, denied, notAsked
+    var label: String {
+        switch self { case .allowed: "Allowed"; case .denied: "Off in iOS Settings"; case .notAsked: "Asked when you start tracking" }
+    }
+}
 
 enum SleepRecorderError: Error { case alreadyRecording, audioUnavailable(String) }
 

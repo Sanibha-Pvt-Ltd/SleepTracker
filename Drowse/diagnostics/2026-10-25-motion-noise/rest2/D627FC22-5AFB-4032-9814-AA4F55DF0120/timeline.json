@@ -1,0 +1,2115 @@
+{
+  "checkpoints" : [
+    {
+      "fileSeconds" : 0,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T20:51:47Z"
+    },
+    {
+      "fileSeconds" : 59.989,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T20:52:47Z"
+    },
+    {
+      "fileSeconds" : 120.0823125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T20:53:47Z"
+    },
+    {
+      "fileSeconds" : 180.1943125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T20:54:48Z"
+    },
+    {
+      "fileSeconds" : 240.287625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-23T20:55:48Z"
+    },
+    {
+      "fileSeconds" : 300.399625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-23T20:56:48Z"
+    },
+    {
+      "fileSeconds" : 360.4929375,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-23T20:57:48Z"
+    },
+    {
+      "fileSeconds" : 420.58625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 420.58625,
+      "wallClock" : "2026-10-23T20:58:48Z"
+    },
+    {
+      "fileSeconds" : 480.69825,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 480.69825,
+      "wallClock" : "2026-10-23T20:59:48Z"
+    },
+    {
+      "fileSeconds" : 540.6875625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T21:00:48Z"
+    },
+    {
+      "fileSeconds" : 600.09025,
+      "note" : "segment start",
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:01:47Z"
+    },
+    {
+      "fileSeconds" : 660.07925,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T21:02:47Z"
+    },
+    {
+      "fileSeconds" : 720.08725,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T21:03:47Z"
+    },
+    {
+      "fileSeconds" : 780.1805625,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T21:04:48Z"
+    },
+    {
+      "fileSeconds" : 840.273875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T21:05:48Z"
+    },
+    {
+      "fileSeconds" : 900.385875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T21:06:48Z"
+    },
+    {
+      "fileSeconds" : 960.4791875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T21:07:48Z"
+    },
+    {
+      "fileSeconds" : 1020.5725,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T21:08:48Z"
+    },
+    {
+      "fileSeconds" : 1080.6845,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T21:09:48Z"
+    },
+    {
+      "fileSeconds" : 1140.7778125,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T21:10:48Z"
+    },
+    {
+      "fileSeconds" : 1200.1805,
+      "note" : "segment start",
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:11:47Z"
+    },
+    {
+      "fileSeconds" : 1260.0655,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T21:12:47Z"
+    },
+    {
+      "fileSeconds" : 1320.1775,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T21:13:48Z"
+    },
+    {
+      "fileSeconds" : 1380.1668125,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T21:14:48Z"
+    },
+    {
+      "fileSeconds" : 1440.2788125,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T21:15:48Z"
+    },
+    {
+      "fileSeconds" : 1500.372125,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T21:16:48Z"
+    },
+    {
+      "fileSeconds" : 1560.4654375,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T21:17:48Z"
+    },
+    {
+      "fileSeconds" : 1620.5774375,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T21:18:48Z"
+    },
+    {
+      "fileSeconds" : 1680.67075,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T21:19:48Z"
+    },
+    {
+      "fileSeconds" : 1740.7640625,
+      "segment" : "night-002.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T21:20:48Z"
+    },
+    {
+      "fileSeconds" : 1800.27075,
+      "note" : "segment start",
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:21:48Z"
+    },
+    {
+      "fileSeconds" : 1860.15575,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T21:22:48Z"
+    },
+    {
+      "fileSeconds" : 1920.16375,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T21:23:48Z"
+    },
+    {
+      "fileSeconds" : 1980.2570625,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T21:24:48Z"
+    },
+    {
+      "fileSeconds" : 2040.2650625,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 239.9943125,
+      "wallClock" : "2026-10-23T21:25:48Z"
+    },
+    {
+      "fileSeconds" : 2100.358375,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 300.087625,
+      "wallClock" : "2026-10-23T21:26:48Z"
+    },
+    {
+      "fileSeconds" : 2160.470375,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-23T21:27:48Z"
+    },
+    {
+      "fileSeconds" : 2220.5636875,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-23T21:28:48Z"
+    },
+    {
+      "fileSeconds" : 2280.657,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-23T21:29:48Z"
+    },
+    {
+      "fileSeconds" : 2340.769,
+      "segment" : "night-003.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-23T21:30:48Z"
+    },
+    {
+      "fileSeconds" : 2400.361,
+      "note" : "segment start",
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:31:48Z"
+    },
+    {
+      "fileSeconds" : 2460.35,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T21:32:48Z"
+    },
+    {
+      "fileSeconds" : 2520.4433125,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T21:33:48Z"
+    },
+    {
+      "fileSeconds" : 2580.5553125,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T21:34:48Z"
+    },
+    {
+      "fileSeconds" : 2640.544625,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T21:35:48Z"
+    },
+    {
+      "fileSeconds" : 2700.656625,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T21:36:48Z"
+    },
+    {
+      "fileSeconds" : 2760.7499375,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T21:37:48Z"
+    },
+    {
+      "fileSeconds" : 2820.84325,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T21:38:48Z"
+    },
+    {
+      "fileSeconds" : 2880.95525,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T21:39:48Z"
+    },
+    {
+      "fileSeconds" : 2941.0485625,
+      "segment" : "night-004.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T21:40:48Z"
+    },
+    {
+      "fileSeconds" : 3000.45125,
+      "note" : "segment start",
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:41:48Z"
+    },
+    {
+      "fileSeconds" : 3060.33625,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T21:42:48Z"
+    },
+    {
+      "fileSeconds" : 3120.44825,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T21:43:48Z"
+    },
+    {
+      "fileSeconds" : 3180.5415625,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T21:44:48Z"
+    },
+    {
+      "fileSeconds" : 3240.634875,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T21:45:48Z"
+    },
+    {
+      "fileSeconds" : 3300.642875,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T21:46:48Z"
+    },
+    {
+      "fileSeconds" : 3360.7361875,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T21:47:48Z"
+    },
+    {
+      "fileSeconds" : 3420.8481875,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T21:48:48Z"
+    },
+    {
+      "fileSeconds" : 3480.9415,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T21:49:48Z"
+    },
+    {
+      "fileSeconds" : 3541.0348125,
+      "segment" : "night-005.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T21:50:48Z"
+    },
+    {
+      "fileSeconds" : 3600.5415,
+      "note" : "segment start",
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T21:51:48Z"
+    },
+    {
+      "fileSeconds" : 3660.4265,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T21:52:48Z"
+    },
+    {
+      "fileSeconds" : 3720.4345,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T21:53:48Z"
+    },
+    {
+      "fileSeconds" : 3780.5278125,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T21:54:48Z"
+    },
+    {
+      "fileSeconds" : 3840.6398125,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T21:55:48Z"
+    },
+    {
+      "fileSeconds" : 3900.733125,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T21:56:48Z"
+    },
+    {
+      "fileSeconds" : 3960.741125,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-23T21:57:48Z"
+    },
+    {
+      "fileSeconds" : 4020.8344375,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-23T21:58:48Z"
+    },
+    {
+      "fileSeconds" : 4080.92775,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-23T21:59:48Z"
+    },
+    {
+      "fileSeconds" : 4141.03975,
+      "segment" : "night-006.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-23T22:00:48Z"
+    },
+    {
+      "fileSeconds" : 4200.63175,
+      "note" : "segment start",
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:01:48Z"
+    },
+    {
+      "fileSeconds" : 4260.62075,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T22:02:48Z"
+    },
+    {
+      "fileSeconds" : 4320.7140625,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T22:03:48Z"
+    },
+    {
+      "fileSeconds" : 4380.8260625,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T22:04:48Z"
+    },
+    {
+      "fileSeconds" : 4440.919375,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-23T22:05:48Z"
+    },
+    {
+      "fileSeconds" : 4501.031375,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-23T22:06:48Z"
+    },
+    {
+      "fileSeconds" : 4561.0206875,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T22:07:48Z"
+    },
+    {
+      "fileSeconds" : 4621.114,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T22:08:49Z"
+    },
+    {
+      "fileSeconds" : 4681.226,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T22:09:49Z"
+    },
+    {
+      "fileSeconds" : 4741.3193125,
+      "segment" : "night-007.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T22:10:49Z"
+    },
+    {
+      "fileSeconds" : 4800.722,
+      "note" : "segment start",
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:11:48Z"
+    },
+    {
+      "fileSeconds" : 4860.607,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T22:12:48Z"
+    },
+    {
+      "fileSeconds" : 4920.719,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T22:13:48Z"
+    },
+    {
+      "fileSeconds" : 4980.8123125,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T22:14:48Z"
+    },
+    {
+      "fileSeconds" : 5040.905625,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T22:15:48Z"
+    },
+    {
+      "fileSeconds" : 5101.017625,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T22:16:48Z"
+    },
+    {
+      "fileSeconds" : 5161.1109375,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T22:17:49Z"
+    },
+    {
+      "fileSeconds" : 5221.1189375,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T22:18:49Z"
+    },
+    {
+      "fileSeconds" : 5281.21225,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T22:19:49Z"
+    },
+    {
+      "fileSeconds" : 5341.3055625,
+      "segment" : "night-008.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T22:20:49Z"
+    },
+    {
+      "fileSeconds" : 5400.81225,
+      "note" : "segment start",
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:21:48Z"
+    },
+    {
+      "fileSeconds" : 5460.69725,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T22:22:48Z"
+    },
+    {
+      "fileSeconds" : 5520.70525,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T22:23:48Z"
+    },
+    {
+      "fileSeconds" : 5580.7985625,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T22:24:48Z"
+    },
+    {
+      "fileSeconds" : 5640.9105625,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T22:25:48Z"
+    },
+    {
+      "fileSeconds" : 5701.003875,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T22:26:48Z"
+    },
+    {
+      "fileSeconds" : 5761.0971875,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T22:27:49Z"
+    },
+    {
+      "fileSeconds" : 5821.2091875,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T22:28:49Z"
+    },
+    {
+      "fileSeconds" : 5881.1985,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-23T22:29:49Z"
+    },
+    {
+      "fileSeconds" : 5941.3105,
+      "segment" : "night-009.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-23T22:30:49Z"
+    },
+    {
+      "fileSeconds" : 6000.9025,
+      "note" : "segment start",
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:31:48Z"
+    },
+    {
+      "fileSeconds" : 6060.8915,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T22:32:48Z"
+    },
+    {
+      "fileSeconds" : 6120.9848125,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T22:33:48Z"
+    },
+    {
+      "fileSeconds" : 6181.0968125,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T22:34:49Z"
+    },
+    {
+      "fileSeconds" : 6241.190125,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-23T22:35:49Z"
+    },
+    {
+      "fileSeconds" : 6301.302125,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-23T22:36:49Z"
+    },
+    {
+      "fileSeconds" : 6361.3954375,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-23T22:37:49Z"
+    },
+    {
+      "fileSeconds" : 6421.48875,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 420.58625,
+      "wallClock" : "2026-10-23T22:38:49Z"
+    },
+    {
+      "fileSeconds" : 6481.49675,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T22:39:49Z"
+    },
+    {
+      "fileSeconds" : 6541.5900625,
+      "segment" : "night-010.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T22:40:49Z"
+    },
+    {
+      "fileSeconds" : 6600.99275,
+      "note" : "segment start",
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:41:48Z"
+    },
+    {
+      "fileSeconds" : 6660.87775,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T22:42:48Z"
+    },
+    {
+      "fileSeconds" : 6720.98975,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T22:43:48Z"
+    },
+    {
+      "fileSeconds" : 6781.0830625,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T22:44:49Z"
+    },
+    {
+      "fileSeconds" : 6841.176375,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T22:45:49Z"
+    },
+    {
+      "fileSeconds" : 6901.288375,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T22:46:49Z"
+    },
+    {
+      "fileSeconds" : 6961.3816875,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T22:47:49Z"
+    },
+    {
+      "fileSeconds" : 7021.475,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T22:48:49Z"
+    },
+    {
+      "fileSeconds" : 7081.587,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T22:49:49Z"
+    },
+    {
+      "fileSeconds" : 7141.5763125,
+      "segment" : "night-011.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T22:50:49Z"
+    },
+    {
+      "fileSeconds" : 7201.083,
+      "note" : "segment start",
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T22:51:48Z"
+    },
+    {
+      "fileSeconds" : 7260.968,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T22:52:48Z"
+    },
+    {
+      "fileSeconds" : 7320.976,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T22:53:48Z"
+    },
+    {
+      "fileSeconds" : 7381.0693125,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T22:54:49Z"
+    },
+    {
+      "fileSeconds" : 7441.1813125,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T22:55:49Z"
+    },
+    {
+      "fileSeconds" : 7501.274625,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T22:56:49Z"
+    },
+    {
+      "fileSeconds" : 7561.3679375,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T22:57:49Z"
+    },
+    {
+      "fileSeconds" : 7621.4799375,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T22:58:49Z"
+    },
+    {
+      "fileSeconds" : 7681.57325,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T22:59:49Z"
+    },
+    {
+      "fileSeconds" : 7741.6665625,
+      "segment" : "night-012.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T23:00:49Z"
+    },
+    {
+      "fileSeconds" : 7801.17325,
+      "note" : "segment start",
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:01:49Z"
+    },
+    {
+      "fileSeconds" : 7861.05825,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T23:02:49Z"
+    },
+    {
+      "fileSeconds" : 7921.06625,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T23:03:49Z"
+    },
+    {
+      "fileSeconds" : 7981.0555625,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 179.8823125,
+      "wallClock" : "2026-10-23T23:04:49Z"
+    },
+    {
+      "fileSeconds" : 8041.1675625,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 239.9943125,
+      "wallClock" : "2026-10-23T23:05:49Z"
+    },
+    {
+      "fileSeconds" : 8101.260875,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 300.087625,
+      "wallClock" : "2026-10-23T23:06:49Z"
+    },
+    {
+      "fileSeconds" : 8161.372875,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-23T23:07:49Z"
+    },
+    {
+      "fileSeconds" : 8221.4661875,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-23T23:08:49Z"
+    },
+    {
+      "fileSeconds" : 8281.5595,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-23T23:09:49Z"
+    },
+    {
+      "fileSeconds" : 8341.6715,
+      "segment" : "night-013.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-23T23:10:49Z"
+    },
+    {
+      "fileSeconds" : 8401.2635,
+      "note" : "segment start",
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:11:49Z"
+    },
+    {
+      "fileSeconds" : 8461.2525,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T23:12:49Z"
+    },
+    {
+      "fileSeconds" : 8521.3458125,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T23:13:49Z"
+    },
+    {
+      "fileSeconds" : 8581.3538125,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T23:14:49Z"
+    },
+    {
+      "fileSeconds" : 8641.447125,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T23:15:49Z"
+    },
+    {
+      "fileSeconds" : 8701.559125,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T23:16:49Z"
+    },
+    {
+      "fileSeconds" : 8761.6524375,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T23:17:49Z"
+    },
+    {
+      "fileSeconds" : 8821.74575,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T23:18:49Z"
+    },
+    {
+      "fileSeconds" : 8881.85775,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T23:19:49Z"
+    },
+    {
+      "fileSeconds" : 8941.9510625,
+      "segment" : "night-014.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T23:20:49Z"
+    },
+    {
+      "fileSeconds" : 9001.35375,
+      "note" : "segment start",
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:21:49Z"
+    },
+    {
+      "fileSeconds" : 9061.23875,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T23:22:49Z"
+    },
+    {
+      "fileSeconds" : 9121.35075,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T23:23:49Z"
+    },
+    {
+      "fileSeconds" : 9181.4440625,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T23:24:49Z"
+    },
+    {
+      "fileSeconds" : 9241.4520625,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T23:25:49Z"
+    },
+    {
+      "fileSeconds" : 9301.545375,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-23T23:26:49Z"
+    },
+    {
+      "fileSeconds" : 9361.6386875,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T23:27:49Z"
+    },
+    {
+      "fileSeconds" : 9421.7506875,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T23:28:49Z"
+    },
+    {
+      "fileSeconds" : 9481.844,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T23:29:49Z"
+    },
+    {
+      "fileSeconds" : 9541.9373125,
+      "segment" : "night-015.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-23T23:30:49Z"
+    },
+    {
+      "fileSeconds" : 9601.444,
+      "note" : "segment start",
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:31:49Z"
+    },
+    {
+      "fileSeconds" : 9661.329,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T23:32:49Z"
+    },
+    {
+      "fileSeconds" : 9721.337,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-23T23:33:49Z"
+    },
+    {
+      "fileSeconds" : 9781.4303125,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-23T23:34:49Z"
+    },
+    {
+      "fileSeconds" : 9841.5423125,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-23T23:35:49Z"
+    },
+    {
+      "fileSeconds" : 9901.531625,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 300.087625,
+      "wallClock" : "2026-10-23T23:36:49Z"
+    },
+    {
+      "fileSeconds" : 9961.643625,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-23T23:37:49Z"
+    },
+    {
+      "fileSeconds" : 10021.7369375,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-23T23:38:49Z"
+    },
+    {
+      "fileSeconds" : 10081.83025,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-23T23:39:49Z"
+    },
+    {
+      "fileSeconds" : 10141.94225,
+      "segment" : "night-016.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-23T23:40:49Z"
+    },
+    {
+      "fileSeconds" : 10201.53425,
+      "note" : "segment start",
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:41:49Z"
+    },
+    {
+      "fileSeconds" : 10261.52325,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T23:42:49Z"
+    },
+    {
+      "fileSeconds" : 10321.6165625,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T23:43:49Z"
+    },
+    {
+      "fileSeconds" : 10381.7285625,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T23:44:49Z"
+    },
+    {
+      "fileSeconds" : 10441.821875,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-23T23:45:49Z"
+    },
+    {
+      "fileSeconds" : 10501.829875,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T23:46:49Z"
+    },
+    {
+      "fileSeconds" : 10561.9231875,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-23T23:47:49Z"
+    },
+    {
+      "fileSeconds" : 10622.0165,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-23T23:48:50Z"
+    },
+    {
+      "fileSeconds" : 10682.1285,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-23T23:49:50Z"
+    },
+    {
+      "fileSeconds" : 10742.2218125,
+      "segment" : "night-017.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T23:50:50Z"
+    },
+    {
+      "fileSeconds" : 10801.6245,
+      "note" : "segment start",
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T23:51:49Z"
+    },
+    {
+      "fileSeconds" : 10861.5095,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-23T23:52:49Z"
+    },
+    {
+      "fileSeconds" : 10921.6215,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-23T23:53:49Z"
+    },
+    {
+      "fileSeconds" : 10981.7148125,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-23T23:54:49Z"
+    },
+    {
+      "fileSeconds" : 11041.808125,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-23T23:55:49Z"
+    },
+    {
+      "fileSeconds" : 11101.920125,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-23T23:56:49Z"
+    },
+    {
+      "fileSeconds" : 11161.9094375,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-23T23:57:49Z"
+    },
+    {
+      "fileSeconds" : 11222.0214375,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-23T23:58:50Z"
+    },
+    {
+      "fileSeconds" : 11282.11475,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-23T23:59:50Z"
+    },
+    {
+      "fileSeconds" : 11342.2080625,
+      "segment" : "night-018.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-24T00:00:50Z"
+    },
+    {
+      "fileSeconds" : 11401.71475,
+      "note" : "segment start",
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:01:49Z"
+    },
+    {
+      "fileSeconds" : 11461.59975,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T00:02:49Z"
+    },
+    {
+      "fileSeconds" : 11521.60775,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T00:03:49Z"
+    },
+    {
+      "fileSeconds" : 11581.7010625,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T00:04:49Z"
+    },
+    {
+      "fileSeconds" : 11641.8130625,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-24T00:05:49Z"
+    },
+    {
+      "fileSeconds" : 11701.906375,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T00:06:49Z"
+    },
+    {
+      "fileSeconds" : 11761.9996875,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-24T00:07:50Z"
+    },
+    {
+      "fileSeconds" : 11822.0076875,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-24T00:08:50Z"
+    },
+    {
+      "fileSeconds" : 11882.101,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-24T00:09:50Z"
+    },
+    {
+      "fileSeconds" : 11942.213,
+      "segment" : "night-019.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T00:10:50Z"
+    },
+    {
+      "fileSeconds" : 12001.805,
+      "note" : "segment start",
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:11:49Z"
+    },
+    {
+      "fileSeconds" : 12061.794,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T00:12:49Z"
+    },
+    {
+      "fileSeconds" : 12121.8873125,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-24T00:13:49Z"
+    },
+    {
+      "fileSeconds" : 12181.9993125,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-24T00:14:49Z"
+    },
+    {
+      "fileSeconds" : 12242.092625,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-24T00:15:50Z"
+    },
+    {
+      "fileSeconds" : 12302.204625,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-24T00:16:50Z"
+    },
+    {
+      "fileSeconds" : 12362.2979375,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-24T00:17:50Z"
+    },
+    {
+      "fileSeconds" : 12422.28725,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T00:18:50Z"
+    },
+    {
+      "fileSeconds" : 12482.39925,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T00:19:50Z"
+    },
+    {
+      "fileSeconds" : 12542.4925625,
+      "segment" : "night-020.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T00:20:50Z"
+    },
+    {
+      "fileSeconds" : 12601.89525,
+      "note" : "segment start",
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:21:49Z"
+    },
+    {
+      "fileSeconds" : 12661.78025,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T00:22:49Z"
+    },
+    {
+      "fileSeconds" : 12721.89225,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T00:23:49Z"
+    },
+    {
+      "fileSeconds" : 12781.9855625,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T00:24:49Z"
+    },
+    {
+      "fileSeconds" : 12842.078875,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T00:25:50Z"
+    },
+    {
+      "fileSeconds" : 12902.190875,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-24T00:26:50Z"
+    },
+    {
+      "fileSeconds" : 12962.2841875,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T00:27:50Z"
+    },
+    {
+      "fileSeconds" : 13022.3775,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T00:28:50Z"
+    },
+    {
+      "fileSeconds" : 13082.3855,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-24T00:29:50Z"
+    },
+    {
+      "fileSeconds" : 13142.4788125,
+      "segment" : "night-021.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-24T00:30:50Z"
+    },
+    {
+      "fileSeconds" : 13201.9855,
+      "note" : "segment start",
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:31:49Z"
+    },
+    {
+      "fileSeconds" : 13261.8705,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T00:32:49Z"
+    },
+    {
+      "fileSeconds" : 13321.8785,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T00:33:49Z"
+    },
+    {
+      "fileSeconds" : 13381.9718125,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T00:34:49Z"
+    },
+    {
+      "fileSeconds" : 13442.0838125,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-24T00:35:50Z"
+    },
+    {
+      "fileSeconds" : 13502.177125,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T00:36:50Z"
+    },
+    {
+      "fileSeconds" : 13562.2704375,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-24T00:37:50Z"
+    },
+    {
+      "fileSeconds" : 13622.3824375,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-24T00:38:50Z"
+    },
+    {
+      "fileSeconds" : 13682.47575,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-24T00:39:50Z"
+    },
+    {
+      "fileSeconds" : 13742.48375,
+      "segment" : "night-022.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T00:40:50Z"
+    },
+    {
+      "fileSeconds" : 13802.07575,
+      "note" : "segment start",
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:41:49Z"
+    },
+    {
+      "fileSeconds" : 13861.96075,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T00:42:49Z"
+    },
+    {
+      "fileSeconds" : 13921.96875,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T00:43:49Z"
+    },
+    {
+      "fileSeconds" : 13981.9580625,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 179.8823125,
+      "wallClock" : "2026-10-24T00:44:49Z"
+    },
+    {
+      "fileSeconds" : 14042.0700625,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 239.9943125,
+      "wallClock" : "2026-10-24T00:45:50Z"
+    },
+    {
+      "fileSeconds" : 14102.163375,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 300.087625,
+      "wallClock" : "2026-10-24T00:46:50Z"
+    },
+    {
+      "fileSeconds" : 14162.275375,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-24T00:47:50Z"
+    },
+    {
+      "fileSeconds" : 14222.3686875,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-24T00:48:50Z"
+    },
+    {
+      "fileSeconds" : 14282.462,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-24T00:49:50Z"
+    },
+    {
+      "fileSeconds" : 14342.574,
+      "segment" : "night-023.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T00:50:50Z"
+    },
+    {
+      "fileSeconds" : 14402.166,
+      "note" : "segment start",
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T00:51:50Z"
+    },
+    {
+      "fileSeconds" : 14462.155,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T00:52:50Z"
+    },
+    {
+      "fileSeconds" : 14522.163,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T00:53:50Z"
+    },
+    {
+      "fileSeconds" : 14582.2563125,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T00:54:50Z"
+    },
+    {
+      "fileSeconds" : 14642.349625,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T00:55:50Z"
+    },
+    {
+      "fileSeconds" : 14702.461625,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-24T00:56:50Z"
+    },
+    {
+      "fileSeconds" : 14762.5549375,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T00:57:50Z"
+    },
+    {
+      "fileSeconds" : 14822.64825,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T00:58:50Z"
+    },
+    {
+      "fileSeconds" : 14882.76025,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T00:59:50Z"
+    },
+    {
+      "fileSeconds" : 14942.8535625,
+      "segment" : "night-024.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T01:00:50Z"
+    },
+    {
+      "fileSeconds" : 15002.25625,
+      "note" : "segment start",
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:01:50Z"
+    },
+    {
+      "fileSeconds" : 15062.14125,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T01:02:50Z"
+    },
+    {
+      "fileSeconds" : 15122.25325,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T01:03:50Z"
+    },
+    {
+      "fileSeconds" : 15182.2425625,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T01:04:50Z"
+    },
+    {
+      "fileSeconds" : 15242.3545625,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-24T01:05:50Z"
+    },
+    {
+      "fileSeconds" : 15302.447875,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T01:06:50Z"
+    },
+    {
+      "fileSeconds" : 15362.5411875,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-24T01:07:50Z"
+    },
+    {
+      "fileSeconds" : 15422.6531875,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-24T01:08:50Z"
+    },
+    {
+      "fileSeconds" : 15482.7465,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-24T01:09:50Z"
+    },
+    {
+      "fileSeconds" : 15542.8398125,
+      "segment" : "night-025.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-24T01:10:50Z"
+    },
+    {
+      "fileSeconds" : 15602.3465,
+      "note" : "segment start",
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:11:50Z"
+    },
+    {
+      "fileSeconds" : 15662.2315,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T01:12:50Z"
+    },
+    {
+      "fileSeconds" : 15722.2395,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T01:13:50Z"
+    },
+    {
+      "fileSeconds" : 15782.3328125,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T01:14:50Z"
+    },
+    {
+      "fileSeconds" : 15842.3408125,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 239.9943125,
+      "wallClock" : "2026-10-24T01:15:50Z"
+    },
+    {
+      "fileSeconds" : 15902.434125,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 300.087625,
+      "wallClock" : "2026-10-24T01:16:50Z"
+    },
+    {
+      "fileSeconds" : 15962.546125,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-24T01:17:50Z"
+    },
+    {
+      "fileSeconds" : 16022.6394375,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-24T01:18:50Z"
+    },
+    {
+      "fileSeconds" : 16082.73275,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-24T01:19:50Z"
+    },
+    {
+      "fileSeconds" : 16142.84475,
+      "segment" : "night-026.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T01:20:50Z"
+    },
+    {
+      "fileSeconds" : 16202.43675,
+      "note" : "segment start",
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:21:50Z"
+    },
+    {
+      "fileSeconds" : 16262.42575,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T01:22:50Z"
+    },
+    {
+      "fileSeconds" : 16322.5190625,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-24T01:23:50Z"
+    },
+    {
+      "fileSeconds" : 16382.6310625,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-24T01:24:50Z"
+    },
+    {
+      "fileSeconds" : 16442.620375,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T01:25:50Z"
+    },
+    {
+      "fileSeconds" : 16502.732375,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-24T01:26:50Z"
+    },
+    {
+      "fileSeconds" : 16562.8256875,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T01:27:50Z"
+    },
+    {
+      "fileSeconds" : 16622.919,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T01:28:50Z"
+    },
+    {
+      "fileSeconds" : 16683.031,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T01:29:51Z"
+    },
+    {
+      "fileSeconds" : 16743.1243125,
+      "segment" : "night-027.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T01:30:51Z"
+    },
+    {
+      "fileSeconds" : 16802.527,
+      "note" : "segment start",
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:31:50Z"
+    },
+    {
+      "fileSeconds" : 16862.412,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T01:32:50Z"
+    },
+    {
+      "fileSeconds" : 16922.524,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T01:33:50Z"
+    },
+    {
+      "fileSeconds" : 16982.6173125,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T01:34:50Z"
+    },
+    {
+      "fileSeconds" : 17042.710625,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T01:35:50Z"
+    },
+    {
+      "fileSeconds" : 17102.718625,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T01:36:50Z"
+    },
+    {
+      "fileSeconds" : 17162.8119375,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-24T01:37:50Z"
+    },
+    {
+      "fileSeconds" : 17222.9239375,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-24T01:38:50Z"
+    },
+    {
+      "fileSeconds" : 17283.01725,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-24T01:39:51Z"
+    },
+    {
+      "fileSeconds" : 17343.1105625,
+      "segment" : "night-028.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-24T01:40:51Z"
+    },
+    {
+      "fileSeconds" : 17402.61725,
+      "note" : "segment start",
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:41:50Z"
+    },
+    {
+      "fileSeconds" : 17462.50225,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T01:42:50Z"
+    },
+    {
+      "fileSeconds" : 17522.51025,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T01:43:50Z"
+    },
+    {
+      "fileSeconds" : 17582.6035625,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T01:44:50Z"
+    },
+    {
+      "fileSeconds" : 17642.7155625,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-24T01:45:50Z"
+    },
+    {
+      "fileSeconds" : 17702.808875,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T01:46:50Z"
+    },
+    {
+      "fileSeconds" : 17762.816875,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 360.199625,
+      "wallClock" : "2026-10-24T01:47:50Z"
+    },
+    {
+      "fileSeconds" : 17822.9101875,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 420.2929375,
+      "wallClock" : "2026-10-24T01:48:50Z"
+    },
+    {
+      "fileSeconds" : 17883.0035,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-24T01:49:51Z"
+    },
+    {
+      "fileSeconds" : 17943.1155,
+      "segment" : "night-029.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T01:50:51Z"
+    },
+    {
+      "fileSeconds" : 18002.7075,
+      "note" : "segment start",
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T01:51:50Z"
+    },
+    {
+      "fileSeconds" : 18062.6965,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T01:52:50Z"
+    },
+    {
+      "fileSeconds" : 18122.7898125,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-24T01:53:50Z"
+    },
+    {
+      "fileSeconds" : 18182.9018125,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-24T01:54:50Z"
+    },
+    {
+      "fileSeconds" : 18242.995125,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-24T01:55:51Z"
+    },
+    {
+      "fileSeconds" : 18303.107125,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-24T01:56:51Z"
+    },
+    {
+      "fileSeconds" : 18363.0964375,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T01:57:51Z"
+    },
+    {
+      "fileSeconds" : 18423.18975,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T01:58:51Z"
+    },
+    {
+      "fileSeconds" : 18483.30175,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T01:59:51Z"
+    },
+    {
+      "fileSeconds" : 18543.3950625,
+      "segment" : "night-030.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T02:00:51Z"
+    },
+    {
+      "fileSeconds" : 18602.79775,
+      "note" : "segment start",
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T02:01:50Z"
+    },
+    {
+      "fileSeconds" : 18662.68275,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T02:02:50Z"
+    },
+    {
+      "fileSeconds" : 18722.79475,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T02:03:50Z"
+    },
+    {
+      "fileSeconds" : 18782.8880625,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T02:04:50Z"
+    },
+    {
+      "fileSeconds" : 18842.981375,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T02:05:51Z"
+    },
+    {
+      "fileSeconds" : 18903.093375,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-24T02:06:51Z"
+    },
+    {
+      "fileSeconds" : 18963.1866875,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T02:07:51Z"
+    },
+    {
+      "fileSeconds" : 19023.1946875,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-24T02:08:51Z"
+    },
+    {
+      "fileSeconds" : 19083.288,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 480.49025,
+      "wallClock" : "2026-10-24T02:09:51Z"
+    },
+    {
+      "fileSeconds" : 19143.3813125,
+      "segment" : "night-031.m4a",
+      "segmentSeconds" : 540.5835625,
+      "wallClock" : "2026-10-24T02:10:51Z"
+    },
+    {
+      "fileSeconds" : 19202.888,
+      "note" : "segment start",
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T02:11:50Z"
+    },
+    {
+      "fileSeconds" : 19262.773,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T02:12:50Z"
+    },
+    {
+      "fileSeconds" : 19322.781,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 119.893,
+      "wallClock" : "2026-10-24T02:13:50Z"
+    },
+    {
+      "fileSeconds" : 19382.8743125,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 179.9863125,
+      "wallClock" : "2026-10-24T02:14:50Z"
+    },
+    {
+      "fileSeconds" : 19442.9863125,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 240.0983125,
+      "wallClock" : "2026-10-24T02:15:51Z"
+    },
+    {
+      "fileSeconds" : 19503.079625,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 300.191625,
+      "wallClock" : "2026-10-24T02:16:51Z"
+    },
+    {
+      "fileSeconds" : 19563.1729375,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 360.2849375,
+      "wallClock" : "2026-10-24T02:17:51Z"
+    },
+    {
+      "fileSeconds" : 19623.2849375,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 420.3969375,
+      "wallClock" : "2026-10-24T02:18:51Z"
+    },
+    {
+      "fileSeconds" : 19683.27425,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 480.38625,
+      "wallClock" : "2026-10-24T02:19:51Z"
+    },
+    {
+      "fileSeconds" : 19743.38625,
+      "segment" : "night-032.m4a",
+      "segmentSeconds" : 540.49825,
+      "wallClock" : "2026-10-24T02:20:51Z"
+    },
+    {
+      "fileSeconds" : 19802.97825,
+      "note" : "segment start",
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T02:21:50Z"
+    },
+    {
+      "fileSeconds" : 19862.96725,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T02:22:51Z"
+    },
+    {
+      "fileSeconds" : 19923.0605625,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-24T02:23:51Z"
+    },
+    {
+      "fileSeconds" : 19983.1725625,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-24T02:24:51Z"
+    },
+    {
+      "fileSeconds" : 20043.265875,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-24T02:25:51Z"
+    },
+    {
+      "fileSeconds" : 20103.377875,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-24T02:26:51Z"
+    },
+    {
+      "fileSeconds" : 20163.4711875,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-24T02:27:51Z"
+    },
+    {
+      "fileSeconds" : 20223.5645,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 420.58625,
+      "wallClock" : "2026-10-24T02:28:51Z"
+    },
+    {
+      "fileSeconds" : 20283.5725,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T02:29:51Z"
+    },
+    {
+      "fileSeconds" : 20343.6658125,
+      "segment" : "night-033.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T02:30:51Z"
+    },
+    {
+      "fileSeconds" : 20403.0685,
+      "note" : "segment start",
+      "segment" : "night-034.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T02:31:51Z"
+    },
+    {
+      "fileSeconds" : 20462.9535,
+      "segment" : "night-034.m4a",
+      "segmentSeconds" : 59.885,
+      "wallClock" : "2026-10-24T02:32:51Z"
+    },
+    {
+      "fileSeconds" : 20523.0655,
+      "segment" : "night-034.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T02:33:51Z"
+    },
+    {
+      "fileSeconds" : 20583.1588125,
+      "segment" : "night-034.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T02:34:51Z"
+    },
+    {
+      "fileSeconds" : 20637.1510625,
+      "note" : "end",
+      "segment" : "night-034.m4a",
+      "segmentSeconds" : 234.0825625,
+      "wallClock" : "2026-10-24T02:35:45Z"
+    }
+  ],
+  "device" : "iPhone15,4",
+  "inputSampleRate" : 48000,
+  "nightID" : "D627FC22-5AFB-4032-9814-AA4F55DF0120",
+  "note" : "Audio written by Drowse DEBUG evaluation recording. Silence and interruptions are not padded: use the checkpoints.",
+  "sampleRate" : 16000,
+  "started" : "2026-10-23T20:51:47Z"
+}

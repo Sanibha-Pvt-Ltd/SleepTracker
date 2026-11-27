@@ -1,38 +1,11 @@
 import SwiftUI
 
-// MARK: - Progress dots
+// MARK: - Seven-night progress
 
-/// Seven (or more, when extended) accessible progress dots. Shapes differ per state, so colour is never the only cue.
+/// Compact progress: one slim segment per planned night. Fill and outline differ per state, so colour is never the only cue.
+/// - recorded: solid sage · tonight: solid ivory · missing: hollow, warm outline · upcoming: faint
 struct ProgressDots: View {
     let slots: [SlotState]
-    @ScaledMetric(relativeTo: .body) private var size: CGFloat = 20
-
-    private func symbol(_ s: SlotState) -> String {
-        switch s {
-        case .recorded: "checkmark.circle.fill"
-        case .missing: "circle.dashed"
-        case .tonight: "moon.circle.fill"
-        case .upcoming: "circle"
-        }
-    }
-
-    private func color(_ s: SlotState) -> Color {
-        switch s {
-        case .recorded: Palette.sage
-        case .missing: Palette.caution
-        case .tonight: Palette.cream
-        case .upcoming: Palette.slate
-        }
-    }
-
-    private func word(_ s: SlotState) -> String {
-        switch s {
-        case .recorded: "night recorded"
-        case .missing: "no valid night recorded"
-        case .tonight: "tonight"
-        case .upcoming: "upcoming"
-        }
-    }
 
     var summary: String {
         let rec = slots.filter { $0 == .recorded }.count
@@ -43,24 +16,23 @@ struct ProgressDots: View {
         return s
     }
 
-    private func dot(_ s: SlotState) -> some View {
-        Image(systemName: symbol(s))
-            .font(.system(size: size))
-            .foregroundStyle(color(s))
-            .accessibilityHidden(true)
+    @ViewBuilder private func segment(_ s: SlotState) -> some View {
+        let shape = Capsule()
+        switch s {
+        case .recorded: shape.fill(Palette.sage)
+        case .tonight: shape.fill(Palette.cream)
+        case .missing: shape.strokeBorder(Palette.caution.opacity(0.8), lineWidth: 1.5)
+        case .upcoming: shape.fill(Palette.cream.opacity(0.14))
+        }
     }
 
     var body: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack(spacing: 0) {
-                ForEach(Array(slots.enumerated()), id: \.offset) { _, s in
-                    dot(s).frame(maxWidth: .infinity)
-                }
-            }
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: size + 8), spacing: 6)], alignment: .leading, spacing: 8) {
-                ForEach(Array(slots.enumerated()), id: \.offset) { _, s in dot(s) }
+        HStack(spacing: 6) {
+            ForEach(Array(slots.enumerated()), id: \.offset) { _, s in
+                segment(s).frame(height: 6).frame(maxWidth: .infinity)
             }
         }
+        .frame(height: 8)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Progress")
         .accessibilityValue(summary)
@@ -218,5 +190,59 @@ struct TrendChart: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("30-night duration trend")
         .accessibilityValue(summary)
+    }
+}
+
+/// Last night vs. recent average on one shared track. The sentence below it carries the meaning.
+struct ComparisonBar: View {
+    let value: Int
+    let reference: Int
+    var body: some View {
+        let hi = Double(max(value, reference)) * 1.12
+        VStack(alignment: .leading, spacing: 6) {
+            GeometryReader { geo in
+                let w = geo.size.width
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Palette.cream.opacity(0.08))
+                    Capsule().fill(Palette.sage)
+                        .frame(width: max(8, w * Double(value) / hi))
+                    Capsule().fill(Palette.cream)
+                        .frame(width: 3, height: 18)
+                        .offset(x: w * Double(reference) / hi - 1.5)
+                }
+                .frame(height: 18)
+            }
+            .frame(height: 18)
+            HStack(spacing: 14) {
+                legend(Palette.sage, "Last night")
+                legend(Palette.cream, "Recent average")
+            }
+        }
+        .accessibilityHidden(true)
+    }
+
+    private func legend(_ c: Color, _ t: String) -> some View {
+        HStack(spacing: 6) {
+            Capsule().fill(c).frame(width: 10, height: 4)
+            Text(t).font(.caption2).foregroundStyle(Palette.creamMuted)
+        }
+    }
+}
+
+/// Thin horizontal bar: night duration on a fixed 0–10 h scale, with an 8 h tick for orientation.
+struct DurationBar: View {
+    let minutes: Int
+    var body: some View {
+        GeometryReader { geo in
+            let w = geo.size.width
+            ZStack(alignment: .leading) {
+                Capsule().fill(Palette.cream.opacity(0.07))
+                Capsule().fill(Palette.sage.opacity(0.85))
+                    .frame(width: max(4, w * min(Double(minutes) / 600, 1)))
+                Rectangle().fill(Palette.cream.opacity(0.35)).frame(width: 1, height: 8).offset(x: w * 0.8)
+            }
+        }
+        .frame(height: 5)
+        .accessibilityHidden(true)
     }
 }

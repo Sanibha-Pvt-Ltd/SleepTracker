@@ -1,0 +1,131 @@
+{
+  "checkpoints" : [
+    {
+      "fileSeconds" : 0,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T21:53:07Z"
+    },
+    {
+      "fileSeconds" : 59.989,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T21:54:07Z"
+    },
+    {
+      "fileSeconds" : 120.0823125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-24T21:55:07Z"
+    },
+    {
+      "fileSeconds" : 180.1943125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-24T21:56:07Z"
+    },
+    {
+      "fileSeconds" : 240.287625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-24T21:57:07Z"
+    },
+    {
+      "fileSeconds" : 300.399625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-24T21:58:08Z"
+    },
+    {
+      "fileSeconds" : 360.4929375,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-24T21:59:08Z"
+    },
+    {
+      "fileSeconds" : 420.58625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 420.58625,
+      "wallClock" : "2026-10-24T22:00:08Z"
+    },
+    {
+      "fileSeconds" : 480.69825,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 480.69825,
+      "wallClock" : "2026-10-24T22:01:08Z"
+    },
+    {
+      "fileSeconds" : 540.6875625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T22:02:08Z"
+    },
+    {
+      "fileSeconds" : 600.09025,
+      "note" : "segment start",
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T22:03:07Z"
+    },
+    {
+      "fileSeconds" : 660.07925,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-24T22:04:07Z"
+    },
+    {
+      "fileSeconds" : 720.08725,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 119.997,
+      "wallClock" : "2026-10-24T22:05:07Z"
+    },
+    {
+      "fileSeconds" : 780.1805625,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 180.0903125,
+      "wallClock" : "2026-10-24T22:06:07Z"
+    },
+    {
+      "fileSeconds" : 840.273875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 240.183625,
+      "wallClock" : "2026-10-24T22:07:07Z"
+    },
+    {
+      "fileSeconds" : 900.385875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 300.295625,
+      "wallClock" : "2026-10-24T22:08:08Z"
+    },
+    {
+      "fileSeconds" : 960.4791875,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 360.3889375,
+      "wallClock" : "2026-10-24T22:09:08Z"
+    },
+    {
+      "fileSeconds" : 1020.5725,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 420.48225,
+      "wallClock" : "2026-10-24T22:10:08Z"
+    },
+    {
+      "fileSeconds" : 1080.6845,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 480.59425,
+      "wallClock" : "2026-10-24T22:11:08Z"
+    },
+    {
+      "fileSeconds" : 1140.7778125,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-24T22:12:08Z"
+    }
+  ],
+  "device" : "iPhone15,4",
+  "inputSampleRate" : 48000,
+  "nightID" : "7BF9D713-836B-4C80-ADCD-6D5C9712E284",
+  "note" : "Audio written by Drowse DEBUG evaluation recording. Silence and interruptions are not padded: use the checkpoints.",
+  "sampleRate" : 16000,
+  "started" : "2026-10-24T21:53:07Z"
+}

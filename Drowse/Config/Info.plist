@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Drowse listens while you sleep to detect snoring and movement-related noise. Audio is analysed on-device; only short flagged clips you choose to keep are saved.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Drowse can read your sleep data from Apple Health.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Drowse saves your tracked sleep sessions to Apple Health.</string>
+</dict>
+</plist>

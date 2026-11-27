@@ -7,7 +7,7 @@ enum HealthAccessError: Error { case unavailable }
 ///
 /// Note: iOS doesn't tell apps whether read access was granted (a privacy rule). If the user declines,
 /// queries simply return nothing, so the UI reports "no sleep found" rather than "permission denied".
-struct HealthKitSleepProvider: SleepDataProviding {
+struct HealthKitSleepProvider: SleepDataProviding, HealthAvailability {
     private let store = HKHealthStore()
     private let sleepType = HKCategoryType(.sleepAnalysis)
 

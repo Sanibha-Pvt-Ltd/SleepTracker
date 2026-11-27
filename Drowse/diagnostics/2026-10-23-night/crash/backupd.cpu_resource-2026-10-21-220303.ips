@@ -1,0 +1,358 @@
+{"duration_ms":"103960","share_with_app_devs":0,"roots_installed":0,"bug_type":"202","os_version":"iPhone OS 27.0.1 (24A446)","slice_uuid":"CDE21034-5010-32BF-841C-90F864D80C8C","is_first_party":1,"incident_id":"5A37D4E7-3DA5-4490-9463-FDB272B89A0A","timestamp":"2026-10-21 22:03:03.00 +0530","app_name":"backupd","name":"backupd"}
+Date/Time:        2026-10-21 22:01:16.035 +0530
+End time:         2026-10-21 22:02:59.995 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 5A37D4E7-3DA5-4490-9463-FDB272B89A0A
+
+Data Source:      Microstackshots
+Shared Cache:     54EDF0A9-2417-3533-869D-E3D065929C0A slid base address 0x192c10000
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+
+Command:          backupd
+Path:             /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+Resource Coalition: "com.apple.backupd"(687)
+On Behalf Of:     2 samples backupd [6018] (2 samples originated by backupd [6018])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              6018
+
+Event:            cpu usage
+Action taken:     none
+CPU:              90 seconds cpu time over 104 seconds (87% cpu average), exceeding limit of 50% cpu over 180 seconds
+CPU limit:        90s
+Limit duration:   180s
+CPU used:         90s
+CPU duration:     104s
+Duration:         103.96s
+Duration Sampled: 64.23s (event starts 9.71s before samples, event ends 30.02s after samples)
+Steps:            8 (10 gigacycles/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 11.73% (802.41 MB / 6840.47 MB)
+
+Time Since Boot:  167161s
+Time Awake Since Boot: 113042s
+Time Since Wake:  384s
+
+Total CPU Time:   45.591s
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  6832.95 MB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 53.20% (10639/20000, 10002 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  2  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+  2  ??? (libsystem_pthread.dylib + 4604) [0x18aefb1fc]
+  2  ??? (libdispatch.dylib + 86244) [0x1b94c60e4]
+  2  ??? (libdispatch.dylib + 84736) [0x1b94c5b00]
+  2  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+  2  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+  2  ??? (backupd + 494232) [0x104e74a98]
+  2  ??? (backupd + 265228) [0x104e3cc0c]
+  2  ??? (backupd + 188548) [0x104e2a084]
+  2  ??? (backupd + 192688) [0x104e2b0b0]
+  2  ??? (backupd + 192688) [0x104e2b0b0]
+  2  ??? (backupd + 192688) [0x104e2b0b0]
+  2  ??? (backupd + 192688) [0x104e2b0b0]
+  2  ??? (backupd + 192652) [0x104e2b08c]
+  2  ??? (backupd + 190700) [0x104e2a8ec]
+  2  ??? (backupd + 290156) [0x104e42d6c]
+  2  ??? (backupd + 206300) [0x104e2e5dc]
+  2  ??? (backupd + 1485344) [0x104f66a20]
+  2  ??? (backupd + 1486316) [0x104f66dec]
+  2  ??? (backupd + 1487232) [0x104f67180]
+  2  ??? (backupd + 1367492) [0x104f49dc4]
+  1  ??? (backupd + 1369956) [0x104f4a764]
+  1  ??? (backupd + 1377756) [0x104f4c5dc]
+  1  ??? (backupd + 1378036) [0x104f4c6f4]
+  1  ??? (backupd + 1379416) [0x104f4cc58]
+  1  ??? (libobjcMsgSend.dylib + 2072) [0x1929c0818]
+
+
+Powerstats for:   backupd [6018]
+UUID:             CDE21034-5010-32BF-841C-90F864D80C8C
+Path:             /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+Resource Coalition: 2 samples "com.apple.backupd"(687)
+On Behalf Of:     2 samples backupd [6018] (2 samples originated by backupd [6018])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              0
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        9472 KB -> 20.48 MB (+11.23 MB)
+Pageins:          3 pages
+Start time:       2026-10-21 22:01:41.328 +0530
+End time:         2026-10-21 22:02:29.976 +0530
+Num samples:      2 (25%)
+Energy:           570.21 uWh
+Num threads:      1
+Primary state:    2 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Background, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    2 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+  2  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    2  ??? (libsystem_pthread.dylib + 4604) [0x18aefb1fc]
+      2  ??? (libdispatch.dylib + 86244) [0x1b94c60e4]
+        2  ??? (libdispatch.dylib + 84736) [0x1b94c5b00]
+          2  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+            2  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+              2  ??? (backupd + 494232) [0x104e74a98]
+                2  ??? (backupd + 265228) [0x104e3cc0c]
+                  2  ??? (backupd + 188548) [0x104e2a084]
+                    2  ??? (backupd + 192688) [0x104e2b0b0]
+                      2  ??? (backupd + 192688) [0x104e2b0b0]
+                        2  ??? (backupd + 192688) [0x104e2b0b0]
+                          2  ??? (backupd + 192688) [0x104e2b0b0]
+                            2  ??? (backupd + 192652) [0x104e2b08c]
+                              2  ??? (backupd + 190700) [0x104e2a8ec]
+                                2  ??? (backupd + 290156) [0x104e42d6c]
+                                  2  ??? (backupd + 206300) [0x104e2e5dc]
+                                    2  ??? (backupd + 1485344) [0x104f66a20]
+                                      2  ??? (backupd + 1486316) [0x104f66dec]
+                                        2  ??? (backupd + 1487232) [0x104f67180]
+                                          2  ??? (backupd + 1367492) [0x104f49dc4]
+                                            1  ??? (backupd + 1369956) [0x104f4a764]
+                                              1  ??? (backupd + 1377756) [0x104f4c5dc]
+                                                1  ??? (backupd + 1378036) [0x104f4c6f4]
+                                                  1  ??? (backupd + 1379416) [0x104f4cc58]
+                                                    1  ??? (libobjcMsgSend.dylib + 2072) [0x1929c0818]
+                                                      1  <on behalf of backupd [6018] (originated by backupd [6018])>
+                                            1  ??? (backupd + 1369856) [0x104f4a700]
+                                              1  ??? (backupd + 1378036) [0x104f4c6f4]
+                                                1  ??? (backupd + 1379416) [0x104f4cc58]
+                                                  1  ??? (backupd + 1381752) [0x104f4d578]
+                                                    1  ??? (backupd + 1389212) [0x104f4f29c]
+                                                      1  ??? (backupd + 1489236) [0x104f67954]
+                                                        1  ??? (backupd + 1495660) [0x104f6926c]
+                                                          1  ??? (backupd + 1713536) [0x104f9e580]
+                                                            1  ??? (backupd + 1612132) [0x104f85964]
+                                                              1  ??? (libprequelite.dylib + 15364) [0x2cd110c04]
+                                                                1  ??? (backupd + 1612376) [0x104f85a58]
+                                                                  1  ??? (backupd + 1713732) [0x104f9e644]
+                                                                    1  ??? (backupd + 1712212) [0x104f9e054]
+                                                                      1  ??? (libprequelite.dylib + 49532) [0x2cd11917c]
+                                                                        1  ??? (libprequelite.dylib + 11140) [0x2cd10fb84]
+                                                                          1  ??? (libprequelite.dylib + 17840) [0x2cd1115b0]
+                                                                            1  ??? (libprequelite.dylib + 22480) [0x2cd1127d0]
+                                                                              1  ??? (libsqlite3.dylib + 34140) [0x1a8c6655c]
+                                                                                1  ??? (libsqlite3.dylib + 35080) [0x1a8c66908]
+                                                                                  1  ??? (libsqlite3.dylib + 36732) [0x1a8c66f7c]
+                                                                                    1  ??? (libsqlite3.dylib + 39808) [0x1a8c67b80]
+                                                                                      1  <on behalf of backupd [6018] (originated by backupd [6018])>
+
+  Binary Images:
+           0x104dfc000 -                ???  backupd                 <CDE21034-5010-32BF-841C-90F864D80C8C>  /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1929c0000 -        0x1929c10cf  libobjcMsgSend.dylib    <7FD10863-AD3E-3016-86B9-6BC22C40A170>  /usr/lib/objc/libobjcMsgSend.dylib
+           0x1a8c5e000 -        0x1a8e1676f  libsqlite3.dylib        <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x2cd10d000 -        0x2cd11dd6f  libprequelite.dylib     <69840ED5-6B3C-3219-BEBB-A3E1E90A754C>  /usr/lib/libprequelite.dylib
+
+
+Powerstats for:   com.apple.DriverKit-AppleBCMWLAN
+UUID:             733B4202-6527-30DD-93A4-EE20B130E0FF
+Path:             /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+Identifier:       com.apple.DriverKit-AppleBCMWLAN
+Version:          1.0 (1)
+Shared Cache:     54EDF0A9-2417-3533-869D-E3D065929C0A slid base address 0x192c10000
+Resource Coalition: 2 samples "com.apple.DriverKit-AppleBCMWLAN"(181)
+Architecture:     arm64e
+Pageins:          1 pages
+Start time:       2026-10-21 22:01:27.212 +0530
+End time:         2026-10-21 22:02:10.342 +0530
+Num samples:      2 (25%)
+Energy:           20.88 uWh
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Unspecified, Requested Thread QoS Unspecified, Override Thread QoS Unspecified, e-core
+User Activity:    2 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+  2  ??? (libsystem_pthread.dylib + 41040) [0x19426d050]
+    2  ??? (libsystem_pthread.dylib + 4180) [0x194264054]
+      2  ??? (DriverKit + 34680) [0x1931f9778]
+        2  ??? (DriverKit + 31360) [0x1931f8a80]
+          2  ??? (libdispatch.dylib + 79308) [0x1940e65cc]
+            2  ??? (DriverKit + 31492) [0x1931f8b04]
+              2  ??? (DriverKit + 160232) [0x1932181e8]
+                2  ??? (DriverKit + 19860) [0x1931f5d94]
+                  2  ??? (com.apple.DriverKit-AppleBCMWLAN + 1961632) [0x100beeea0]
+                    2  ??? (com.apple.DriverKit-AppleBCMWLAN + 1962576) [0x100bef250]
+                      2  ??? (DriverKit + 164088) [0x1932190f8]
+                        2  ??? (com.apple.DriverKit-AppleBCMWLAN + 1719276) [0x100bb3bec]
+                          2  ??? (IO80211DriverKit + 2088568) [0x1938a4e78]
+                            2  ??? (DriverKit + 31140) [0x1931f89a4]
+                              2  ??? (IO80211DriverKit + 2088644) [0x1938a4ec4]
+                                2  ??? (com.apple.DriverKit-AppleBCMWLAN + 1768440) [0x100bbfbf8]
+                                  2  ??? (com.apple.DriverKit-AppleBCMWLAN + 1768116) [0x100bbfab4]
+                                    2  ??? (IO80211DriverKit + 2087304) [0x1938a4988]
+                                      1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1849964) [0x100bd3a6c]
+                                        1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1582828) [0x100b926ec]
+                                          1  ??? (com.apple.DriverKit-AppleBCMWLAN + 2282084) [0x100c3d264]
+                                            1  ??? (com.apple.DriverKit-AppleBCMWLAN + 925268) [0x100af1e54]
+                                              1  ??? (com.apple.DriverKit-AppleBCMWLAN + 2285268) [0x100c3ded4]
+                                                1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1104672) [0x100b1db20]
+                                                  1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1198692) [0x100b34a64]
+                                                    1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1196968) [0x100b343a8]
+                                                      1  ??? (com.apple.DriverKit-AppleBCMWLAN + 2296656) [0x100c40b50]
+                                                        1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1192164) [0x100b330e4]
+                                                          1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1254032) [0x100b42290]
+                                                            1  ??? (com.apple.DriverKit-AppleBCMWLAN + 1281908) [0x100b48f74]
+                                                              1  ??? (IO80211DriverKit + 1923392) [0x19387c940]
+                                                                1  ??? (IO80211DriverKit + 1922788) [0x19387c6e4]
+                                                                  1  ??? (DriverKit + 133328) [0x1932118d0]
+                                                                    1  ??? (DriverKit + 132276) [0x1932114b4]
+                                      1  ??? (com.apple.DriverKit-AppleBCMWLAN + 866900) [0x100ae3a54]
+                                        1  ??? (com.apple.DriverKit-AppleBCMWLAN + 866180) [0x100ae3784]
+                                          1  ??? (com.apple.DriverKit-AppleBCMWLAN + 2170256) [0x100c21d90]
+                                            1  ??? (NetworkingDriverKit + 49672) [0x1932d9208]
+                                              1  ??? (NetworkingDriverKit + 49812) [0x1932d9294]
+                                                1  ??? (NetworkingDriverKit + 48616) [0x1932d8de8]
+                                                  1  ??? (NetworkingDriverKit + 48392) [0x1932d8d08]
+                                                    1  ??? (DriverKit + 155592) [0x193216fc8]
+                                                      1  ??? (DriverKit + 88876) [0x193206b2c]
+                                                        1  <Kernel mode>
+
+  Binary Images:
+           0x100a10000 -                ???  com.apple.DriverKit-AppleBCMWLAN 1.0 (1) <733B4202-6527-30DD-93A4-EE20B130E0FF>  /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+           0x1931f1000 -        0x193233e83  DriverKit                                <3DE8CBA1-0848-3D49-AD3E-C54B228CC4E8>  /System/DriverKit/System/Library/Frameworks/DriverKit.framework/DriverKit
+           0x1932cd000 -        0x1932fa81f  NetworkingDriverKit                      <37A75E2D-F59A-3045-85DF-80CCF51A3BA3>  /System/DriverKit/System/Library/Frameworks/NetworkingDriverKit.framework/NetworkingDriverKit
+           0x1936a7000 -        0x1939cf85f  IO80211DriverKit                         <778571D5-3990-3F17-8C05-F072C7599CD3>  /System/DriverKit/System/Library/PrivateFrameworks/IO80211DriverKit.framework/IO80211DriverKit
+           0x1940d3000 -        0x194119227  libdispatch.dylib                        <3760826D-9A09-3254-A8EA-BB9C880792FB>  /System/DriverKit/usr/lib/system/libdispatch.dylib
+           0x194263000 -        0x19426ebff  libsystem_pthread.dylib                  <C179645F-2F91-3A27-BAE9-39F20BA93C9A>  /System/DriverKit/usr/lib/system/libsystem_pthread.dylib
+
+
+Powerstats for:   kernel_task
+UUID:             1CAF4E75-9C63-3378-92CE-80CF3870345A
+Version:          Darwin Kernel Version 27.0.0: Thu Aug 13 21:41:29 PDT 2026; root:xnu-13432.2.10~2/RELEASE_ARM64_T8120
+Resource Coalition: 2 samples 1
+Architecture:     arm64
+Start time:       2026-10-21 22:01:25.750 +0530
+End time:         2026-10-21 22:01:50.382 +0530
+Num samples:      2 (25%)
+Energy:           65.32 uWh
+Primary state:    2 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Unspecified, Requested Thread QoS Unspecified, Override Thread QoS Unspecified, e-core
+User Activity:    2 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+ *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 7917320) [0xfffffff00ab14f08]
+   *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 7915048) [0xfffffff00ab14628]
+     *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 7928376) [0xfffffff00ab17a38]
+       *1  ??? (AppleT8120CLPC + 282480) [0xfffffff009503550]
+         *1  ??? (AppleT8120CLPC + 261780) [0xfffffff0094fe474]
+           *1  ??? (AppleT8120CLPC + 271484) [0xfffffff009500a5c]
+             *1  ??? (AppleT8120CLPC + 17720) [0xfffffff0094c2b18]
+               *1  ??? (AppleT8120CLPC + 22404) [0xfffffff0094c3d64]
+ *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 711868) [0xfffffff00a435cbc]
+   *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3470372) [0xfffffff00a6d7424]
+     *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3444324) [0xfffffff00a6d0e64]
+       *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3450860) [0xfffffff00a6d27ec]
+         *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3255792) [0xfffffff00a6a2df0]
+           *1  ??? (<1CAF4E75-9C63-3378-92CE-80CF3870345A> + 3266616) [0xfffffff00a6a5838]
+
+  Binary Images:
+   *0xfffffff0094be5e0 - 0xfffffff00951c7f3  com.apple.driver.AppleT8120CLPC (1) <DAB72711-41A5-3E59-B619-C1A2C0026A7E>__TEXT_EXEC  /System/Library/Extensions/AppleT8120CLPC.kext/AppleT8120CLPC
+   *0xfffffff00a388000 - 0xfffffff00ac1ffff  ??? (27.0.0)                        <1CAF4E75-9C63-3378-92CE-80CF3870345A>__TEXT_EXEC
+
+
+Powerstats for:   duetexpertd
+UUID:             DEB164D7-AD65-3C90-9182-03FD77AB30CB
+Path:             /usr/libexec/duetexpertd
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+Resource Coalition: 1 sample "com.apple.duetexpertd"(345)
+Architecture:     arm64e
+Start time:       2026-10-21 22:02:23.556 +0530
+End time:         2026-10-21 22:02:23.556 +0530
+Num samples:      1 (12%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+      1  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+          1  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+            1  ??? (libdispatch.dylib + 42768) [0x1b94bb710]
+              1  ??? (libdispatch.dylib + 100980) [0x1b94c9a74]
+                1  ??? (libdispatch.dylib + 105392) [0x1b94cabb0]
+                  1  ??? (libdispatch.dylib + 26368) [0x1b94b7700]
+                    1  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                      1  ??? (ProactiveSupport + 64724) [0x1b83d4cd4]
+                        1  ??? (AppPredictionInternal + 210620) [0x2371926bc]
+                          1  ??? (AppPredictionInternal + 211932) [0x237192bdc]
+                            1  ??? (AppPredictionInternal + 212760) [0x237192f18]
+                              1  ??? (AppPredictionInternal + 236772) [0x237198ce4]
+                                1  ??? (AppPredictionInternal + 199072) [0x23718f9a0]
+                                  1  ??? (AppPredictionInternal + 238036) [0x2371991d4]
+                                    1  ??? (AppPredictionInternal + 239628) [0x23719980c]
+                                      1  ??? (AppPredictionInternal + 238924) [0x23719954c]
+                                        1  ??? (AppPredictionInternal + 239440) [0x237199750]
+                                          1  ??? (AppPredictionInternal + 196608) [0x23718f000]
+                                            1  ??? (AppPredictionInternal + 196960) [0x23718f160]
+                                              1  ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                                                1  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                                  1  ??? (AppPredictionInternal + 197108) [0x23718f1f4]
+                                                    1  ??? (AppPredictionInternal + 197176) [0x23718f238]
+                                                      1  ??? (AppPredictionInternal + 234324) [0x237198354]
+                                                        1  ??? (AppPredictionInternal + 238468) [0x237199384]
+                                                          1  ??? (ProactiveSupport + 84508) [0x1b83d9a1c]
+                                                            1  ??? (ProactiveSupport + 69488) [0x1b83d5f70]
+                                                              1  ??? (libsqlite3.dylib + 4976) [0x1a8c5f370]
+                                                                1  ??? (libsqlite3.dylib + 14168) [0x1a8c61758]
+                                                                  1  ??? (libsqlite3.dylib + 19024) [0x1a8c62a50]
+                                                                    1  ??? (libsystem_kernel.dylib + 26148) [0x2428be624]
+
+  Binary Images:
+           0x102e2c000 -                ???  duetexpertd             <DEB164D7-AD65-3C90-9182-03FD77AB30CB>  /usr/libexec/duetexpertd
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1a8c5e000 -        0x1a8e1676f  libsqlite3.dylib        <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b83c5000 -        0x1b8439477  ProactiveSupport        <CC94E199-8EB4-3A1C-86C9-9F5AE2CC4E04>  /System/Library/PrivateFrameworks/ProactiveSupport.framework/ProactiveSupport
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x23715f000 -        0x2376eacab  AppPredictionInternal   <2CB08A55-CA06-3E8A-BF3A-643AEE82A03D>  /System/Library/PrivateFrameworks/AppPredictionInternal.framework/AppPredictionInternal
+           0x2428b8000 -        0x2428f521b  libsystem_kernel.dylib  <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+
+
+Powerstats for:   GooglePhotos (Google Photos)
+UUID:             5840B521-5673-3C6B-8168-258AD023B6AB
+Path:             /private/var/containers/Bundle/Application/8ADB36E1-AC27-419C-A0D8-D8832848D84C/GooglePhotos.app/GooglePhotos
+Identifier:       com.google.photos
+Version:          7.97.0 (7.97.997554990)
+Adam ID:          962194608
+Is First Party:   No
+Beta Identifier:  02976B99-E51B-4EE1-848F-C6CD2F272D71
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+Resource Coalition: 1 sample "com.google.photos"(1792)
+On Behalf Of:     1 sample UNKNOWN [37] (1 sample originated by GooglePhotos (Google Photos) [6019])
+Architecture:     arm64
+Start time:       2026-10-21 22:01:27.518 +0530
+End time:         2026-10-21 22:01:27.518 +0530
+Num samples:      1 (12%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Default, Requested Thread QoS User Initiated, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+      1  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+          1  ??? (libdispatch.dylib + 50268) [0x1b94bd45c]
+            1  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+              1  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+                1  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                  1  ??? (libsystem_blocks.dylib + 4048) [0x2cd679fd0]
+                    1  ??? (libobjc.A.dylib + 14040) [0x18adc76d8]
+                      1  ??? (libobjc.A.dylib + 15300) [0x18adc7bc4]
+                        1  ??? (libobjc.A.dylib + 14124) [0x18adc772c]
+                          1  <on behalf of UNKNOWN [37] (originated by GooglePhotos (Google Photos) [6019])>
+
+  Binary Images:
+           0x10056c000 -                ???  com.google.photos 7.97.0 (7.97.997554990) <5840B521-5673-3C6B-8168-258AD023B6AB>  /private/var/containers/Bundle/Application/8ADB36E1-AC27-419C-A0D8-D8832848D84C/GooglePhotos.app/GooglePhotos
+           0x18adc4000 -        0x18ae11a57  libobjc.A.dylib                           <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib                   <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib                         <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x2cd679000 -        0x2cd67bfe7  libsystem_blocks.dylib                    <EEB02D1E-1D99-382A-80F0-D58F6B43E860>  /usr/lib/system/libsystem_blocks.dylib

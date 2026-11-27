@@ -1,0 +1,289 @@
+{"roots_installed":0,"app_name":"YouTube","timestamp":"2026-10-21 20:50:40.00 +0530","app_version":"21.41.5","slice_uuid":"1F7039BB-1C86-35AD-94EC-D33D8083FA4F","adam_id":"544007664","build_version":"21.41.5","bundleID":"com.google.ios.youtube","duration_ms":"21354650","is_first_party":0,"share_with_app_devs":0,"bug_type":"145","os_version":"iPhone OS 27.0.1 (24A446)","distributor_id":"com.apple.AppStore","name":"YouTube","incident_id":"448CA342-3A1D-4370-A03A-85E073C068E9"}
+Date/Time:        2026-10-21 14:54:37.949 +0530
+End time:         2026-10-21 20:50:32.599 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 448CA342-3A1D-4370-A03A-85E073C068E9
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+
+Command:          YouTube
+Path:             /private/var/containers/Bundle/Application/A45FA775-2DFA-4436-B328-59861F597705/YouTube.app/YouTube
+Identifier:       com.google.ios.youtube
+Version:          21.41.5 (21.41.5)
+Adam ID:          544007664
+Is First Party:   No
+Beta Identifier:  02976B99-E51B-4EE1-848F-C6CD2F272D71
+Resource Coalition: "com.google.ios.youtube"(857)
+On Behalf Of:     1 sample UNKNOWN [37] (1 sample originated by YouTube [3833])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+PID:              3833
+
+Event:            disk writes
+Action taken:     none
+Writes:           1074.19 MB of file backed memory dirtied over 21355 seconds (50.30 KB per second average), exceeding limit of 12.43 KB per second over 86400 seconds
+Writes limit:     1073.74 MB
+Limit duration:   86400s
+Writes caused:    1074.19 MB
+Writes duration:  21355s
+Duration:         21354.65s
+Duration Sampled: 20437.61s (event starts 917.03s before samples)
+Steps:            71 (2058 samples lost, 10.49 MB/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 11.12% (760.38 MB / 6840.47 MB)
+
+Advisory levels:  Battery -> 2, User -> 3, ThermalPressure -> 0, Combined -> 2
+Free disk space:  6954.93 MB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 60.58% (12116/20000, 10002 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  71  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+  37  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+  37  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+  37  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+  37  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+  36  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+  36  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+  32  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+  25  ??? (YouTube + 2904892) [0x1047f133c]
+  25  ??? (YouTube + 2904972) [0x1047f138c]
+  25  ??? (YouTube + 2905144) [0x1047f1438]
+  25  ??? (YouTube + 2906028) [0x1047f17ac]
+  25  ??? (YouTube + 130852692) [0x10c1f6754]
+  25  ??? (YouTube + 130854540) [0x10c1f6e8c]
+  25  ??? (YouTube + 130787972) [0x10c1e6a84]
+  25  ??? (YouTube + 3711740) [0x1048b62fc]
+  25  ??? (YouTube + 130785264) [0x10c1e5ff0]
+  25  ??? (YouTube + 3713360) [0x1048b6950]
+  23  ??? (YouTube + 3817360) [0x1048cff90]
+  23  ??? (YouTube + 3804636) [0x1048ccddc]
+  23  ??? (libsystem_c.dylib + 55872) [0x1928cda40]
+  23  ??? (libsystem_c.dylib + 18392) [0x1928c47d8]
+  23  ??? (libsystem_c.dylib + 56076) [0x1928cdb0c]
+  23  ??? (libsystem_kernel.dylib + 29624) [0x2428bf3b8]
+
+
+Powerstats for:   YouTube [3833]
+UUID:             1F7039BB-1C86-35AD-94EC-D33D8083FA4F
+Path:             /private/var/containers/Bundle/Application/A45FA775-2DFA-4436-B328-59861F597705/YouTube.app/YouTube
+Identifier:       com.google.ios.youtube
+Version:          21.41.5 (21.41.5)
+Adam ID:          544007664
+Is First Party:   No
+Beta Identifier:  02976B99-E51B-4EE1-848F-C6CD2F272D71
+Resource Coalition: 71 samples "com.google.ios.youtube"(857)
+On Behalf Of:     1 sample UNKNOWN [37] (1 sample originated by YouTube [3833])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+UID:              501
+Footprint:        292.77 MB -> 449.47 MB (+156.70 MB)
+Pageins:          17283 pages
+Start time:       2026-10-21 15:09:54.979 +0530
+End time:         2026-10-21 20:50:32.591 +0530
+Num samples:      71 (100%)
+Energy:           25.36 mWh
+Num threads:      49
+Primary state:    61 samples Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, Override Thread QoS Unspecified, e-core
+User Activity:    0 samples Idle, 71 samples Active
+Power Source:     71 samples on Battery, 0 samples on AC
+  71  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    37  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+      37  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+        37  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+          37  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+            36  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+              36  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                32  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  25  ??? (YouTube + 2904892) [0x1047f133c]
+                    25  ??? (YouTube + 2904972) [0x1047f138c]
+                      25  ??? (YouTube + 2905144) [0x1047f1438]
+                        25  ??? (YouTube + 2906028) [0x1047f17ac]
+                          25  ??? (YouTube + 130852692) [0x10c1f6754]
+                            25  ??? (YouTube + 130854540) [0x10c1f6e8c]
+                              25  ??? (YouTube + 130787972) [0x10c1e6a84]
+                                25  ??? (YouTube + 3711740) [0x1048b62fc]
+                                  25  ??? (YouTube + 130785264) [0x10c1e5ff0]
+                                    25  ??? (YouTube + 3713360) [0x1048b6950]
+                                      23  ??? (YouTube + 3817360) [0x1048cff90]
+                                        23  ??? (YouTube + 3804636) [0x1048ccddc]
+                                          23  ??? (libsystem_c.dylib + 55872) [0x1928cda40]
+                                            23  ??? (libsystem_c.dylib + 18392) [0x1928c47d8]
+                                              23  ??? (libsystem_c.dylib + 56076) [0x1928cdb0c]
+                                                23  ??? (libsystem_kernel.dylib + 29624) [0x2428bf3b8]
+                                                  21  <p-core>
+                                      2   ??? (YouTube + 3817384) [0x1048cffa8]
+                                        2   ??? (YouTube + 3804808) [0x1048cce88]
+                                          2   ??? (libsystem_kernel.dylib + 27604) [0x2428bebd4]
+                                            1   <p-core>
+                  2   ??? (YouTube + 80202392) [0x1091a8a98]
+                    2   ??? (YouTube + 15433988) [0x1053e4104]
+                      2   ??? (YouTube + 2282524) [0x10475941c]
+                        2   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                          2   ??? (libsqlite3.dylib + 235416) [0x1a8c97798]
+                            2   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                              2   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                2   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                  2   ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                    2   ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                      2   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                        2   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                          2   <Effective Thread QoS Default, Requested Thread QoS Default>
+                  2   ??? (YouTube + 2486004) [0x10478aef4]
+                    2   ??? (YouTube + 2287300) [0x10475a6c4]
+                      2   ??? (YouTube + 2283776) [0x104759900]
+                        2   ??? (YouTube + 2285024) [0x104759de0]
+                          1   ??? (libsqlite3.dylib + 191240) [0x1a8c8cb08]
+                            1   ??? (libsqlite3.dylib + 333292) [0x1a8caf5ec]
+                              1   ??? (libsqlite3.dylib + 572232) [0x1a8ce9b48]
+                                1   ??? (libsqlite3.dylib + 1233348) [0x1a8d8b1c4]
+                                  1   ??? (libsqlite3.dylib + 412596) [0x1a8cc2bb4]
+                                    1   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                      1   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                        1   <p-core>
+                          1   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                            1   ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                              1   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                1   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                  1   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                    1   ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                      1   ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                        1   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                          1   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                            1   <Effective Thread QoS Utility, Requested Thread QoS Utility>
+                  2   ??? (YouTube + 2202604) [0x104745bec]
+                    2   ??? (YouTube + 5811848) [0x104ab6e88]
+                      2   ??? (YouTube + 5812212) [0x104ab6ff4]
+                        2   ??? (Foundation + 550828) [0x18b5247ac]
+                          2   ??? (Foundation + 578184) [0x18b52b288]
+                            2   ??? (Foundation + 565908) [0x18b528294]
+                              2   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                1   <p-core>
+                  1   ??? (YouTube + 2119232) [0x104731640]
+                    1   ??? (YouTube + 2122208) [0x1047321e0]
+                      1   ??? (YouTube + 2380436) [0x104771294]
+                        1   ??? (YouTube + 2381228) [0x1047715ac]
+                          1   ??? (YouTube + 2381340) [0x10477161c]
+                            1   ??? (CoreFoundation + 217328) [0x18aff00f0]
+                              1   ??? (CoreFoundation + 1093936) [0x18b0c6130]
+                                1   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                                  1   <on behalf of UNKNOWN [37] (originated by YouTube [3833]), Effective Thread QoS Utility, Requested Thread QoS Utility>
+                4   ??? (CoreData + 6968) [0x194079b38]
+                  4   ??? (YouTube + 71150656) [0x108906c40]
+                    4   ??? (CoreData + 193012) [0x1940a71f4]
+                      4   ??? (CoreData + 12936) [0x19407b288]
+                        4   ??? (CoreData + 18516) [0x19407c854]
+                          4   ??? (CoreData + 19332) [0x19407cb84]
+                            4   ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                              4   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                4   ??? (CoreData + 17364) [0x19407c3d4]
+                                  4   ??? (CoreData + 32788) [0x194080014]
+                                    4   ??? (CoreData + 2156196) [0x1942866a4]
+                                      4   ??? (CoreData + 24108) [0x19407de2c]
+                                        4   ??? (CoreData + 31492) [0x19407fb04]
+                                          4   ??? (CoreData + 38756) [0x194081764]
+                                            4   ??? (CoreData + 38236) [0x19408155c]
+                                              4   ??? (CoreData + 50924) [0x1940846ec]
+                                                4   ??? (CoreData + 60792) [0x194086d78]
+                                                  4   ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                                                    4   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                                      4   ??? (CoreData + 61100) [0x194086eac]
+                                                        4   ??? (CoreData + 50224) [0x194084430]
+                                                          4   ??? (CoreData + 49256) [0x194084068]
+                                                            4   ??? (CoreData + 335012) [0x1940c9ca4]
+                                                              4   ??? (CoreData + 319004) [0x1940c5e1c]
+                                                                4   ??? (CoreData + 302984) [0x1940c1f88]
+                                                                  4   ??? (CoreData + 96240) [0x19408f7f0]
+                                                                    4   ??? (libsqlite3.dylib + 190468) [0x1a8c8c804]
+                                                                      4   ??? (libsqlite3.dylib + 235476) [0x1a8c977d4]
+                                                                        4   ??? (libsqlite3.dylib + 93984) [0x1a8c74f20]
+                                                                          4   ??? (libsqlite3.dylib + 261960) [0x1a8c9df48]
+                                                                            4   ??? (libsqlite3.dylib + 263060) [0x1a8c9e394]
+                                                                              4   ??? (libsqlite3.dylib + 331368) [0x1a8caee68]
+                                                                                4   ??? (libsqlite3.dylib + 720604) [0x1a8d0dedc]
+                                                                                  4   ??? (libsqlite3.dylib + 332272) [0x1a8caf1f0]
+                                                                                    4   ??? (libsystem_kernel.dylib + 27740) [0x2428bec5c]
+                                                                                      1   <p-core>
+            1   ??? (libdispatch.dylib + 42768) [0x1b94bb710]
+              1   ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+                1   ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+                  1   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                    1   ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                      1   ??? (libsystem_kernel.dylib + 34032) [0x2428c04f0]
+    34  ??? (libsystem_pthread.dylib + 4604) [0x18aefb1fc]
+      34  ??? (libdispatch.dylib + 86244) [0x1b94c60e4]
+        28  ??? (libdispatch.dylib + 84472) [0x1b94c59f8]
+          27  ??? (libdispatch.dylib + 25680) [0x1b94b7450]
+            27  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+              27  ??? (libdispatch.dylib + 205796) [0x1b94e33e4]
+                27  ??? (libsystem_kernel.dylib + 29624) [0x2428bf3b8]
+                  6   <p-core>
+          1   ??? (libdispatch.dylib + 23996) [0x1b94b6dbc]
+            1   ??? (libdispatch.dylib + 26368) [0x1b94b7700]
+              1   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                1   ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  1   ??? (YouTube + 6069256) [0x104af5c08]
+                    1   ??? (YouTube + 6069524) [0x104af5d14]
+                      1   ??? (YouTube + 6069936) [0x104af5eb0]
+                        1   ??? (Foundation + 1521536) [0x18b611780]
+                          1   ??? (Foundation + 1522056) [0x18b611988]
+                            1   ??? (Foundation + 685212) [0x18b54549c]
+                              1   ??? (Foundation + 3691496) [0x18b8233e8]
+                                1   ??? (Foundation + 1523784) [0x18b612048]
+                                  1   ??? (libsystem_kernel.dylib + 23248) [0x2428bdad0]
+                                    1   <p-core>
+        4   ??? (libdispatch.dylib + 84320) [0x1b94c5960]
+          4   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+            3   ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+              3   ??? (YouTube + 71280096) [0x1089265e0]
+                3   ??? (Foundation + 889804) [0x18b5773cc]
+                  3   ??? (Foundation + 7120768) [0x18bb68780]
+                    3   ??? (Foundation + 4008816) [0x18b870b70]
+                      3   ??? (Foundation + 880828) [0x18b5750bc]
+                        3   ??? (Foundation + 881032) [0x18b575188]
+                          3   ??? (libremovefile.dylib + 2744) [0x2cd676ab8]
+                            3   ??? (libremovefile.dylib + 3760) [0x2cd676eb0]
+                              3   ??? (libsystem_kernel.dylib + 25796) [0x2428be4c4]
+                                3   <Effective Thread QoS Utility, Requested Thread QoS Utility, p-core>
+            1   ??? (libdispatch.dylib + 205796) [0x1b94e33e4]
+              1   ??? (libsystem_kernel.dylib + 29624) [0x2428bf3b8]
+                1   <Effective Thread QoS Default, Requested Thread QoS Default>
+        2   ??? (libdispatch.dylib + 84736) [0x1b94c5b00]
+          2   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+            2   ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+              2   ??? (YouTube + 81222092) [0x1092a19cc]
+                2   ??? (YouTube + 81224548) [0x1092a2364]
+                  2   ??? (Foundation + 550828) [0x18b5247ac]
+                    2   ??? (Foundation + 578184) [0x18b52b288]
+                      1   ??? (Foundation + 569436) [0x18b52905c]
+                        1   ??? (Foundation + 455252) [0x18b50d254]
+                          1   ??? (libsystem_kernel.dylib + 21680) [0x2428bd4b0]
+                            1   <Effective Thread QoS Utility, Requested Thread QoS Utility>
+                      1   ??? (Foundation + 565908) [0x18b528294]
+                        1   ??? (libsystem_kernel.dylib + 20528) [0x2428bd030]
+                          1   <Effective Thread QoS Utility, Requested Thread QoS Utility>
+
+  Binary Images:
+           0x10452c000 -                ???  com.google.ios.youtube 21.41.5 (21.41.5) <1F7039BB-1C86-35AD-94EC-D33D8083FA4F>  /private/var/containers/Bundle/Application/A45FA775-2DFA-4436-B328-59861F597705/YouTube.app/YouTube
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib                  <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x18afbb000 -        0x18b49d777  CoreFoundation                           <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x18b49e000 -        0x18c5d4153  Foundation                               <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x1928c0000 -        0x192940feb  libsystem_c.dylib                        <28AF3269-1C11-3E0E-A0DE-3C428D05CEE6>  /usr/lib/system/libsystem_c.dylib
+           0x194078000 -        0x1944555ff  CoreData                                 <0930254E-071E-3D30-8D40-55F94849AAC0>  /System/Library/Frameworks/CoreData.framework/CoreData
+           0x1a8c5e000 -        0x1a8e1676f  libsqlite3.dylib                         <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib                        <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x2428b8000 -        0x2428f521b  libsystem_kernel.dylib                   <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+           0x2cd676000 -        0x2cd6788df  libremovefile.dylib                      <11E5262A-3DC7-38B8-88E5-81AFCA7F0FEA>  /usr/lib/system/libremovefile.dylib

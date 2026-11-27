@@ -1,0 +1,38 @@
+DROWSE OBSERVATION REPORT (prototype; inferred states are unvalidated)
+Night D49FA3E2  25 Oct 2026 at 2:48 AM - 2:50 AM
+Rules: observational-rules-v1 (prototype, unvalidated)
+
+SUMMARY (minutes)
+  No data: 0
+  Awake (observed activity): 0
+  Asleep (likely): 0
+  Stage unavailable: 1
+
+QUALITY
+  audio ok: 1 min
+  audio partial: 0 min
+  audio clipped: 0 min
+  audio missing: 0 min
+  motion ok: 1 min
+  motion partial: 0 min
+  motion unavailable: 0 min
+
+MISSING INTERVALS
+  none
+
+NOTES
+  - No breathing rhythm was detected at any time. The phone cannot tell whether anyone was in bed, and cannot separate sleep from quiet wakefulness.
+  - Rules: observational-rules-v1 (prototype, unvalidated). Inferred states are not validated against a sleep study.
+
+PER MINUTE
+  time  audio   s  dBFS  motion  mov snd cgh speech snore breathing          activity   state        reasons
+  2:48 AM ok 59 -34 0.18   0   0   0     0% no insufficientAudio activity unavailable R2.brief-activity: Brief activity (phone motion in 18% of samples) not sustained: not enough to call awake.
+
+SLEEP STAGES (stage-rules-v2)
+  Awake: 0 min
+  Light: 0 min
+  Deep: 0 min
+  REM: 0 min
+  Stage unavailable: 1 min
+  No data: 0 min
+  2:48 AM Stage unavailable [S9.brief-activity] A single minute of activity: not enough for Awake, rules out a sleep stage. {audioSeconds=59.70 breathContrast=0.00 breathCount=0.00 breathCoverage=0.00 levelDBFS=-33.58 motionFraction=0.18 movementEvents=0.00 soundEvents=0.00 speechFraction=0.00}

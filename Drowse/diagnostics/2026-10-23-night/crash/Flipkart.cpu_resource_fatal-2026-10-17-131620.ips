@@ -1,0 +1,416 @@
+{"roots_installed":0,"app_name":"Flipkart","timestamp":"2026-10-17 13:16:20.00 +0530","app_version":"11.31.5","slice_uuid":"A9911AB2-8949-3B22-A98E-62FECE20A143","adam_id":"742044692","build_version":"1","bundleID":"com.appflipkart.flipkart","duration_ms":"52468","is_first_party":0,"share_with_app_devs":0,"bug_type":"206","os_version":"iPhone OS 27.0.1 (24A446)","distributor_id":"com.apple.AppStore","name":"Flipkart","incident_id":"8F2EC197-6F63-4928-B2CF-2F6A1F7FE46A"}
+Date/Time:        2026-10-17 13:15:26.625 +0530
+End time:         2026-10-17 13:16:19.093 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 8F2EC197-6F63-4928-B2CF-2F6A1F7FE46A
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x186828000
+
+Command:          Flipkart
+Path:             /private/var/containers/Bundle/Application/A73C94F0-6BC8-4CBA-A152-3FEB5CBCDE75/Flipkart.app/Flipkart
+Identifier:       com.appflipkart.flipkart
+Version:          11.31.5 (1)
+Adam ID:          742044692
+Is First Party:   No
+Beta Identifier:  12EA51B4-7C39-45DA-873A-7CF7860DF893
+Resource Coalition: 10144
+Architecture:     arm64
+PID:              52898
+
+Event:            cpu usage
+Action taken:     Process killed
+CPU:              48 seconds cpu time over 52 seconds (91% cpu average), exceeding limit of 80% cpu over 60 seconds
+CPU limit:        48s
+Limit duration:   60s
+CPU used:         48s
+CPU duration:     52s
+Duration:         52.47s
+Duration Sampled: 48.57s (event starts 2.92s before samples, event ends 0.98s after samples)
+Steps:            21 (10 gigacycles/step, 8 samples lost)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+
+Models:           UNKNOWN
+
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  12  ??? (libsystem_pthread.dylib + 2332) [0x186d6291c]
+  12  ??? (libsystem_pthread.dylib + 16440) [0x186d66038]
+  12  ??? (Foundation + 2223836) [0x187524edc]
+  12  ??? (Flipkart + 30849496) [0x1061b79d8]
+  12  ??? (CoreFoundation + 243700) [0x186e5e7f4]
+  12  ??? (CoreFoundation + 239320) [0x186e5d6d8]
+  12  ??? (CoreFoundation + 240960) [0x186e5dd40]
+  12  ??? (CoreFoundation + 530932) [0x186ea49f4]
+  12  ??? (Flipkart + 29042336) [0x105ffe6a0]
+  12  ??? (Flipkart + 29042836) [0x105ffe894]
+  12  ??? (Flipkart + 28988436) [0x105ff1414]
+  12  ??? (Flipkart + 30867096) [0x1061bbe98]
+  12  ??? (Flipkart + 31024880) [0x1061e26f0]
+  12  ??? (Flipkart + 31025656) [0x1061e29f8]
+  12  ??? (Flipkart + 31023612) [0x1061e21fc]
+  11  ??? (Flipkart + 31041856) [0x1061e6940]
+  11  ??? (Flipkart + 30899744) [0x1061c3e20]
+  11  ??? (Flipkart + 30892836) [0x1061c2324]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 47892) [0x10a887b14]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 79564) [0x10a88f6cc]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 80388) [0x10a88fa04]
+  11  ??? (Flipkart + 30905616) [0x1061c5510]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 47892) [0x10a887b14]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 143364) [0x10a89f004]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144376) [0x10a89f3f8]
+  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 199320) [0x10a8aca98]
+  10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 201352) [0x10a8ad288]
+  10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 195224) [0x10a8aba98]
+  10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 700764) [0x10a92715c]
+  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 315976) [0x10a8c9248]
+  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 138924) [0x10a89deac]
+  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144376) [0x10a89f3f8]
+  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 199320) [0x10a8aca98]
+  8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 201352) [0x10a8ad288]
+  8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 195224) [0x10a8aba98]
+  8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+  8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 79564) [0x10a88f6cc]
+  8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 80388) [0x10a88fa04]
+  7   ??? (Flipkart + 30481040) [0x10615da90]
+  7   ??? (Flipkart + 30433340) [0x10615203c]
+  7   ??? (Flipkart + 30392148) [0x106147f54]
+  7   ??? (Flipkart + 30445992) [0x1061551a8]
+  7   ??? (Flipkart + 30383512) [0x106145d98]
+  6   ??? (Flipkart + 30383832) [0x106145ed8]
+  6   ??? (Flipkart + 30446532) [0x1061553c4]
+  4   ??? (Flipkart + 30377948) [0x1061447dc]
+  4   ??? (Flipkart + 365212) [0x1044a529c]
+  4   ??? (Flipkart + 367276) [0x1044a5aac]
+  4   ??? (Flipkart + 367356) [0x1044a5afc]
+  4   ??? (Flipkart + 30494592) [0x106160f80]
+  3   ??? (Flipkart + 30499976) [0x106162488]
+  1   ??? (libsystem_malloc.dylib + 5352) [0x186d704e8]
+
+
+Powerstats for:   Flipkart [52898]
+UUID:             A9911AB2-8949-3B22-A98E-62FECE20A143
+Path:             /private/var/containers/Bundle/Application/A73C94F0-6BC8-4CBA-A152-3FEB5CBCDE75/Flipkart.app/Flipkart
+Identifier:       com.appflipkart.flipkart
+Version:          11.31.5 (1)
+Adam ID:          742044692
+Is First Party:   No
+Beta Identifier:  12EA51B4-7C39-45DA-873A-7CF7860DF893
+Resource Coalition: 21 samples 10144
+Architecture:     arm64
+Footprint:        338.70 MB
+Pageins:          46 pages
+Start time:       2026-10-17 13:15:29.546 +0530
+End time:         2026-10-17 13:16:18.112 +0530
+Num samples:      21 (100%)
+Energy:           30.19 mWh
+Num threads:      2
+Primary state:    20 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Default, Requested Thread QoS User Interactive, Override Thread QoS Unspecified, p-core
+User Activity:    0 samples Idle, 21 samples Active
+Power Source:     21 samples on Battery, 0 samples on AC
+  12  ??? (libsystem_pthread.dylib + 2332) [0x186d6291c]
+    12  ??? (libsystem_pthread.dylib + 16440) [0x186d66038]
+      12  ??? (Foundation + 2223836) [0x187524edc]
+        12  ??? (Flipkart + 30849496) [0x1061b79d8]
+          12  ??? (CoreFoundation + 243700) [0x186e5e7f4]
+            12  ??? (CoreFoundation + 239320) [0x186e5d6d8]
+              12  ??? (CoreFoundation + 240960) [0x186e5dd40]
+                12  ??? (CoreFoundation + 530932) [0x186ea49f4]
+                  12  ??? (Flipkart + 29042336) [0x105ffe6a0]
+                    12  ??? (Flipkart + 29042836) [0x105ffe894]
+                      12  ??? (Flipkart + 28988436) [0x105ff1414]
+                        12  ??? (Flipkart + 30867096) [0x1061bbe98]
+                          12  ??? (Flipkart + 31024880) [0x1061e26f0]
+                            12  ??? (Flipkart + 31025656) [0x1061e29f8]
+                              12  ??? (Flipkart + 31023612) [0x1061e21fc]
+                                11  ??? (Flipkart + 31041856) [0x1061e6940]
+                                  11  ??? (Flipkart + 30899744) [0x1061c3e20]
+                                    11  ??? (Flipkart + 30892836) [0x1061c2324]
+                                      11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 47892) [0x10a887b14]
+                                        11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+                                          11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 79564) [0x10a88f6cc]
+                                            11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 80388) [0x10a88fa04]
+                                              11  ??? (Flipkart + 30905616) [0x1061c5510]
+                                                11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 47892) [0x10a887b14]
+                                                  11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 143364) [0x10a89f004]
+                                                    11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144376) [0x10a89f3f8]
+                                                      11  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 199320) [0x10a8aca98]
+                                                        10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 201352) [0x10a8ad288]
+                                                          10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 195224) [0x10a8aba98]
+                                                            10  ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+                                                              9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 700764) [0x10a92715c]
+                                                                9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 315976) [0x10a8c9248]
+                                                                  9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 138924) [0x10a89deac]
+                                                                    9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144376) [0x10a89f3f8]
+                                                                      9   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 199320) [0x10a8aca98]
+                                                                        8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 201352) [0x10a8ad288]
+                                                                          8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 195224) [0x10a8aba98]
+                                                                            8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+                                                                              8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 79564) [0x10a88f6cc]
+                                                                                8   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 80388) [0x10a88fa04]
+                                                                                  7   ??? (Flipkart + 30481040) [0x10615da90]
+                                                                                    7   ??? (Flipkart + 30433340) [0x10615203c]
+                                                                                      7   ??? (Flipkart + 30392148) [0x106147f54]
+                                                                                        7   ??? (Flipkart + 30445992) [0x1061551a8]
+                                                                                          7   ??? (Flipkart + 30383512) [0x106145d98]
+                                                                                            6   ??? (Flipkart + 30383832) [0x106145ed8]
+                                                                                              6   ??? (Flipkart + 30446532) [0x1061553c4]
+                                                                                                4   ??? (Flipkart + 30377948) [0x1061447dc]
+                                                                                                  4   ??? (Flipkart + 365212) [0x1044a529c]
+                                                                                                    4   ??? (Flipkart + 367276) [0x1044a5aac]
+                                                                                                      4   ??? (Flipkart + 367356) [0x1044a5afc]
+                                                                                                        4   ??? (Flipkart + 30494592) [0x106160f80]
+                                                                                                          3   ??? (Flipkart + 30499976) [0x106162488]
+                                                                                                            1   ??? (libsystem_malloc.dylib + 5352) [0x186d704e8]
+                                                                                                            1   ??? (Flipkart + 30499204) [0x106162184]
+                                                                                                              1   ??? (Flipkart + 30509360) [0x106164930]
+                                                                                                            1   ??? (Flipkart + 30499124) [0x106162134]
+                                                                                                              1   ??? (Flipkart + 30500532) [0x1061626b4]
+                                                                                                                1   ??? (Flipkart + 30501232) [0x106162970]
+                                                                                                          1   ??? (Flipkart + 30499760) [0x1061623b0]
+                                                                                                            1   ??? (Flipkart + 27736616) [0x105ebfa28]
+                                                                                                              1   ??? (Flipkart + 18922444) [0x105657bcc]
+                                                                                                                1   ??? (libsystem_malloc.dylib + 235460) [0x186da87c4]
+                                                                                                2   ??? (Flipkart + 30377768) [0x106144728]
+                                                                                                  2   ??? (Flipkart + 30447180) [0x10615564c]
+                                                                                                    2   ??? (Flipkart + 365620) [0x1044a5434]
+                                                                                                      2   ??? (Flipkart + 367616) [0x1044a5c00]
+                                                                                                        2   ??? (Flipkart + 367948) [0x1044a5d4c]
+                                                                                                          2   ??? (Flipkart + 368032) [0x1044a5da0]
+                                                                                                            2   ??? (Flipkart + 30493764) [0x106160c44]
+                                                                                                              1   ??? (Flipkart + 30029148) [0x1060ef55c]
+                                                                                                                1   ??? (Flipkart + 30035240) [0x1060f0d28]
+                                                                                                                  1   ??? (Flipkart + 30328004) [0x1061384c4]
+                                                                                                                    1   ??? (Flipkart + 30335240) [0x10613a108]
+                                                                                                              1   ??? (Flipkart + 30028148) [0x1060ef174]
+                                                                                                                1   ??? (Flipkart + 28489552) [0x105f77750]
+                                                                                            1   ??? (Flipkart + 30384236) [0x10614606c]
+                                                                                              1   ??? (Flipkart + 30343524) [0x10613c164]
+                                                                                                1   ??? (Flipkart + 30505128) [0x1061638a8]
+                                                                                                  1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                    1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                      1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                        1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                          1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                            1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                              1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                  1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                    1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                      1   ??? (Flipkart + 30374128) [0x1061438f0]
+                                                                                                                        1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                          1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                            1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                              1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                                1   ??? (Flipkart + 30506000) [0x106163c10]
+                                                                                                                                  1   ??? (Flipkart + 30506048) [0x106163c40]
+                                                                                                                                    1   ??? (Flipkart + 30506528) [0x106163e20]
+                                                                                                                                      1   ??? (Flipkart + 30494932) [0x1061610d4]
+                                                                                                                                        1   ??? (Flipkart + 30059572) [0x1060f6c34]
+                                                                                                                                          1   ??? (Flipkart + 30954668) [0x1061d14ac]
+                                                                                                                                            1   ??? (Flipkart + 30957892) [0x1061d2144]
+                                                                                  1   ??? (Flipkart + 30481084) [0x10615dabc]
+                                                                                    1   ??? (Flipkart + 37062380) [0x1067a46ec]
+                                                                        1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 202368) [0x10a8ad680]
+                                                              1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 731128) [0x10a92e7f8]
+                                                                1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+                                                                  1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 677776) [0x10a921790]
+                                                                    1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 342064) [0x10a8cf830]
+                                                        1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 211356) [0x10a8af99c]
+                                                          1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 359588) [0x10a8d3ca4]
+                                                            1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 138340) [0x10a89dc64]
+                                                              1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 63120) [0x10a88b690]
+                                1   ??? (Flipkart + 31041788) [0x1061e68fc]
+                                  1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 47892) [0x10a887b14]
+                                    1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 143364) [0x10a89f004]
+                                      1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144376) [0x10a89f3f8]
+                                        1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 199320) [0x10a8aca98]
+                                          1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 201352) [0x10a8ad288]
+                                            1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 195224) [0x10a8aba98]
+                                              1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 144144) [0x10a89f310]
+                                                1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 79564) [0x10a88f6cc]
+                                                  1   ??? (<551A6186-A18E-393E-8654-9DD47A10C4D4> + 80388) [0x10a88fa04]
+                                                    1   ??? (Flipkart + 30476928) [0x10615ca80]
+                                                      1   ??? (Flipkart + 30429476) [0x106151124]
+                                                        1   ??? (Flipkart + 30392148) [0x106147f54]
+                                                          1   ??? (Flipkart + 30440704) [0x106153d00]
+                                                            1   ??? (Flipkart + 30383512) [0x106145d98]
+                                                              1   ??? (Flipkart + 30384236) [0x10614606c]
+                                                                1   ??? (Flipkart + 30343524) [0x10613c164]
+                                                                  1   ??? (Flipkart + 30504980) [0x106163814]
+                                                                    1   ??? (Flipkart + 38211452) [0x1068bcf7c]
+                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                        1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                            1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                              1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                  1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                    1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                        1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                            1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                              1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                  1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                    1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                        1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                            1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                              1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                  1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                    1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                        1   ??? (Flipkart + 38203652) [0x1068bb104]
+                                                                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                            1   ??? (Flipkart + 38210056) [0x1068bca08]
+                                                                                                                              1   ??? (Flipkart + 38189004) [0x1068b77cc]
+                                                                                                                                1   ??? (Flipkart + 38185720) [0x1068b6af8]
+                                                                                                                                  1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                    1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                        1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                            1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                                              1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                                1   ??? (Flipkart + 38203652) [0x1068bb104]
+                                                                                                                                                  1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                                    1   ??? (Flipkart + 38206256) [0x1068bbb30]
+                                                                                                                                                      1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                                        1   ??? (Flipkart + 38201608) [0x1068ba908]
+                                                                                                                                                          1   ??? (Flipkart + 38196884) [0x1068b9694]
+                                                                                                                                                            1   ??? (Flipkart + 38208916) [0x1068bc594]
+                                                                                                                                                              1   ??? (Flipkart + 38187452) [0x1068b71bc]
+                                                                                                                                                                1   ??? (Flipkart + 38192072) [0x1068b83c8]
+                                                                                                                                                                  1   ??? (Flipkart + 38191504) [0x1068b8190]
+                                                                                                                                                                    1   ??? (Flipkart + 28489580) [0x105f7776c]
+  9   ??? (dyld + 21944) [0x186caf5b8]
+    9   ??? (Flipkart + 41410248) [0x106bc9ec8]
+      9   ??? (UIKitCore + 762316) [0x18b13c1cc]
+        9   ??? (GraphicsServices + 3876) [0x231520f24]
+          9   ??? (CoreFoundation + 243700) [0x186e5e7f4]
+            9   ??? (CoreFoundation + 239756) [0x186e5d88c]
+              9   ??? (CoreFoundation + 300960) [0x186e6c7a0]
+                9   ??? (libdispatch.dylib + 69700) [0x1b532a044]
+                  8   ??? (libdispatch.dylib + 70516) [0x1b532a374]
+                    8   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                      8   ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                        8   ??? (Flipkart + 26856624) [0x105de8cb0]
+                          8   ??? (Flipkart + 26856880) [0x105de8db0]
+                            5   ??? (Flipkart + 30412560) [0x10614cf10]
+                              5   ??? (Flipkart + 26862624) [0x105dea420]
+                                5   ??? (Flipkart + 26863236) [0x105dea684]
+                                  5   ??? (Flipkart + 26932080) [0x105dfb370]
+                                    5   ??? (Flipkart + 27086924) [0x105e2104c]
+                                      5   ??? (Flipkart + 27086924) [0x105e2104c]
+                                        5   ??? (Flipkart + 27056624) [0x105e199f0]
+                                          5   ??? (Flipkart + 27086924) [0x105e2104c]
+                                            5   ??? (Flipkart + 27056624) [0x105e199f0]
+                                              5   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                4   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                  3   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                    2   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                      2   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                        1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                          1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                            1   ??? (Flipkart + 27086784) [0x105e20fc0]
+                                                              1   ??? (UIKitCore + 97032) [0x18b099b08]
+                                                                1   ??? (QuartzCore + 26260) [0x18ac15694]
+                                                                  1   ??? (QuartzCore + 17764) [0x18ac13564]
+                                                                    1   ??? (QuartzCore + 48136) [0x18ac1ac08]
+                                                        1   ??? (Flipkart + 27086784) [0x105e20fc0]
+                                                          1   ??? (UIKitCore + 96940) [0x18b099aac]
+                                                            1   ??? (libobjc.A.dylib + 43224) [0x186c368d8]
+                                                    1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                      1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                        1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                          1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                            1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                              1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                                1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                                  1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                                    1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                                      1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                                        1   ??? (Flipkart + 27086784) [0x105e20fc0]
+                                                                          1   ??? (UIKitCore + 96956) [0x18b099abc]
+                                                                            1   ??? (libobjc.A.dylib + 43248) [0x186c368f0]
+                                                                              1   ??? (libobjc.A.dylib + 13568) [0x186c2f500]
+                                                  1   ??? (UIKitCore + 165936) [0x18b0aa830]
+                                                1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                  1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                    1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                      1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                        1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                          1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                            1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                              1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                                1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                                  1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                                    1   ??? (Flipkart + 27086924) [0x105e2104c]
+                                                                      1   ??? (Flipkart + 27056624) [0x105e199f0]
+                                                                        1   ??? (Flipkart + 27086784) [0x105e20fc0]
+                                                                          1   ??? (UIKitCore + 97032) [0x18b099b08]
+                                                                            1   ??? (QuartzCore + 26260) [0x18ac15694]
+                                                                              1   ??? (QuartzCore + 17560) [0x18ac13498]
+                                                                                1   ??? (QuartzCore + 16232) [0x18ac12f68]
+                            3   ??? (Flipkart + 30412188) [0x10614cd9c]
+                              3   ??? (Flipkart + 30302696) [0x1061321e8]
+                                3   ??? (Flipkart + 30166424) [0x106110d98]
+                                  3   ??? (Flipkart + 30168928) [0x106111760]
+                                    2   ??? (Flipkart + 30168928) [0x106111760]
+                                      2   ??? (Flipkart + 30168928) [0x106111760]
+                                        1   ??? (Flipkart + 30168928) [0x106111760]
+                                          1   ??? (Flipkart + 30168848) [0x106111710]
+                                            1   ??? (Flipkart + 30395140) [0x106148b04]
+                                              1   ??? (Flipkart + 30396492) [0x10614904c]
+                                                1   ??? (Flipkart + 30227716) [0x10611fd04]
+                                                  1   ??? (Flipkart + 16010720) [0x105390de0]
+                                                    1   ??? (libsystem_malloc.dylib + 235204) [0x186da86c4]
+                                                      1   <e-core>
+                                        1   ??? (Flipkart + 30168848) [0x106111710]
+                                          1   ??? (Flipkart + 30395140) [0x106148b04]
+                                            1   ??? (Flipkart + 30396544) [0x106149080]
+                                              1   ??? (Flipkart + 30396544) [0x106149080]
+                                                1   ??? (Flipkart + 30395700) [0x106148d34]
+                                                  1   ??? (Flipkart + 30163560) [0x106110268]
+                                                    1   ??? (Flipkart + 30933748) [0x1061cc2f4]
+                                    1   ??? (Flipkart + 30168848) [0x106111710]
+                                      1   ??? (Flipkart + 30395140) [0x106148b04]
+                                        1   ??? (Flipkart + 30396544) [0x106149080]
+                                          1   ??? (Flipkart + 30396544) [0x106149080]
+                                            1   ??? (Flipkart + 30395452) [0x106148c3c]
+                                              1   ??? (Flipkart + 30937516) [0x1061cd1ac]
+                  1   ??? (libdispatch.dylib + 70924) [0x1b532a50c]
+                    1   ??? (libdispatch.dylib + 23468) [0x1b531ebac]
+                      1   ??? (libdispatch.dylib + 13064) [0x1b531c308]
+                        1   ??? (libdispatch.dylib + 167208) [0x1b5341d28]
+                          1   ??? (libsystem_kernel.dylib + 2948) [0x23e720b84]
+                            1   <Kernel mode>
+
+  Binary Images:
+           0x10444c000 -                ???  com.appflipkart.flipkart 11.31.5 (1) <A9911AB2-8949-3B22-A98E-62FECE20A143>  /private/var/containers/Bundle/Application/A73C94F0-6BC8-4CBA-A152-3FEB5CBCDE75/Flipkart.app/Flipkart
+           0x10a87c000 -                ???  ???                                  <551A6186-A18E-393E-8654-9DD47A10C4D4>
+           0x186c2c000 -        0x186c79a57  libobjc.A.dylib                      <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x186caa000 -        0x186d61737  dyld                                 <D3F59B02-EE07-371B-B091-3F150A078ED8>  /usr/lib/dyld
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib              <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186d6f000 -        0x186dc08ff  libsystem_malloc.dylib               <77F8A820-161C-35A7-A427-6F9840958C1F>  /usr/lib/system/libsystem_malloc.dylib
+           0x186e23000 -        0x187305777  CoreFoundation                       <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x187306000 -        0x18843c153  Foundation                           <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18ac0f000 -        0x18b08131f  QuartzCore                           <76CE2A6E-DBA4-335D-A5AC-77A1C1B286A6>  /System/Library/Frameworks/QuartzCore.framework/QuartzCore
+           0x18b082000 -        0x18d0b8937  UIKitCore                            <AAC84A00-13AB-3B06-B622-A4E676971EB8>  /System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib                    <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x231520000 -        0x231527ea3  GraphicsServices                     <D0170165-A973-3DBB-86EA-8EB7D0EA9ACB>  /System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices
+           0x23e720000 -        0x23e75d21b  libsystem_kernel.dylib               <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib

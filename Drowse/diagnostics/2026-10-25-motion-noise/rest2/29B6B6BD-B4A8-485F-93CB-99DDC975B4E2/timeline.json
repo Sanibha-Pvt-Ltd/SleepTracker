@@ -1,0 +1,83 @@
+{
+  "checkpoints" : [
+    {
+      "fileSeconds" : 0,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T04:11:23Z"
+    },
+    {
+      "fileSeconds" : 60.093,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 60.093,
+      "wallClock" : "2026-10-23T04:12:23Z"
+    },
+    {
+      "fileSeconds" : 120.0823125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 120.0823125,
+      "wallClock" : "2026-10-23T04:13:23Z"
+    },
+    {
+      "fileSeconds" : 180.1943125,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 180.1943125,
+      "wallClock" : "2026-10-23T04:14:23Z"
+    },
+    {
+      "fileSeconds" : 240.287625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 240.287625,
+      "wallClock" : "2026-10-23T04:15:23Z"
+    },
+    {
+      "fileSeconds" : 300.399625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 300.399625,
+      "wallClock" : "2026-10-23T04:16:23Z"
+    },
+    {
+      "fileSeconds" : 360.4929375,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 360.4929375,
+      "wallClock" : "2026-10-23T04:17:23Z"
+    },
+    {
+      "fileSeconds" : 420.58625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 420.58625,
+      "wallClock" : "2026-10-23T04:18:24Z"
+    },
+    {
+      "fileSeconds" : 480.69825,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 480.69825,
+      "wallClock" : "2026-10-23T04:19:24Z"
+    },
+    {
+      "fileSeconds" : 540.6875625,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 540.6875625,
+      "wallClock" : "2026-10-23T04:20:24Z"
+    },
+    {
+      "fileSeconds" : 600.09025,
+      "note" : "segment start",
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-23T04:21:23Z"
+    },
+    {
+      "fileSeconds" : 660.07925,
+      "segment" : "night-001.m4a",
+      "segmentSeconds" : 59.989,
+      "wallClock" : "2026-10-23T04:22:23Z"
+    }
+  ],
+  "device" : "iPhone15,4",
+  "inputSampleRate" : 48000,
+  "nightID" : "29B6B6BD-B4A8-485F-93CB-99DDC975B4E2",
+  "note" : "Audio written by Drowse DEBUG evaluation recording. Silence and interruptions are not padded: use the checkpoints.",
+  "sampleRate" : 16000,
+  "started" : "2026-10-23T04:11:23Z"
+}

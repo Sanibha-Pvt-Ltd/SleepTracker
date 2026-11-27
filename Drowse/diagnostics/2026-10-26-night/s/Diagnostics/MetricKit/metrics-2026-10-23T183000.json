@@ -1,0 +1,162 @@
+{
+  "locationActivityMetrics" : {
+    "cumulativeBestAccuracyForNavigationTime" : "0 sec",
+    "cumulativeBestAccuracyTime" : "0 sec",
+    "cumulativeHundredMetersAccuracyTime" : "0 sec",
+    "cumulativeNearestTenMetersAccuracyTime" : "0 sec",
+    "cumulativeKilometerAccuracyTime" : "0 sec",
+    "cumulativeThreeKilometersAccuracyTime" : "0 sec"
+  },
+  "cellularConditionMetrics" : {
+    "cellConditionTime" : {
+      "histogramNumBuckets" : 4,
+      "histogramValue" : {
+        "3" : {
+          "bucketCount" : 8,
+          "bucketStart" : "4 bars",
+          "bucketEnd" : "4 bars"
+        },
+        "1" : {
+          "bucketCount" : 21,
+          "bucketStart" : "2 bars",
+          "bucketEnd" : "2 bars"
+        },
+        "2" : {
+          "bucketCount" : 70,
+          "bucketStart" : "3 bars",
+          "bucketEnd" : "3 bars"
+        },
+        "0" : {
+          "bucketCount" : 1,
+          "bucketStart" : "0 bars",
+          "bucketEnd" : "0 bars"
+        }
+      }
+    }
+  },
+  "metaData" : {
+    "appBuildVersion" : "1",
+    "pid" : -1,
+    "regionFormat" : "IN",
+    "isTestFlightApp" : false,
+    "osVersion" : "iPhone OS 27.0.1 (24A446)",
+    "deviceType" : "iPhone15,4",
+    "bundleIdentifier" : "sanibha.Drowse",
+    "platformArchitecture" : "arm64e",
+    "lowPowerModeEnabled" : false
+  },
+  "gpuMetrics" : {
+    "cumulativeGPUTime" : "3 sec"
+  },
+  "memoryMetrics" : {
+    "peakMemoryUsage" : "187713 kB",
+    "averageSuspendedMemory" : {
+      "averageValue" : "48679 kB",
+      "standardDeviation" : 5875.252598031941632,
+      "sampleCount" : 11
+    }
+  },
+  "applicationExitMetrics" : {
+    "backgroundExitData" : {
+      "cumulativeMemoryPressureExitCount" : 1
+    },
+    "foregroundExitData" : {
+      "cumulativeNormalAppExitCount" : 1
+    }
+  },
+  "displayMetrics" : {
+    "averagePixelLuminance" : {
+      "averageValue" : "6 apl",
+      "standardDeviation" : -1,
+      "sampleCount" : 727193
+    }
+  },
+  "signpostMetrics" : [
+
+  ],
+  "cpuMetrics" : {
+    "cumulativeCPUTime" : "1571 sec",
+    "cumulativeCPUInstructions" : "3383302136 kiloinstructions"
+  },
+  "networkTransferMetrics" : {
+    "cumulativeCellularDownload" : "33 kB",
+    "cumulativeWifiDownload" : "161 kB",
+    "cumulativeCellularUpload" : "18 kB",
+    "cumulativeWifiUpload" : "77 kB"
+  },
+  "diskIOMetrics" : {
+    "cumulativeLogicalWrites" : "16140 kB"
+  },
+  "applicationLaunchMetrics" : {
+    "histogrammedTimeToFirstDrawKey" : {
+      "histogramNumBuckets" : 0,
+      "histogramValue" : {
+
+      }
+    },
+    "histogrammedResumeTime" : {
+      "histogramNumBuckets" : 0,
+      "histogramValue" : {
+
+      }
+    },
+    "histogrammedExtendedLaunch" : {
+      "histogramNumBuckets" : 0,
+      "histogramValue" : {
+
+      }
+    },
+    "histogrammedOptimizedTimeToFirstDrawKey" : {
+      "histogramNumBuckets" : 0,
+      "histogramValue" : {
+
+      }
+    }
+  },
+  "applicationTimeMetrics" : {
+    "cumulativeForegroundTime" : "11916 sec",
+    "cumulativeBackgroundTime" : "2073 sec",
+    "cumulativeBackgroundAudioTime" : "3331 sec",
+    "cumulativeBackgroundLocationTime" : "0 sec"
+  },
+  "timeStampEnd" : "2026-10-24 00:00:00",
+  "applicationResponsivenessMetrics" : {
+    "histogrammedAppHangTime" : {
+      "histogramNumBuckets" : 6,
+      "histogramValue" : {
+        "3" : {
+          "bucketCount" : 1,
+          "bucketStart" : "600 ms",
+          "bucketEnd" : "609 ms"
+        },
+        "1" : {
+          "bucketCount" : 1,
+          "bucketStart" : "310 ms",
+          "bucketEnd" : "319 ms"
+        },
+        "4" : {
+          "bucketCount" : 1,
+          "bucketStart" : "630 ms",
+          "bucketEnd" : "639 ms"
+        },
+        "2" : {
+          "bucketCount" : 1,
+          "bucketStart" : "340 ms",
+          "bucketEnd" : "349 ms"
+        },
+        "0" : {
+          "bucketCount" : 1,
+          "bucketStart" : "250 ms",
+          "bucketEnd" : "259 ms"
+        },
+        "5" : {
+          "bucketCount" : 1,
+          "bucketStart" : "2330 ms",
+          "bucketEnd" : "2339 ms"
+        }
+      }
+    }
+  },
+  "appVersion" : "1.0",
+  "timeStampBegin" : "2026-10-23 00:00:00"
+}

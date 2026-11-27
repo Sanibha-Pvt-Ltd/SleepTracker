@@ -1,0 +1,503 @@
+{"duration_ms":"115872","share_with_app_devs":0,"roots_installed":0,"bug_type":"202","os_version":"iPhone OS 27.0.1 (24A446)","slice_uuid":"DEB164D7-AD65-3C90-9182-03FD77AB30CB","is_first_party":1,"incident_id":"24C7B2BF-3DA2-4626-916C-F5DD634F9E5A","timestamp":"2026-10-21 09:43:17.00 +0530","app_name":"duetexpertd","name":"duetexpertd"}
+Date/Time:        2026-10-21 09:41:20.354 +0530
+End time:         2026-10-21 09:43:16.226 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 24C7B2BF-3DA2-4626-916C-F5DD634F9E5A
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x18a9c0000
+
+Command:          duetexpertd
+Path:             /usr/libexec/duetexpertd
+Resource Coalition: "com.apple.duetexpertd"(345)
+On Behalf Of:     19 samples UNKNOWN [87] (19 samples originated by UNKNOWN [87])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              626
+
+Event:            cpu usage
+Action taken:     none
+CPU:              90 seconds cpu time over 116 seconds (78% cpu average), exceeding limit of 50% cpu over 180 seconds
+CPU limit:        90s
+Limit duration:   180s
+CPU used:         90s
+CPU duration:     116s
+Duration:         115.87s
+Duration Sampled: 112.12s (event starts 0.33s before samples, event ends 3.42s after samples)
+Steps:            22 (10 gigacycles/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 12.53% (857.42 MB / 6840.47 MB)
+
+Time Since Boot:  122755s
+Time Awake Since Boot: 77807s
+Time Since Wake:  51s
+
+Total CPU Time:   83.409s
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  7753.76 MB/119.08 GB, low space threshold 150 MB
+Low Power Mode:   Enabled
+Vnodes Available: 55.98% (11195/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  19  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+  19  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+  19  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+  19  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+  19  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+  19  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+  19  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+  19  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+  19  ??? (BackgroundSystemTasks + 51992) [0x1b83b7b18]
+  19  ??? (AppPredictionInternal + 3806284) [0x23750044c]
+  19  ??? (AppPredictionInternal + 3806684) [0x2375005dc]
+  18  ??? (AppPredictionInternal + 2364828) [0x2373a059c]
+  7   ??? (AppPredictionInternal + 1256048) [0x237291a70]
+  4   ??? (AppPredictionInternal + 3932332) [0x23751f0ac]
+  4   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+  4   ??? (BiomePubSub + 8052) [0x1cc895f74]
+  4   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+  2   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+  2   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+  2   ??? (CoreFoundation + 586856) [0x18b04a468]
+  2   ??? (CoreFoundation + 20684) [0x18afc00cc]
+  1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+  1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+  1   ??? (BiomePubSub + 28496) [0x1cc89af50]
+  1   ??? (BiomeStreams + 20360) [0x191255f88]
+  1   ??? (BiomeStorage + 34172) [0x21145657c]
+  1   ??? (BiomeStorage + 33388) [0x21145626c]
+  1   ??? (BiomeStorage + 16476) [0x21145205c]
+  1   ??? (BiomeStorage + 25204) [0x211454274]
+  1   ??? (libobjcMsgSend12.dylib + 2236) [0x2129c08bc]
+
+
+Powerstats for:   duetexpertd [626]
+UUID:             DEB164D7-AD65-3C90-9182-03FD77AB30CB
+Path:             /usr/libexec/duetexpertd
+Resource Coalition: 19 samples "com.apple.duetexpertd"(345)
+On Behalf Of:     19 samples UNKNOWN [87] (19 samples originated by UNKNOWN [87])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              501
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        17.09 MB
+Pageins:          29 pages
+Start time:       2026-10-21 09:41:37.673 +0530
+End time:         2026-10-21 09:43:12.808 +0530
+Num samples:      19 (86%)
+Energy:           4777.06 uWh
+Num threads:      1
+Primary state:    18 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    19 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 19 samples on AC
+  19  ??? (libsystem_pthread.dylib + 2320) [0x18aefa910]
+    19  ??? (libsystem_pthread.dylib + 4664) [0x18aefb238]
+      19  ??? (libdispatch.dylib + 87728) [0x1b94c66b0]
+        19  ??? (libdispatch.dylib + 89228) [0x1b94c6c8c]
+          19  ??? (libdispatch.dylib + 46192) [0x1b94bc470]
+            19  ??? (libdispatch.dylib + 43132) [0x1b94bb87c]
+              19  ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                19  ??? (libdispatch.dylib + 7372) [0x1b94b2ccc]
+                  19  ??? (BackgroundSystemTasks + 51992) [0x1b83b7b18]
+                    19  ??? (AppPredictionInternal + 3806284) [0x23750044c]
+                      19  ??? (AppPredictionInternal + 3806684) [0x2375005dc]
+                        18  ??? (AppPredictionInternal + 2364828) [0x2373a059c]
+                          7   ??? (AppPredictionInternal + 1256048) [0x237291a70]
+                            4   ??? (AppPredictionInternal + 3932332) [0x23751f0ac]
+                              4   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+                                4   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  4   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    2   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+                                      2   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        2   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          2   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+                                                1   ??? (BiomePubSub + 28496) [0x1cc89af50]
+                                                  1   ??? (BiomeStreams + 20360) [0x191255f88]
+                                                    1   ??? (BiomeStorage + 34172) [0x21145657c]
+                                                      1   ??? (BiomeStorage + 33388) [0x21145626c]
+                                                        1   ??? (BiomeStorage + 16476) [0x21145205c]
+                                                          1   ??? (BiomeStorage + 25204) [0x211454274]
+                                                            1   ??? (libobjcMsgSend12.dylib + 2236) [0x2129c08bc]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                            1   ??? (BiomePubSub + 17892) [0x1cc8985e4]
+                                              1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                  1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                    1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                      1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                        1   ??? (BiomePubSub + 24676) [0x1cc89a064]
+                                                          1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                            1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                              1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                                1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                                  1   ??? (BiomePubSub + 24676) [0x1cc89a064]
+                                                                    1   ??? (BiomePubSub + 15028) [0x1cc897ab4]
+                                                                      1   ??? (BiomePubSub + 14948) [0x1cc897a64]
+                                                                        1   ??? (BiomePubSub + 23572) [0x1cc899c14]
+                                                                          1   ??? (CoreFoundation + 229256) [0x18aff2f88]
+                                                                            1   ??? (CoreFoundation + 12696) [0x18afbe198]
+                                                                              1   ??? (CoreFoundation + 6832) [0x18afbcab0]
+                                                                                1   ??? (libsystem_malloc.dylib + 4716) [0x18af0826c]
+                                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                    2   ??? (BiomePubSub + 6620) [0x1cc8959dc]
+                                      1   ??? (AppPredictionInternal + 3866652) [0x23750f01c]
+                                        1   ??? (AppPredictionInternal + 3782500) [0x2374fa764]
+                                          1   ??? (libswiftCore.dylib + 40136) [0x18c66bcc8]
+                                            1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                      1   ??? (AppPredictionInternal + 3865780) [0x23750ecb4]
+                                        1   ??? (AppPredictionInternal + 3181612) [0x237467c2c]
+                                          1   ??? (AppPredictionInternal + 3244244) [0x2374770d4]
+                                            1   ??? (AppPredictionInternal + 3162336) [0x2374630e0]
+                                              1   ??? (AppPredictionInternal + 3161584) [0x237462df0]
+                                                1   ??? (AppPredictionInternal + 45828) [0x23716a304]
+                                                  1   ??? (libdispatch.dylib + 74032) [0x1b94c3130]
+                                                    1   ??? (libdispatch.dylib + 114612) [0x1b94ccfb4]
+                                                      1   ??? (AppPredictionInternal + 31960) [0x237166cd8]
+                                                        1   ??? (AppPredictionInternal + 34244) [0x2371675c4]
+                                                          1   ??? (ProactiveSupport + 45760) [0x1b83d02c0]
+                                                            1   ??? (ProactiveSupport + 52128) [0x1b83d1ba0]
+                                                              1   ??? (ProactiveSupport + 9800) [0x1b83c7648]
+                                                                1   ??? (ProactiveSupport + 10460) [0x1b83c78dc]
+                                                                  1   ??? (libsqlite3.dylib + 34140) [0x1a8c6655c]
+                                                                    1   ??? (libsqlite3.dylib + 35080) [0x1a8c66908]
+                                                                      1   ??? (libsqlite3.dylib + 37372) [0x1a8c671fc]
+                                                                        1   ??? (libsqlite3.dylib + 48824) [0x1a8c69eb8]
+                                                                          1   ??? (libsqlite3.dylib + 130116) [0x1a8c7dc44]
+                                                                            1   ??? (libsqlite3.dylib + 170800) [0x1a8c87b30]
+                                                                              1   ??? (libsqlite3.dylib + 897832) [0x1a8d39328]
+                                                                                1   ??? (libsqlite3.dylib + 181012) [0x1a8c8a314]
+                                                                                  1   ??? (libsqlite3.dylib + 182624) [0x1a8c8a960]
+                                                                                    1   ??? (libsqlite3.dylib + 90124) [0x1a8c7400c]
+                                                                                      1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            2   ??? (AppPredictionInternal + 3932288) [0x23751f080]
+                              2   ??? (AppPredictionInternal + 1156464) [0x237279570]
+                                2   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  2   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    1   ??? (BiomePubSub + 6620) [0x1cc8959dc]
+                                      1   ??? (AppPredictionInternal + 1157516) [0x23727998c]
+                                        1   ??? (BiomeStorage + 26928) [0x211454930]
+                                          1   ??? (BiomeLibrary + 2343568) [0x198c4d290]
+                                            1   ??? (BiomeLibrary + 2341808) [0x198c4cbb0]
+                                              1   ??? (ProtocolBuffer + 9492) [0x2126b4514]
+                                                1   ??? (CoreFoundation + 47096) [0x18afc67f8]
+                                                  1   ??? (libsystem_malloc.dylib + 109248) [0x18af21ac0]
+                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                                    1   ??? (BiomePubSub + 6564) [0x1cc8959a4]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 262256) [0x18affb070]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 8292) [0x1cc896064]
+                                                1   ??? (BiomePubSub + 8292) [0x1cc896064]
+                                                  1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+                                                    1   ??? (BiomePubSub + 8212) [0x1cc896014]
+                                                      1   ??? (BiomePubSub + 18756) [0x1cc898944]
+                                                        1   ??? (BiomePubSub + 24136) [0x1cc899e48]
+                                                          1   ??? (AppPredictionInternal + 1245716) [0x23728f214]
+                                                            1   ??? (AppPredictionInternal + 1244144) [0x23728ebf0]
+                                                              1   ??? (AppPredictionInternal + 1243124) [0x23728e7f4]
+                                                                1   ??? (Foundation + 17224) [0x18b4a2348]
+                                                                  1   ??? (Foundation + 97664) [0x18b4b5d80]
+                                                                    1   ??? (CoreFoundation + 59692) [0x18afc992c]
+                                                                      1   ??? (CoreFoundation + 19504) [0x18afbfc30]
+                                                                        1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            1   ??? (AppPredictionInternal + 3932164) [0x23751f004]
+                              1   ??? (AppPredictionInternal + 3500968) [0x2374b5ba8]
+                                1   ??? (BiomePubSub + 13772) [0x1cc8975cc]
+                                  1   ??? (BiomePubSub + 20720) [0x1cc8990f0]
+                                    1   ??? (BiomePubSub + 11072) [0x1cc896b40]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+                                                1   ??? (BiomePubSub + 8212) [0x1cc896014]
+                                                  1   ??? (BiomeStreams + 20360) [0x191255f88]
+                                                    1   ??? (BiomeStorage + 34172) [0x21145657c]
+                                                      1   ??? (BiomeStorage + 33388) [0x21145626c]
+                                                        1   ??? (BiomeStorage + 16476) [0x21145205c]
+                                                          1   ??? (BiomeStorage + 25204) [0x211454274]
+                                                            1   ??? (libobjc.A.dylib + 9956) [0x18adc66e4]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                          6   ??? (AppPredictionInternal + 1256180) [0x237291af4]
+                            2   ??? (AppPredictionInternal + 3268268) [0x23747ceac]
+                              1   ??? (AppPredictionInternal + 3865496) [0x23750eb98]
+                                1   ??? (AppPredictionInternal + 3869788) [0x23750fc5c]
+                                  1   ??? (CoreFoundation + 66032) [0x18afcb1f0]
+                                    1   ??? (CoreFoundation + 66616) [0x18afcb438]
+                                      1   ??? (AppPredictionInternal + 3871320) [0x237510258]
+                                        1   ??? (CoreFoundation + 192244) [0x18afe9ef4]
+                                          1   ??? (libsystem_malloc.dylib + 4448) [0x18af08160]
+                                            1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                              1   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+                                1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  1   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    1   ??? (BiomePubSub + 6564) [0x1cc8959a4]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 8292) [0x1cc896064]
+                                                1   ??? (BiomePubSub + 8292) [0x1cc896064]
+                                                  1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+                                                    1   ??? (BiomePubSub + 8212) [0x1cc896014]
+                                                      1   ??? (BiomePubSub + 18756) [0x1cc898944]
+                                                        1   ??? (BiomePubSub + 24088) [0x1cc899e18]
+                                                          1   ??? (BiomePubSub + 8212) [0x1cc896014]
+                                                            1   ??? (BiomePubSub + 18756) [0x1cc898944]
+                                                              1   ??? (BiomePubSub + 18756) [0x1cc898944]
+                                                                1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                                                  1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                                                    1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                                                      1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                                                        1   ??? (BiomePubSub + 18508) [0x1cc89884c]
+                                                                          1   ??? (AppPredictionInternal + 161388) [0x23718666c]
+                                                                            1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                                              1   ??? (BiomeLibrary + 4019544) [0x198de6558]
+                                                                                1   ??? (BiomeLibrary + 4016264) [0x198de5888]
+                                                                                  1   ??? (Foundation + 613888) [0x18b533e00]
+                                                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            2   ??? (AppPredictionInternal + 3268100) [0x23747ce04]
+                              1   ??? (AppPredictionInternal + 3500968) [0x2374b5ba8]
+                                1   ??? (BiomePubSub + 13772) [0x1cc8975cc]
+                                  1   ??? (BiomePubSub + 20720) [0x1cc8990f0]
+                                    1   ??? (BiomePubSub + 11072) [0x1cc896b40]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 18460) [0x1cc89881c]
+                                                1   ??? (BiomePubSub + 8212) [0x1cc896014]
+                                                  1   ??? (BiomeStreams + 20360) [0x191255f88]
+                                                    1   ??? (BiomeStorage + 34172) [0x21145657c]
+                                                      1   ??? (BiomeStorage + 33388) [0x21145626c]
+                                                        1   ??? (BiomeStorage + 16476) [0x21145205c]
+                                                          1   ??? (BiomeStorage + 25204) [0x211454274]
+                                                            1   ??? (BiomeStorage + 15124) [0x211451b14]
+                                                              1   ??? (BiomeStorage + 10092) [0x21145076c]
+                                                                1   ??? (libobjc.A.dylib + 17000) [0x18adc8268]
+                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                              1   ??? (AppPredictionInternal + 3500504) [0x2374b59d8]
+                                1   ??? (AppPredictionInternal + 4051700) [0x23753c2f4]
+                                  1   ??? (AppPredictionFoundation + 91952) [0x2370fd730]
+                                    1   ??? (AppPredictionFoundation + 92060) [0x2370fd79c]
+                                      1   ??? (AppPredictionFoundation + 92308) [0x2370fd894]
+                                        1   ??? (AppPredictionFoundation + 94040) [0x2370fdf58]
+                                          1   ??? (BiomePubSub + 13772) [0x1cc8975cc]
+                                            1   ??? (BiomePubSub + 20720) [0x1cc8990f0]
+                                              1   ??? (BiomePubSub + 11040) [0x1cc896b20]
+                                                1   ??? (AppPredictionFoundation + 94296) [0x2370fe058]
+                                                  1   ??? (AppPredictionFoundation + 22208) [0x2370ec6c0]
+                                                    1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                      1   ??? (BiomeLibrary + 17280) [0x198a15380]
+                                                        1   ??? (libobjcMsgSend1.dylib + 2048) [0x19a9c0800]
+                                                          1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            1   ??? (AppPredictionInternal + 3268376) [0x23747cf18]
+                              1   ??? (CoreFoundation + 72628) [0x18afccbb4]
+                                1   ??? (CoreFoundation + 69444) [0x18afcbf44]
+                                  1   ??? (AppPredictionInternal + 3268728) [0x23747d078]
+                                    1   ??? (AppPredictionInternal + 3269248) [0x23747d280]
+                                      1   ??? (AppPredictionInternal + 3269788) [0x23747d49c]
+                                        1   ??? (AppPredictionInternal + 3270588) [0x23747d7bc]
+                                          1   ??? (AppPredictionInternal + 3503772) [0x2374b669c]
+                                            1   ??? (AppPredictionInternal + 3503448) [0x2374b6558]
+                                              1   ??? (libobjc.A.dylib + 176632) [0x18adef1f8]
+                                                1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            1   ??? (AppPredictionInternal + 3268224) [0x23747ce80]
+                              1   ??? (AppPredictionInternal + 1156464) [0x237279570]
+                                1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  1   ??? (BiomePubSub + 13308) [0x1cc8973fc]
+                                    1   ??? (BiomePubSub + 18256) [0x1cc898750]
+                                      1   ??? (BiomeStreams + 82920) [0x1912653e8]
+                                        1   ??? (BiomeStreams + 180852) [0x19127d274]
+                                          1   ??? (BiomeStorage + 57020) [0x21145bebc]
+                                            1   ??? (BiomeStorage + 43036) [0x21145881c]
+                                              1   ??? (BiomeStorage + 63668) [0x21145d8b4]
+                                                1   ??? (BiomeStorage + 53556) [0x21145b134]
+                                                  1   ??? (BiomeStorage + 28196) [0x211454e24]
+                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87]), Kernel mode>
+                          3   ??? (AppPredictionInternal + 1256828) [0x237291d7c]
+                            1   ??? (AppPredictionInternal + 3766080) [0x2374f6740]
+                              1   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+                                1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  1   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    1   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 8260) [0x1cc896044]
+                                                1   ??? (AppPredictionInternal + 3055640) [0x237449018]
+                                                  1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                    1   ??? (AppPredictionClient + 173208) [0x1cfd7c498]
+                                                      1   ??? (AppPredictionClient + 173308) [0x1cfd7c4fc]
+                                                        1   ??? (ProtocolBuffer + 4452) [0x2126b3164]
+                                                          1   ??? (AppPredictionClient + 173616) [0x1cfd7c630]
+                                                            1   ??? (Foundation + 613988) [0x18b533e64]
+                                                              1   ??? (libobjc.A.dylib + 33128) [0x18adcc168]
+                                                                1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            1   ??? (AppPredictionInternal + 3766012) [0x2374f66fc]
+                              1   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+                                1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  1   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    1   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 8260) [0x1cc896044]
+                                                1   ??? (AppPredictionInternal + 3055640) [0x237449018]
+                                                  1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                    1   ??? (AppPredictionClient + 173208) [0x1cfd7c498]
+                                                      1   ??? (AppPredictionClient + 173308) [0x1cfd7c4fc]
+                                                        1   ??? (ProtocolBuffer + 4452) [0x2126b3164]
+                                                          1   ??? (AppPredictionClient + 174160) [0x1cfd7c850]
+                                                            1   ??? (AppPredictionClient + 175188) [0x1cfd7cc54]
+                                                              1   ??? (Foundation + 613884) [0x18b533dfc]
+                                                                1   ??? (libdyld.dylib + 7580) [0x18ae1ed9c]
+                                                                  1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                            1   ??? (AppPredictionInternal + 3765884) [0x2374f667c]
+                              1   ??? (AppPredictionInternal + 3865476) [0x23750eb84]
+                                1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                  1   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                    1   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+                                      1   ??? (BiomePubSub + 29876) [0x1cc89b4b4]
+                                        1   ??? (CoreFoundation + 586856) [0x18b04a468]
+                                          1   ??? (CoreFoundation + 20684) [0x18afc00cc]
+                                            1   ??? (BiomePubSub + 17912) [0x1cc8985f8]
+                                              1   ??? (BiomePubSub + 8260) [0x1cc896044]
+                                                1   ??? (AppPredictionInternal + 3055640) [0x237449018]
+                                                  1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                    1   ??? (AppPredictionClient + 173208) [0x1cfd7c498]
+                                                      1   ??? (AppPredictionClient + 173308) [0x1cfd7c4fc]
+                                                        1   ??? (ProtocolBuffer + 4452) [0x2126b3164]
+                                                          1   ??? (AppPredictionClient + 174160) [0x1cfd7c850]
+                                                            1   ??? (AppPredictionClient + 175188) [0x1cfd7cc54]
+                                                              1   ??? (Foundation + 613988) [0x18b533e64]
+                                                                1   ??? (libobjc.A.dylib + 16952) [0x18adc8238]
+                                                                  1   ??? (libobjc.A.dylib + 11248) [0x18adc6bf0]
+                                                                    1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                          1   ??? (AppPredictionInternal + 1256596) [0x237291c94]
+                            1   ??? (AppPredictionInternal + 3659776) [0x2374dc800]
+                              1   ??? (Contacts + 47688) [0x1a0eb6a48]
+                                1   ??? (Contacts + 48208) [0x1a0eb6c50]
+                                  1   ??? (Contacts + 311188) [0x1a0ef6f94]
+                                    1   ??? (Contacts + 86016) [0x1a0ec0000]
+                                      1   ??? (Contacts + 20040) [0x1a0eafe48]
+                                        1   ??? (Contacts + 20216) [0x1a0eafef8]
+                                          1   ??? (Contacts + 24136) [0x1a0eb0e48]
+                                            1   ??? (Contacts + 77992) [0x1a0ebe0a8]
+                                              1   ??? (Contacts + 211544) [0x1a0edea58]
+                                                1   ??? (libsystem_trace.dylib + 28464) [0x19925af30]
+                                                  1   ??? (Contacts + 20400) [0x1a0eaffb0]
+                                                    1   ??? (Contacts + 22780) [0x1a0eb08fc]
+                                                      1   ??? (ContactsFoundation + 27792) [0x1a9d83c90]
+                                                        1   ??? (ContactsFoundation + 28476) [0x1a9d83f3c]
+                                                          1   ??? (ContactsFoundation + 29380) [0x1a9d842c4]
+                                                            1   ??? (ContactsFoundation + 29848) [0x1a9d84498]
+                                                              1   ??? (ContactsFoundation + 30292) [0x1a9d84654]
+                                                                1   ??? (Contacts + 142684) [0x1a0ecdd5c]
+                                                                  1   ??? (Contacts + 143380) [0x1a0ece014]
+                                                                    1   ??? (Contacts + 144224) [0x1a0ece360]
+                                                                      1   ??? (Contacts + 617408) [0x1a0f41bc0]
+                                                                        1   ??? (Contacts + 95264) [0x1a0ec2420]
+                                                                          1   ??? (Foundation + 680176) [0x18b5440f0]
+                                                                            1   ??? (Foundation + 670268) [0x18b541a3c]
+                                                                              1   ??? (Foundation + 117224) [0x18b4ba9e8]
+                                                                                1   ??? (Foundation + 227124) [0x18b4d5734]
+                                                                                  1   ??? (Foundation + 233784) [0x18b4d7138]
+                                                                                    1   ??? (Foundation + 235128) [0x18b4d7678]
+                                                                                      1   ??? (CoreFoundation + 616608) [0x18b0518a0]
+                                                                                        1   ??? (CoreFoundation + 615764) [0x18b051554]
+                                                                                          1   ??? (Contacts + 618048) [0x1a0f41e40]
+                                                                                            1   ??? (Contacts + 95776) [0x1a0ec2620]
+                                                                                              1   ??? (Contacts + 286332) [0x1a0ef0e7c]
+                                                                                                1   ??? (Contacts + 115900) [0x1a0ec74bc]
+                                                                                                  1   ??? (Contacts + 102200) [0x1a0ec3f38]
+                                                                                                    1   ??? (Contacts + 82052) [0x1a0ebf084]
+                                                                                                      1   ??? (Contacts + 82140) [0x1a0ebf0dc]
+                                                                                                        1   ??? (Contacts + 102676) [0x1a0ec4114]
+                                                                                                          1   ??? (libobjc.A.dylib + 35416) [0x18adcca58]
+                                                                                                            1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                          1   ??? (AppPredictionInternal + 1256300) [0x237291b6c]
+                            1   ??? (AppPredictionInternal + 4162336) [0x237557320]
+                              1   ??? (AppPredictionInternal + 4166512) [0x237558370]
+                                1   ??? (AppPredictionInternal + 3886196) [0x237513c74]
+                                  1   ??? (AppPredictionClient + 1348852) [0x1cfe9b4f4]
+                                    1   ??? (Trial + 19804) [0x2bbdebd5c]
+                                      1   ??? (Trial + 66668) [0x2bbdf746c]
+                                        1   ??? (Trial + 72948) [0x2bbdf8cf4]
+                                          1   ??? (Trial + 68544) [0x2bbdf7bc0]
+                                            1   ??? (Trial + 77544) [0x2bbdf9ee8]
+                                              1   ??? (Trial + 17132) [0x2bbdeb2ec]
+                                                1   ??? (TrialProto + 5472) [0x2bbe6b560]
+                                                  1   ??? (TrialProto + 36904) [0x2bbe73028]
+                                                    1   ??? (TrialProto + 4452) [0x2bbe6b164]
+                                                      1   ??? (Foundation + 28528) [0x18b4a4f70]
+                                                        1   ??? (CoreFoundation + 47096) [0x18afc67f8]
+                                                          1   ??? (libsystem_malloc.dylib + 109248) [0x18af21ac0]
+                                                            1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+                        1   ??? (AppPredictionInternal + 2363944) [0x2373a0228]
+                          1   ??? (AppPredictionInternal + 3347704) [0x2374904f8]
+                            1   ??? (AppPredictionInternal + 3348076) [0x23749066c]
+                              1   ??? (AppPredictionInternal + 3348424) [0x2374907c8]
+                                1   ??? (AppPredictionInternal + 3349268) [0x237490b14]
+                                  1   ??? (AppPredictionInternal + 3354116) [0x237491e04]
+                                    1   ??? (AppPredictionInternal + 930028) [0x2372420ec]
+                                      1   ??? (AppPredictionInternal + 934964) [0x237243434]
+                                        1   ??? (AppPredictionInternal + 935864) [0x2372437b8]
+                                          1   ??? (BiomePubSub + 8052) [0x1cc895f74]
+                                            1   ??? (BiomePubSub + 13508) [0x1cc8974c4]
+                                              1   ??? (BiomePubSub + 6644) [0x1cc8959f4]
+                                                1   ??? (BiomePubSub + 8260) [0x1cc896044]
+                                                  1   ??? (AppPredictionInternal + 935056) [0x237243490]
+                                                    1   ??? (BiomeStorage + 26928) [0x211454930]
+                                                      1   ??? (BiomeLibrary + 17312) [0x198a153a0]
+                                                        1   ??? (libobjc.A.dylib + 23508) [0x18adc9bd4]
+                                                          1   ??? (libobjc.A.dylib + 15284) [0x18adc7bb4]
+                                                            1   ??? (libobjc.A.dylib + 6536) [0x18adc5988]
+                                                              1   <on behalf of UNKNOWN [87] (originated by UNKNOWN [87])>
+
+  Binary Images:
+           0x102e2c000 -                ???  duetexpertd             <DEB164D7-AD65-3C90-9182-03FD77AB30CB>  /usr/libexec/duetexpertd
+           0x18adc4000 -        0x18ae11a57  libobjc.A.dylib         <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x18ae1d000 -        0x18ae4186b  libdyld.dylib           <0D6E467B-1389-33C2-84AA-767EE219D71E>  /usr/lib/system/libdyld.dylib
+           0x18aefa000 -        0x18af06247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x18af07000 -        0x18af588ff  libsystem_malloc.dylib  <77F8A820-161C-35A7-A427-6F9840958C1F>  /usr/lib/system/libsystem_malloc.dylib
+           0x18afbb000 -        0x18b49d777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x18b49e000 -        0x18c5d4153  Foundation              <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18c662000 -        0x18cc16737  libswiftCore.dylib      <D65D98D2-5161-3FA0-9B03-7B7085A01DAC>  /usr/lib/swift/libswiftCore.dylib
+           0x191251000 -        0x19178b167  BiomeStreams            <397147EF-C795-3838-8AA7-9F16FC3BD728>  /System/Library/PrivateFrameworks/BiomeStreams.framework/BiomeStreams
+           0x198a11000 -        0x19921e2b7  BiomeLibrary            <5CF0399C-28DD-3B78-91DE-E5469011F6DF>  /System/Library/PrivateFrameworks/BiomeLibrary.framework/BiomeLibrary
+           0x199254000 -        0x199273557  libsystem_trace.dylib   <D6014F32-13CE-3E3D-B18E-8D90479E46DE>  /usr/lib/system/libsystem_trace.dylib
+           0x19a9c0000 -        0x19a9c10cf  libobjcMsgSend1.dylib   <3C432887-94A5-3B65-B95C-5BEBE151A6EE>  /usr/lib/objc/libobjcMsgSend1.dylib
+           0x1a0eab000 -        0x1a1123d5f  Contacts                <143D0D7D-C137-377F-AD5F-D8CF1B242FC1>  /System/Library/Frameworks/Contacts.framework/Contacts
+           0x1a8c5e000 -        0x1a8e1676f  libsqlite3.dylib        <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1a9d7d000 -        0x1a9e3847f  ContactsFoundation      <968F4DD3-A64C-30E3-8FA7-F5E4BA99BEFD>  /System/Library/PrivateFrameworks/ContactsFoundation.framework/ContactsFoundation
+           0x1b83ab000 -        0x1b83c403f  BackgroundSystemTasks   <B90ED63F-75CA-38C8-9F7D-BC15ED56C34C>  /System/Library/PrivateFrameworks/BackgroundSystemTasks.framework/BackgroundSystemTasks
+           0x1b83c5000 -        0x1b8439477  ProactiveSupport        <CC94E199-8EB4-3A1C-86C9-9F5AE2CC4E04>  /System/Library/PrivateFrameworks/ProactiveSupport.framework/ProactiveSupport
+           0x1b94b1000 -        0x1b94f7d17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x1cc894000 -        0x1cc8e0f67  BiomePubSub             <02DA8A17-A9D3-3B22-9156-DCA052202B78>  /System/Library/PrivateFrameworks/BiomePubSub.framework/BiomePubSub
+           0x1cfd52000 -        0x1cff36e53  AppPredictionClient     <BB342D3A-25DE-3CB9-BE3A-E65F322DD9F4>  /System/Library/PrivateFrameworks/AppPredictionClient.framework/AppPredictionClient
+           0x21144e000 -        0x2114814f7  BiomeStorage            <55FDCE65-A7AA-3C31-8A23-21EE3B409858>  /System/Library/PrivateFrameworks/BiomeStorage.framework/BiomeStorage
+           0x2126b2000 -        0x2126c7cb7  ProtocolBuffer          <C155C26E-EDB1-3DBC-8992-06C53EA1D60E>  /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
+           0x2129c0000 -        0x2129c10cf  libobjcMsgSend12.dylib  <43C4A34D-CFCF-32EA-85DF-9FA8E29C493A>  /usr/lib/objc/libobjcMsgSend12.dylib
+           0x2370e7000 -        0x23710e66f  AppPredictionFoundation <7ABF185F-F1D3-3778-864C-7EF077B5B85B>  /System/Library/PrivateFrameworks/AppPredictionFoundation.framework/AppPredictionFoundation
+           0x23715f000 -        0x2376eacab  AppPredictionInternal   <2CB08A55-CA06-3E8A-BF3A-643AEE82A03D>  /System/Library/PrivateFrameworks/AppPredictionInternal.framework/AppPredictionInternal
+           0x2bbde7000 -        0x2bbe69887  Trial                   <66B2B6A0-D54C-38BF-9458-C2F61AADCCAD>  /System/Library/PrivateFrameworks/Trial.framework/Trial
+           0x2bbe6a000 -        0x2bbed87af  TrialProto              <21BC61C2-D7F3-3819-9EF9-3DD132444160>  /System/Library/PrivateFrameworks/TrialProto.framework/TrialProto

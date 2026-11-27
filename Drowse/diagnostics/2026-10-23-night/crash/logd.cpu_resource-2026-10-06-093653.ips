@@ -1,0 +1,245 @@
+{"duration_ms":"106756","share_with_app_devs":0,"roots_installed":0,"bug_type":"202","os_version":"iPhone OS 27.0.1 (24A446)","slice_uuid":"EFAF0EB5-58E3-3D75-98CB-A93A064AF511","is_first_party":1,"incident_id":"6D2FDE6A-BE21-4AB8-8831-341C14564CC9","timestamp":"2026-10-06 09:36:53.00 +0530","app_name":"logd","name":"logd"}
+Date/Time:        2026-10-06 09:34:59.930 +0530
+End time:         2026-10-06 09:36:46.687 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 6D2FDE6A-BE21-4AB8-8831-341C14564CC9
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x186828000
+
+Command:          logd
+Path:             /usr/libexec/logd
+Resource Coalition: "com.apple.logd"(9)
+On Behalf Of:     2 samples UNKNOWN [5908] (2 samples originated by UNKNOWN [35])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              37
+
+Event:            cpu usage
+Action taken:     none
+CPU:              90 seconds cpu time over 107 seconds (84% cpu average), exceeding limit of 50% cpu over 180 seconds
+CPU limit:        90s
+Limit duration:   180s
+CPU used:         90s
+CPU duration:     107s
+Duration:         106.76s
+Duration Sampled: 85.05s (event starts 18.76s before samples, event ends 2.94s after samples)
+Steps:            5 (10 gigacycles/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 8.69% (594.17 MB / 6840.47 MB)
+
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  23.57 GB/119.08 GB, low space threshold 150 MB
+Low Power Mode:   Enabled
+Vnodes Available: 58.27% (11653/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN QWERTY;ml=103
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  2  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+  2  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+  2  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+  2  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+  2  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+  2  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+  2  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+  2  ??? (libdispatch.dylib + 72912) [0x1b532acd0]
+  2  ??? (CacheDelete + 167256) [0x20dcbbd58]
+  1  ??? (logd + 139396) [0x1005fa084]
+  1  ??? (logd + 118020) [0x1005f4d04]
+  1  ??? (logd + 126584) [0x1005f6e78]
+
+
+Powerstats for:   logd [37]
+UUID:             EFAF0EB5-58E3-3D75-98CB-A93A064AF511
+Path:             /usr/libexec/logd
+Resource Coalition: 2 samples "com.apple.logd"(9)
+On Behalf Of:     2 samples UNKNOWN [5908] (2 samples originated by UNKNOWN [35])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              272
+Footprint:        9568 KB
+Pageins:          20558 pages
+Start time:       2026-10-06 09:35:18.689 +0530
+End time:         2026-10-06 09:36:43.743 +0530
+Num samples:      2 (40%)
+Energy:           321.38 uWh
+Num threads:      1
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Unspecified, e-core
+User Activity:    2 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 2 samples on AC
+  2  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    2  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      2  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        2  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          2  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            2  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+              2  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                2  ??? (libdispatch.dylib + 72912) [0x1b532acd0]
+                  2  ??? (CacheDelete + 167256) [0x20dcbbd58]
+                    1  ??? (logd + 139396) [0x1005fa084]
+                      1  ??? (logd + 118020) [0x1005f4d04]
+                        1  ??? (logd + 126584) [0x1005f6e78]
+                          1  <on behalf of UNKNOWN [5908] (originated by UNKNOWN [35]), Kernel mode>
+                    1  ??? (logd + 138060) [0x1005f9b4c]
+                      1  ??? (logd + 143792) [0x1005fb1b0]
+                        1  ??? (logd + 146196) [0x1005fbb14]
+                          1  ??? (libsystem_collections.dylib + 2992) [0x2c94e4bb0]
+                            1  <on behalf of UNKNOWN [5908] (originated by UNKNOWN [35])>
+
+  Binary Images:
+           0x1005d8000 -                ???  logd                        <EFAF0EB5-58E3-3D75-98CB-A93A064AF511>  /usr/libexec/logd
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib     <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib           <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x20dc93000 -        0x20dcd66df  CacheDelete                 <34702111-AA70-3CC3-BAA8-9870443D8B2E>  /System/Library/PrivateFrameworks/CacheDelete.framework/CacheDelete
+           0x2c94e4000 -        0x2c94e8fff  libsystem_collections.dylib <ADAC69E4-9344-30A1-B6E9-12BA77F0A58B>  /usr/lib/system/libsystem_collections.dylib
+
+
+Powerstats for:   itunesstored
+UUID:             6FCB8825-C68C-3ED2-B133-0AB5A532FBCE
+Path:             /System/Library/PrivateFrameworks/iTunesStore.framework/Support/itunesstored
+Resource Coalition: 1 sample "com.apple.itunesstored"(581)
+On Behalf Of:     1 sample UNKNOWN [160] (1 sample originated by UNKNOWN [160])
+Architecture:     arm64e
+Start time:       2026-10-06 09:36:31.097 +0530
+End time:         2026-10-06 09:36:31.097 +0530
+Num samples:      1 (20%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      1  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          1  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            1  ??? (libdispatch.dylib + 42768) [0x1b5323710]
+              1  ??? (libdispatch.dylib + 130340) [0x1b5338d24]
+                1  ??? (libdispatch.dylib + 42768) [0x1b5323710]
+                  1  ??? (libdispatch.dylib + 126088) [0x1b5337c88]
+                    1  ??? (libdispatch.dylib + 114684) [0x1b5334ffc]
+                      1  ??? (libxpc.dylib + 118588) [0x186dddf3c]
+                        1  ??? (libxpc.dylib + 109204) [0x186ddba94]
+                          1  ??? (Foundation + 210600) [0x1873396a8]
+                            1  ??? (Foundation + 210876) [0x1873397bc]
+                              1  ??? (Foundation + 211964) [0x187339bfc]
+                                1  ??? (Foundation + 1507380) [0x187476034]
+                                  1  ??? (Foundation + 218072) [0x18733b3d8]
+                                    1  ??? (Foundation + 219116) [0x18733b7ec]
+                                      1  ??? (Foundation + 215756) [0x18733aacc]
+                                        1  ??? (Foundation + 162976) [0x18732dca0]
+                                          1  ??? (Foundation + 125380) [0x1873249c4]
+                                            1  ??? (Foundation + 142108) [0x187328b1c]
+                                              1  ??? (libobjcMsgSend.dylib + 2088) [0x18e828828]
+                                                1  <on behalf of UNKNOWN [160] (originated by UNKNOWN [160])>
+
+  Binary Images:
+           0x10087c000 -                ???  itunesstored            <6FCB8825-C68C-3ED2-B133-0AB5A532FBCE>  /System/Library/PrivateFrameworks/iTunesStore.framework/Support/itunesstored
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186dc1000 -        0x186e224af  libxpc.dylib            <2F319DF2-DF97-31F1-920A-AC20D14E1737>  /usr/lib/system/libxpc.dylib
+           0x187306000 -        0x18843c153  Foundation              <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18e828000 -        0x18e8290cf  libobjcMsgSend.dylib    <7FD10863-AD3E-3016-86B9-6BC22C40A170>  /usr/lib/objc/libobjcMsgSend.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+
+
+Powerstats for:   locationd
+UUID:             1479AE4D-23F4-32DA-85F6-82C2A31AFB7F
+Path:             /usr/libexec/locationd
+Resource Coalition: 1 sample "com.apple.locationd"(97)
+On Behalf Of:     1 sample UNKNOWN [77] (1 sample originated by UNKNOWN [58])
+Architecture:     arm64e
+Start time:       2026-10-06 09:36:31.168 +0530
+End time:         2026-10-06 09:36:31.168 +0530
+Num samples:      1 (20%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Background, Requested Thread QoS Background, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      1  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          1  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            1  ??? (libdispatch.dylib + 42768) [0x1b5323710]
+              1  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+                1  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+                  1  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                    1  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                      1  ??? (LocationSupport + 5452) [0x24005654c]
+                        1  ??? (CoreFoundation + 513260) [0x186ea04ec]
+                          1  ??? (CoreFoundation + 616608) [0x186eb98a0]
+                            1  ??? (CoreFoundation + 615764) [0x186eb9554]
+                              1  ??? (locationd + 1574716) [0x100a0c73c]
+                                1  ??? (locationd + 1565940) [0x100a0a4f4]
+                                  1  ??? (locationd + 1674968) [0x100a24ed8]
+                                    1  ??? (locationd + 425408) [0x1008f3dc0]
+                                      1  ??? (locationd + 426436) [0x1008f41c4]
+                                        1  ??? (locationd + 1325856) [0x1009cfb20]
+                                          1  ??? (locationd + 3311984) [0x100bb4970]
+                                            1  ??? (locationd + 1370412) [0x1009da92c]
+                                              1  ??? (locationd + 1374960) [0x1009dbaf0]
+                                                1  ??? (locationd + 2125880) [0x100a93038]
+                                                  1  ??? (locationd + 3872104) [0x100c3d568]
+                                                    1  ??? (locationd + 3873532) [0x100c3dafc]
+                                                      1  ??? (locationd + 3874604) [0x100c3df2c]
+                                                        1  ??? (locationd + 3875804) [0x100c3e3dc]
+                                                          1  ??? (locationd + 8669516) [0x1010d094c]
+                                                            1  <on behalf of UNKNOWN [77] (originated by UNKNOWN [58])>
+
+  Binary Images:
+           0x10088c000 -                ???  locationd               <1479AE4D-23F4-32DA-85F6-82C2A31AFB7F>  /usr/libexec/locationd
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186e23000 -        0x187305777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x240055000 -        0x240083c6b  LocationSupport         <E0EEFA2C-027A-307C-BDE0-B4A5D2B08833>  /System/Library/PrivateFrameworks/LocationSupport.framework/LocationSupport
+
+
+Powerstats for:   spotlightknowledged.updater
+UUID:             F2A8D5C1-DA00-3113-BFED-56E2F8BCFE57
+Path:             /usr/libexec/spotlightknowledged.updater
+Resource Coalition: 1 sample "com.apple.spotlightknowledged.updater"(213)
+On Behalf Of:     1 sample UNKNOWN [89] (1 sample originated by UNKNOWN [35])
+Architecture:     arm64e
+Start time:       2026-10-06 09:36:35.678 +0530
+End time:         2026-10-06 09:36:35.678 +0530
+Num samples:      1 (20%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    1  ??? (libsystem_pthread.dylib + 4604) [0x186d631fc]
+      1  ??? (libdispatch.dylib + 86244) [0x1b532e0e4]
+        1  ??? (libdispatch.dylib + 84472) [0x1b532d9f8]
+          1  ??? (libdispatch.dylib + 23996) [0x1b531edbc]
+            1  ??? (libdispatch.dylib + 26740) [0x1b531f874]
+              1  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                1  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                  1  ??? (SpotlightKnowledgeDaemon + 75876) [0x20f4cc864]
+                    1  ??? (SpotlightKnowledgeDaemon + 1000816) [0x20f5ae570]
+                      1  ??? (SpotlightKnowledgeDaemon + 693112) [0x20f563378]
+                        1  ??? (SpotlightKnowledgeDaemon + 688616) [0x20f5621e8]
+                          1  ??? (SpotlightKnowledgeDaemon + 749848) [0x20f571118]
+                            1  ??? (SpotlightKnowledgeDaemon + 994072) [0x20f5acb18]
+                              1  ??? (libswiftCore.dylib + 50356) [0x1884d64b4]
+                                1  ??? (libswiftCore.dylib + 54028) [0x1884d730c]
+                                  1  ??? (libswiftCore.dylib + 54028) [0x1884d730c]
+                                    1  ??? (libswiftCore.dylib + 56088) [0x1884d7b18]
+                                      1  ??? (libswiftCore.dylib + 184676) [0x1884f7164]
+                                        1  ??? (libswiftCore.dylib + 78456) [0x1884dd278]
+                                          1  <on behalf of UNKNOWN [89] (originated by UNKNOWN [35])>
+
+  Binary Images:
+           0x104684000 -                ???  spotlightknowledged.updater <F2A8D5C1-DA00-3113-BFED-56E2F8BCFE57>  /usr/libexec/spotlightknowledged.updater
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib     <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1884ca000 -        0x188a7e737  libswiftCore.dylib          <D65D98D2-5161-3FA0-9B03-7B7085A01DAC>  /usr/lib/swift/libswiftCore.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib           <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x20f4ba000 -        0x20f9e8997  SpotlightKnowledgeDaemon    <B9930262-BE67-334B-B7E2-64A52D20FF50>  /System/Library/PrivateFrameworks/SpotlightKnowledgeDaemon.framework/SpotlightKnowledgeDaemon

@@ -3,46 +3,17 @@ import UserNotifications
 
 // MARK: - Sleep data sources
 
-/// Anything that can supply nights: `HealthKitSleepProvider` (real Apple Health) and
-/// `SampleSleepProvider` (labelled demonstration data). Results are merged by wake day via `NightMerger`.
+/// Anything that can supply nights: `HealthKitSleepProvider` (real Apple Health). Results are merged by
+/// wake day via `NightMerger`, so a morning is never counted twice.
 protocol SleepDataProviding {
     var source: SleepSource { get }
     func requestAccess() async throws
     func nights(from: Day, to: Day) async throws -> [Night]
 }
 
-/// Labelled demonstration data for the "Preview with sample data" option. Requests no permission.
-struct SampleSleepProvider: SleepDataProviding {
-    var source: SleepSource { .sample }
-    func requestAccess() async throws {}   // No permission is involved. Nothing is requested.
-    func nights(from: Day, to: Day) async throws -> [Night] {
-        SampleData.previewNights(from: from, to: to)
-    }
-}
-
-// MARK: - Membership (StoreKit 2 seam)
-
-struct PlanPlaceholder: Identifiable {
-    let id: String
-    let name: String
-    let note: String
-}
-
-/// A future StoreKit 2 implementation will derive `isPremium` from `Transaction.currentEntitlements`
-/// and load real `Product`s (so prices come from the App Store, never hard-coded).
-///
-/// UNFINISHED: this prototype has no products, no purchase flow, and no receipts.
-protocol EntitlementProviding {
-    var isPremium: Bool { get }
-    var plans: [PlanPlaceholder] { get }
-}
-
-struct PrototypeEntitlements: EntitlementProviding {
-    var isPremium: Bool { false }
-    var plans: [PlanPlaceholder] {
-        [PlanPlaceholder(id: "monthly", name: "Monthly", note: "Price comes from the App Store once purchases are connected."),
-         PlanPlaceholder(id: "annual", name: "Annual", note: "Price comes from the App Store once purchases are connected.")]
-    }
+/// Lets the store ask whether Health exists on this device before requesting access.
+protocol HealthAvailability {
+    var isAvailable: Bool { get }
 }
 
 // MARK: - Reminders (real local notifications)

@@ -1,30 +1,24 @@
 import Foundation
 
 /// Demonstration scenarios. Everything generated here has `source == .sample` and is labelled
-/// "Sample data" wherever it appears. Deterministic: the same scenario always yields the same numbers.
-enum SampleScenario: String, CaseIterable, Identifiable {
-    case empty, active, paused, resultReady, completed, insufficient
+/// "Demo data" wherever it appears. Deterministic: the same scenario always yields the same numbers.
+enum DemoScenario: String, CaseIterable, Identifiable {
+    case newUser, inProgress, completed
     var id: String { rawValue }
 
     var title: String {
         switch self {
-        case .empty: "Empty"
-        case .active: "Experiment in progress (night 3 of 7)"
-        case .paused: "Experiment paused"
-        case .resultReady: "Result ready"
-        case .completed: "Completed results (longer, disagreement, similar)"
-        case .insufficient: "Insufficient data"
+        case .newUser: "New user"
+        case .inProgress: "Experiment in progress"
+        case .completed: "Completed experiment"
         }
     }
 
     var detail: String {
         switch self {
-        case .empty: "No nights and no experiments."
-        case .active: "Caffeine cutoff, started 2 days ago, with sample nights."
-        case .paused: "Screens-off experiment paused after 3 nights. Last night is missing."
-        case .resultReady: "Seven valid nights recorded. Open Tonight to see the result."
-        case .completed: "Three finished experiments. The free experiment is used, so starting another shows the Premium preview."
-        case .insufficient: "Fourteen evenings passed, only three valid nights. Shows “Not enough nights to tell”."
+        case .newUser: "Starts onboarding with no history, so a baseline collection period begins."
+        case .inProgress: "Caffeine cutoff, night 3 of 7, with demo nights and check-ins."
+        case .completed: "A wind-down experiment ready to review, plus three past results (promising, unclear, not enough data) in Insights."
         }
     }
 }
@@ -45,31 +39,14 @@ enum SampleData {
     static func night(wakeDay: Day, offset: Int, duration: Int) -> Night {
         let wakeMinute = 6 * 60 + 30 + Int(unit(offset, 1) * 60)
         let wake = wakeDay.at(minutes: wakeMinute)
-        let bed = wake.addingTimeInterval(-Double(duration) * 60)
+        let inBed = duration + 15 + Int(unit(offset, 8) * 30)
+        let bed = wake.addingTimeInterval(-Double(inBed) * 60)
         var n = Night(bedtime: bed, wakeTime: wake, source: .sample)
+        n.asleepMinutes = duration
         if unit(offset, 2) < 0.6 {
-            let awakenings = Int(unit(offset, 3) * 4)
-            let awake = awakenings * 8
-            let deep = Int(Double(duration) * 0.14)
-            let rem = Int(Double(duration) * 0.22)
-            n.awakenings = awakenings
-            n.stages = SleepStages(coreMinutes: max(0, duration - awake - deep - rem),
-                                   deepMinutes: deep, remMinutes: rem, awakeMinutes: awake)
+            n.awakenings = Int(unit(offset, 3) * 4)
         }
         return n
-    }
-
-    /// Onboarding preview: ~3 weeks of sample nights ending this morning. No check-ins.
-    static func previewNights(from: Day, to: Day) -> [Night] {
-        var out: [Night] = []
-        var d = from
-        let today = Day.today
-        while d <= to {
-            let off = d.days(to: today) * -1
-            out.append(night(wakeDay: d, offset: off, duration: 385 + Int((unit(off, 4) - 0.5) * 90)))
-            d = d + 1
-        }
-        return out
     }
 
     // MARK: Scenarios
@@ -78,67 +55,66 @@ enum SampleData {
         var nights: [Night] = []
         var checkIns: [String: RestedLevel] = [:]
         var experiments: [Experiment] = []
+        var observations: [SavedObservation] = []
+        var concern: Concern?
     }
 
-    static func build(_ scenario: SampleScenario, rules: ComparisonRules, today: Day) -> Built {
+    static func build(_ scenario: DemoScenario, rules: ComparisonRules, today: Day) -> Built {
         switch scenario {
-        case .empty:
+        case .newUser:
             return Built()
 
-        case .active:
+        case .inProgress:
             var b = series(range: -40...0, today: today, mean: { $0 >= -1 ? 425 : 385 }, rested: { $0 >= -1 ? 0.6 : 0.4 })
-            b.experiments = [experiment(.caffeine, 14 * 60, start: -2, built: b, rules: rules, today: today, adherence: [true, true])]
-            return b
-
-        case .paused:
-            var b = series(range: -40...(-1), today: today, mean: { $0 >= -3 ? 405 : 385 }, rested: { _ in 0.4 })
-            var e = experiment(.screens, 22 * 60, start: -4, built: b, rules: rules, today: today, adherence: [true, false, true])
-            e.status = .paused
-            e.pauses = [PauseSpan(from: today - 1, to: nil)]
+            b.concern = .tiredInMorning
+            var e = experiment(.caffeine, 14 * 60, start: -2, built: b, rules: rules, today: today, adherence: [.yes, .notSure])
+            e.recommendationReasons = ["You said “feeling tired in the morning” bothers you most, and this habit is often linked to it."]
             b.experiments = [e]
             return b
 
-        case .resultReady:
-            var b = series(range: -40...0, today: today, mean: { $0 >= -6 ? 440 : 385 }, rested: { $0 >= -6 ? 0.75 : 0.4 })
-            b.experiments = [experiment(.windDown, 20, start: -7, built: b, rules: rules, today: today,
-                                        adherence: [true, true, nil, false, true, true, true])]
-            return b
-
         case .completed:
-            var b = series(range: -75...0, today: today,
+            var b = series(range: -80...0, today: today,
                            mean: { o in
-                               if (-44 ... -38).contains(o) { return 430 }       // bedtime experiment
-                               if (-21 ... -15).contains(o) { return 430 }       // screens experiment
-                               if (-11 ... -5).contains(o) { return 410 }        // caffeine experiment
-                               return 385
+                               if (-60 ... -54).contains(o) { return 432 }       // bedtime: longer, more rested
+                               if (-38 ... -32).contains(o) { return 428 }       // screens: longer, fewer rested
+                               if (-6 ... 0).contains(o) { return 418 }          // wind-down: ready to review
+                               return 386
                            },
                            rested: { o in
-                               if (-44 ... -38).contains(o) { return 0.7 }
-                               if (-21 ... -15).contains(o) { return 0.2 }
-                               if (-11 ... -5).contains(o) { return 0.45 }
-                               return 0.45
-                           })
+                               if (-60 ... -54).contains(o) { return 0.75 }
+                               if (-38 ... -32).contains(o) { return 0.15 }
+                               if (-6 ... 0).contains(o) { return 0.6 }
+                               return 0.42
+                           },
+                           skip: { o in (-20 ... -14).contains(o) && ![-20, -17].contains(o) })   // bedroom: gaps
+            b.concern = .fallingAsleep
             let all = b
-            func done(_ kind: ExperimentKind, _ target: Int, _ start: Int, _ yes: [Bool?]) -> Experiment {
+            func done(_ kind: ExperimentKind, _ target: Int, _ start: Int, _ yes: [Adherence?], _ decision: ExperimentDecision?) -> Experiment {
                 var e = experiment(kind, target, start: start, built: all, rules: rules, today: today, adherence: yes)
                 let end = (today + start) + 7
                 e.status = .completed
                 e.endedDay = end
+                e.decision = decision
                 e.result = ResultEngine.evaluate(e, nights: all.nights, checkIns: all.checkIns, today: end)
                 return e
             }
-            b.experiments = [
-                done(.bedtime, 23 * 60, -45, [true, true, true, false, true, true, true]),
-                done(.screens, 22 * 60, -22, [true, true, false, true, true, true, true]),
-                done(.caffeine, 14 * 60, -12, [true, true, true, true, nil, true, true]),
-            ]
-            return b
-
-        case .insufficient:
-            var b = series(range: -40...0, today: today, mean: { _ in 385 }, rested: { _ in 0.4 },
-                           skip: { o in (-13 ... -1).contains(o) && ![-13, -9, -4].contains(o) })
-            b.experiments = [experiment(.bedtime, 23 * 60, start: -14, built: b, rules: rules, today: today,
-                                        adherence: [true, nil, false, true, nil, nil, true, nil, true])]
+            let bedtime = done(.bedtime, 23 * 60, -61, [.yes, .yes, .yes, .no, .yes, .yes, .yes], .chooseAnother)
+            let screens = done(.screens, 22 * 60, -39, [.yes, .notSure, .no, .yes, .yes, .yes, .yes], .chooseAnother)
+            var bedroom = done(.bedroom, 0, -21, [.yes, nil, .no, .yes, nil, nil, .yes], .chooseAnother)
+            bedroom.status = .stopped
+            var ready = experiment(.windDown, 20, start: -7, built: all, rules: rules, today: today,
+                                   adherence: [.yes, .yes, nil, .no, .yes, .notSure, .yes])
+            ready.recommendationReasons = ["You said “taking a long time to fall asleep” bothers you most, and this habit is often linked to it."]
+            b.experiments = [bedtime, screens, bedroom, ready]
+            if let r = bedtime.result {
+                b.observations = [SavedObservation(
+                    savedAt: (today - 52).date, text: "Going to bed by 11 PM: recorded sleep was longer and I felt rested more often.",
+                    experimentID: bedtime.id, experimentTitle: bedtime.planTitle,
+                    baselineFrom: bedtime.baseline.fromDay, baselineTo: bedtime.baseline.toDay,
+                    experimentFrom: r.fromDay, experimentTo: r.toDay,
+                    baselineNights: bedtime.baseline.nightCount, experimentNights: r.validNights,
+                    sources: r.sources, categoryRaw: r.category.rawValue)]
+            }
             return b
         }
     }
@@ -162,7 +138,7 @@ enum SampleData {
 
     /// Uses the same baseline freezing as the real start path. `adherence[i]` answers evening i.
     private static func experiment(_ kind: ExperimentKind, _ target: Int, start: Int, built: Built,
-                                   rules: ComparisonRules, today: Day, adherence: [Bool?]) -> Experiment {
+                                   rules: ComparisonRules, today: Day, adherence: [Adherence?]) -> Experiment {
         let startDay = today + start
         var e = Experiment(kind: kind, target: target, startDay: startDay,
                            baseline: ResultEngine.makeBaseline(startDay: startDay, nights: built.nights, checkIns: built.checkIns, rules: rules),

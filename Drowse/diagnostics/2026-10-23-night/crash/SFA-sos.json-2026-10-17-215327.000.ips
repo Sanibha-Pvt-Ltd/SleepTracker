@@ -1,0 +1,2 @@
+{"bug_type":"226","timestamp":"2026-10-17 21:53:27.00 +0530","os_version":"iPhone OS 27.0.1 (24A446)","roots_installed":0,"incident_id":"7AD85A73-D7CF-4A6D-A56D-E057A212D418"}
+{"postTime":1792254206923,"events":[{"build":"24A446","product":"iPhone OS","success_count":0,"eventLinkID":"76D84A94-2A3E-48B1-B7F9-7D0CB6736D2B","eventType":"sosHealthSummary","soft_failure_count":0,"topic":"xp_sear_keysync","version":"27.0.1","modelid":"iPhone15,4","hard_failure_count":0}]}

@@ -1,0 +1,29 @@
+{
+  "checkpoints" : [
+    {
+      "fileSeconds" : 0,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 0,
+      "wallClock" : "2026-10-24T21:18:59Z"
+    },
+    {
+      "fileSeconds" : 60.093,
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 60.093,
+      "wallClock" : "2026-10-24T21:19:59Z"
+    },
+    {
+      "fileSeconds" : 75.4923125,
+      "note" : "end",
+      "segment" : "night-000.m4a",
+      "segmentSeconds" : 75.4923125,
+      "wallClock" : "2026-10-24T21:20:14Z"
+    }
+  ],
+  "device" : "iPhone15,4",
+  "inputSampleRate" : 48000,
+  "nightID" : "D49FA3E2-937A-4920-82E7-406B6D9065CB",
+  "note" : "Audio written by Drowse DEBUG evaluation recording. Silence and interruptions are not padded: use the checkpoints.",
+  "sampleRate" : 16000,
+  "started" : "2026-10-24T21:18:58Z"
+}

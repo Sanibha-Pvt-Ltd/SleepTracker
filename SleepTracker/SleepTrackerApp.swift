@@ -19,6 +19,7 @@ struct RootView: View {
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
+        @Bindable var store = store
         Group {
             if store.data.onboardingComplete {
                 MainTabs()
@@ -27,13 +28,17 @@ struct RootView: View {
             }
         }
         .background(ScreenBackground())
+        .sheet(isPresented: $store.showPaywall) { PaywallView() }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
                 store.refreshClock()
                 Task { await store.syncHealth() }
             }
         }
-        .task { await store.applyReminders() }
+        .task {
+            await store.applyReminders()
+            await store.refreshEntitlement()
+        }
     }
 }
 
@@ -43,12 +48,14 @@ struct MainTabs: View {
     var body: some View {
         @Bindable var store = store
         TabView(selection: $store.selectedTab) {
-            Tab("Tonight", systemImage: "moon.stars", value: AppTab.tonight) { TonightView() }
+            Tab("Tonight", systemImage: "moon", value: AppTab.tonight) { TonightView() }
             Tab("Experiments", systemImage: "flask", value: AppTab.experiments) { ExperimentsView() }
-            Tab("Nights", systemImage: "bed.double", value: AppTab.nights) { NightsView() }
+            Tab("Journal", systemImage: "book.closed", value: AppTab.journal) { JournalView() }
+            Tab("Insights", systemImage: "chart.xyaxis.line", value: AppTab.insights) { InsightsView() }
         }
-        .toolbarBackground(Palette.midnight, for: .tabBar)
-        .sheet(isPresented: $store.showSubscriptionPreview) { SubscriptionPreviewView() }
+        .toolbarVisibility(.hidden, for: .tabBar)
+        .safeAreaInset(edge: .bottom, spacing: 0) { AppTabBar(selection: $store.selectedTab) }
+        .sheet(isPresented: $store.showProfile) { ProfileView() }
         .fullScreenCover(isPresented: $store.showSleepMode) { SleepModeView() }
     }
 }

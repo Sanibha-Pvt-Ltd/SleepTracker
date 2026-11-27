@@ -1,0 +1,33 @@
+DROWSE OBSERVATION REPORT (prototype; inferred states are unvalidated)
+Night DDE32FF6  22 Oct 2026 at 3:54 PM - 3:59 PM
+Rules: observational-rules-v1 (prototype, unvalidated)
+
+SUMMARY (minutes)
+  No data: 0
+  Awake (observed activity): 1
+  Asleep (likely): 0
+  Stage unavailable: 4
+
+QUALITY
+  audio ok: 5 min
+  audio partial: 0 min
+  audio clipped: 0 min
+  audio missing: 0 min
+  motion ok: 5 min
+  motion partial: 0 min
+  motion unavailable: 0 min
+
+MISSING INTERVALS
+  none
+
+NOTES
+  - No breathing rhythm was detected at any time. The phone cannot tell whether anyone was in bed, and cannot separate sleep from quiet wakefulness.
+  - Rules: observational-rules-v1 (prototype, unvalidated). Inferred states are not validated against a sleep study.
+
+PER MINUTE
+  time  audio   s  dBFS  motion  mov snd cgh speech snore breathing          activity   state        reasons
+  3:54 PM ok 59 -37 0.28   0   1   0    32% no insufficientAudio activity awake R2.awake: Observed activity: speech 31% of the minute, phone motion in 27% of samples.
+  3:55 PM ok 60 -42 0.00   0   0   0     0% no notPeriodic quiet unavailable R4.no-breathing: Quiet and still, but no breathing rhythm detected (notPeriodic): this looks the same as lying awake, an empty room or breathing too faint for the microphone. | R4.stationary: Phone completely still: no information about sleep (a phone on a table is still too).
+  3:56 PM ok 60 -42 0.00   0   0   0     0% no notPeriodic quiet unavailable R4.no-breathing: Quiet and still, but no breathing rhythm detected (notPeriodic): this looks the same as lying awake, an empty room or breathing too faint for the microphone. | R4.stationary: Phone completely still: no information about sleep (a phone on a table is still too).
+  3:57 PM ok 60 -42 0.00   0   0   0     0% no notPeriodic quiet unavailable R4.no-breathing: Quiet and still, but no breathing rhythm detected (notPeriodic): this looks the same as lying awake, an empty room or breathing too faint for the microphone. | R4.stationary: Phone completely still: no information about sleep (a phone on a table is still too).
+  3:58 PM ok 60 -42 0.00   0   0   0     0% no notPeriodic quiet unavailable R4.no-breathing: Quiet and still, but no breathing rhythm detected (notPeriodic): this looks the same as lying awake, an empty room or breathing too faint for the microphone. | R4.stationary: Phone completely still: no information about sleep (a phone on a table is still too).

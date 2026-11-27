@@ -1,100 +1,88 @@
 import SwiftUI
 
+/// Colour tokens. Midnight ground, ivory text, one sage accent. Everything else is a tint of these.
 enum Palette {
-    static let midnight = Color(red: 0.055, green: 0.082, blue: 0.133)
-    static let midnightHigh = Color(red: 0.086, green: 0.118, blue: 0.188)
-    static let surface = Color(red: 0.102, green: 0.137, blue: 0.208)
-    static let surfaceRaised = Color(red: 0.145, green: 0.188, blue: 0.275)
-    static let cream = Color(red: 0.957, green: 0.918, blue: 0.847)
-    /// Secondary text. ≥ 7:1 on `midnight` and `surface`.
-    static let creamMuted = Color(red: 0.957, green: 0.918, blue: 0.847).opacity(0.74)
-    static let sage = Color(red: 0.616, green: 0.722, blue: 0.635)
-    static let slate = Color(red: 0.553, green: 0.639, blue: 0.761)
-    static let divider = Color(red: 0.957, green: 0.918, blue: 0.847).opacity(0.13)
-    static let caution = Color(red: 0.91, green: 0.74, blue: 0.52)
+    /// #11191B
+    static let midnight = Color(red: 17 / 255, green: 25 / 255, blue: 27 / 255)
+    /// Slightly lifted ground for large quiet areas.
+    static let midnightHigh = Color(red: 21 / 255, green: 30 / 255, blue: 32 / 255)
+    /// #1B2527 elevated surface.
+    static let surface = Color(red: 27 / 255, green: 37 / 255, blue: 39 / 255)
+    /// Controls that sit on a surface.
+    static let surfaceRaised = Color(red: 36 / 255, green: 48 / 255, blue: 50 / 255)
+    /// #F4EFE5 warm ivory, primary text.
+    static let cream = Color(red: 244 / 255, green: 239 / 255, blue: 229 / 255)
+    /// Secondary text: about 8:1 on midnight and 7:1 on surface.
+    static let creamMuted = Color(red: 244 / 255, green: 239 / 255, blue: 229 / 255).opacity(0.70)
+    /// Tertiary labels and inactive icons (large or non-essential text only).
+    static let creamFaint = Color(red: 244 / 255, green: 239 / 255, blue: 229 / 255).opacity(0.52)
+    /// #ACC3AE muted sage, the single accent.
+    static let sage = Color(red: 172 / 255, green: 195 / 255, blue: 174 / 255)
+    /// A neutral, used where the old design used a second accent colour.
+    static let slate = Color(red: 244 / 255, green: 239 / 255, blue: 229 / 255).opacity(0.58)
+    static let divider = Color(red: 244 / 255, green: 239 / 255, blue: 229 / 255).opacity(0.09)
+    /// Demo labels and gentle warnings only.
+    static let caution = Color(red: 217 / 255, green: 185 / 255, blue: 138 / 255)
+}
+
+/// Spacing and shape tokens, so every screen shares the same margins and corners.
+enum Metrics {
+    static let margin: CGFloat = 24
+    /// Between major blocks on a page.
+    static let section: CGFloat = 36
+    /// Between related items inside a block.
+    static let item: CGFloat = 16
+    static let surfaceRadius: CGFloat = 20
+    static let panelRadius: CGFloat = 24
+    static let controlRadius: CGFloat = 14
+    static let controlHeight: CGFloat = 52
 }
 
 extension Font {
-    /// Editorial serif headline that still scales with Dynamic Type.
-    static func serif(_ style: Font.TextStyle, weight: Font.Weight = .medium) -> Font {
+    /// Editorial serif for headings. Scales with Dynamic Type.
+    static func serif(_ style: Font.TextStyle, weight: Font.Weight = .regular) -> Font {
         .system(style, design: .serif, weight: weight)
     }
+    /// Large page heading ("A small change for tonight.").
+    static var display: Font { .system(.largeTitle, design: .serif, weight: .regular) }
+    /// Small label above a section.
+    static var overline: Font { .system(.caption2, design: .default, weight: .semibold) }
 }
 
-/// Night-sky backdrop: deep gradient, a soft moonlit glow at the top, and a static, faint star field.
-/// Purely decorative and never animated.
+/// Flat midnight ground. No gradients, glows or decoration.
 struct ScreenBackground: View {
     var body: some View {
-        ZStack {
-            LinearGradient(colors: [Palette.midnightHigh, Palette.midnight, Palette.midnight],
-                           startPoint: .top, endPoint: .bottom)
-            RadialGradient(colors: [Palette.slate.opacity(0.22), .clear],
-                           center: UnitPoint(x: 0.85, y: -0.05), startRadius: 10, endRadius: 420)
-            RadialGradient(colors: [Palette.sage.opacity(0.08), .clear],
-                           center: UnitPoint(x: 0.0, y: 0.35), startRadius: 10, endRadius: 360)
-            StarField().opacity(0.55)
-        }
-        .ignoresSafeArea()
-        .accessibilityHidden(true)
+        Palette.midnight
+            .ignoresSafeArea()
+            .accessibilityHidden(true)
     }
 }
 
-private struct StarField: View {
-    var body: some View {
-        Canvas { ctx, size in
-            // Deterministic positions so stars never jump between renders.
-            for i in 0..<70 {
-                let x = SampleData.unit(i, 101) * size.width
-                let y = pow(SampleData.unit(i, 202), 1.6) * size.height * 0.55
-                let r = 0.4 + SampleData.unit(i, 303) * 1.1
-                let a = 0.15 + SampleData.unit(i, 404) * 0.55
-                ctx.fill(Path(ellipseIn: CGRect(x: x, y: y, width: r * 2, height: r * 2)),
-                         with: .color(Palette.cream.opacity(a)))
-            }
-        }
-    }
-}
+// MARK: - Surfaces
 
-// MARK: - Cards
-
+/// A quiet elevated surface: flat fill, hairline edge, consistent radius, no shadow.
 struct CardModifier: ViewModifier {
     var raised: Bool
     var padding: CGFloat
     func body(content: Content) -> some View {
-        let shape = RoundedRectangle(cornerRadius: 26, style: .continuous)
+        let shape = RoundedRectangle(cornerRadius: Metrics.surfaceRadius, style: .continuous)
         content
             .padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(
-                shape.fill(LinearGradient(
-                    colors: raised ? [Palette.surfaceRaised, Palette.surface] : [Palette.surface.opacity(0.92), Palette.surface.opacity(0.78)],
-                    startPoint: .top, endPoint: .bottom))
-            )
-            // Lit from above: brighter top edge fading out.
-            .overlay(shape.strokeBorder(LinearGradient(colors: [Palette.cream.opacity(0.18), Palette.cream.opacity(0.04)],
-                                                       startPoint: .top, endPoint: .bottom), lineWidth: 1))
-            .shadow(color: .black.opacity(raised ? 0.35 : 0.2), radius: raised ? 18 : 10, y: raised ? 10 : 4)
+            .background(shape.fill(raised ? Palette.surfaceRaised : Palette.surface))
+            .overlay(shape.strokeBorder(Palette.divider, lineWidth: 1))
     }
 }
 
-/// The single most important card on a screen: glowing sage edge and a moon-lit gradient.
+/// The one dominant panel on a screen. Same flat surface, slightly larger and a touch lighter, with a sage hairline.
 struct HeroCardModifier: ViewModifier {
     func body(content: Content) -> some View {
-        let shape = RoundedRectangle(cornerRadius: 28, style: .continuous)
+        let shape = RoundedRectangle(cornerRadius: Metrics.panelRadius, style: .continuous)
         content
-            .padding(22)
+            .padding(24)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(
-                ZStack {
-                    shape.fill(LinearGradient(colors: [Color(red: 0.17, green: 0.23, blue: 0.30), Palette.surface],
-                                              startPoint: .topLeading, endPoint: .bottomTrailing))
-                    shape.fill(RadialGradient(colors: [Palette.sage.opacity(0.22), .clear],
-                                              center: .topTrailing, startRadius: 0, endRadius: 260))
-                }
-            )
-            .overlay(shape.strokeBorder(LinearGradient(colors: [Palette.sage.opacity(0.55), Palette.cream.opacity(0.06)],
-                                                       startPoint: .topTrailing, endPoint: .bottomLeading), lineWidth: 1))
-            .shadow(color: .black.opacity(0.4), radius: 22, y: 12)
+            .background(shape.fill(Palette.surface))
+            .overlay(shape.strokeBorder(Palette.sage.opacity(0.28), lineWidth: 1))
     }
 }
 
@@ -118,7 +106,7 @@ private struct CalmAnimation<V: Equatable>: ViewModifier {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let value: V
     func body(content: Content) -> some View {
-        content.animation(reduceMotion ? nil : .easeInOut(duration: 0.35), value: value)
+        content.animation(reduceMotion ? nil : .easeInOut(duration: 0.3), value: value)
     }
 }
 
@@ -127,31 +115,47 @@ private struct PressEffect: ViewModifier {
     let pressed: Bool
     func body(content: Content) -> some View {
         content
-            .scaleEffect(pressed && !reduceMotion ? 0.97 : 1)
-            .opacity(pressed ? 0.88 : 1)
-            .animation(reduceMotion ? nil : .spring(duration: 0.22), value: pressed)
+            .opacity(pressed ? 0.78 : 1)
+            .animation(reduceMotion ? nil : .easeOut(duration: 0.12), value: pressed)
     }
 }
 
-/// Rounded tinted square holding an SF Symbol (experiment icons, list leading icons).
+/// Small category icon: a plain sage symbol on a faint rounded square. Used sparingly, never oversized.
 struct IconTile: View {
     let systemName: String
     var tint: Color = Palette.sage
-    @ScaledMetric(relativeTo: .body) private var side: CGFloat = 42
+    @ScaledMetric(relativeTo: .body) private var side: CGFloat = 36
     var body: some View {
         Image(systemName: systemName)
-            .font(.title3)
+            .font(.system(.subheadline, weight: .regular))
             .foregroundStyle(tint)
             .frame(width: side, height: side)
-            .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(tint.opacity(0.14)))
-            .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).strokeBorder(tint.opacity(0.25), lineWidth: 1))
+            .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Palette.cream.opacity(0.06)))
             .accessibilityHidden(true)
     }
 }
 
-/// Full-width amber banner saying sample data is on screen. Optional trailing action.
+/// Section title used between blocks: serif heading, optional quiet detail underneath.
+struct SectionTitle: View {
+    let title: String
+    var detail: String?
+    init(_ title: String, detail: String? = nil) { self.title = title; self.detail = detail }
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(title).font(.serif(.title2)).foregroundStyle(Palette.cream)
+                .accessibilityAddTraits(.isHeader)
+                .fixedSize(horizontal: false, vertical: true)
+            if let detail {
+                Text(detail).font(.subheadline).foregroundStyle(Palette.creamMuted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+    }
+}
+
+/// Full-width amber banner saying demo data is on screen. Optional trailing action.
 struct SampleNotice: View {
-    var text = "Showing sample data"
+    var text = "Showing demo data"
     var actionTitle: String?
     var action: (() -> Void)?
 
@@ -159,32 +163,30 @@ struct SampleNotice: View {
         if let action {
             Button(action: action) { content }
                 .buttonStyle(.plain)
-                .accessibilityHint("Opens Settings, where sample data can be deleted")
+                .accessibilityHint("Opens your profile, where demo data can be deleted")
         } else {
             content
         }
     }
 
     private var content: some View {
-        let shape = RoundedRectangle(cornerRadius: 16, style: .continuous)
-        return ViewThatFits(in: .horizontal) {
-            HStack(spacing: 10) {
-                Image(systemName: "testtube.2").foregroundStyle(Palette.caution).accessibilityHidden(true)
-                Text(text).font(.footnote.weight(.semibold)).foregroundStyle(Palette.caution)
-                    .fixedSize()
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 8) {
+                Image(systemName: "testtube.2").font(.caption).foregroundStyle(Palette.caution).accessibilityHidden(true)
+                Text(text).font(.footnote.weight(.medium)).foregroundStyle(Palette.caution).fixedSize()
                 Spacer(minLength: 4)
                 actionLabel
             }
             // Large Dynamic Type: stack instead of squeezing words letter by letter.
-            VStack(alignment: .leading, spacing: 6) {
-                Text(text).font(.footnote.weight(.semibold)).foregroundStyle(Palette.caution)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(text).font(.footnote.weight(.medium)).foregroundStyle(Palette.caution)
                 actionLabel
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(.horizontal, 14).padding(.vertical, 10)
-        .background(shape.fill(Palette.caution.opacity(0.10)))
-        .overlay(shape.strokeBorder(Palette.caution.opacity(0.35), lineWidth: 1))
+        .frame(minHeight: 44)
+        .background(RoundedRectangle(cornerRadius: Metrics.controlRadius, style: .continuous).fill(Palette.caution.opacity(0.09)))
         .accessibilityElement(children: .combine)
     }
 
@@ -208,6 +210,7 @@ struct HairlineDivider: View {
 
 // MARK: - Buttons
 
+/// The one filled action on a screen: solid ivory, no gradient or glow.
 struct PrimaryButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var isEnabled
     func makeBody(configuration: Configuration) -> some View {
@@ -215,19 +218,16 @@ struct PrimaryButtonStyle: ButtonStyle {
             .font(.body.weight(.semibold))
             .foregroundStyle(Palette.midnight)
             .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity, minHeight: 28)
-            .padding(.vertical, 14)
+            .frame(maxWidth: .infinity, minHeight: Metrics.controlHeight)
             .padding(.horizontal, 20)
-            .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                .fill(LinearGradient(colors: [Palette.cream, Color(red: 0.90, green: 0.85, blue: 0.76)],
-                                     startPoint: .top, endPoint: .bottom))
-                .opacity(isEnabled ? 1 : 0.35))
-            .shadow(color: Palette.cream.opacity(isEnabled ? 0.12 : 0), radius: 12, y: 4)
+            .background(RoundedRectangle(cornerRadius: Metrics.controlRadius, style: .continuous)
+                .fill(Palette.cream.opacity(isEnabled ? 1 : 0.35)))
             .pressEffect(configuration.isPressed)
             .contentShape(Rectangle())
     }
 }
 
+/// Outlined, quiet alternative. Never competes with the primary action.
 struct SecondaryButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var isEnabled
     func makeBody(configuration: Configuration) -> some View {
@@ -235,11 +235,10 @@ struct SecondaryButtonStyle: ButtonStyle {
             .font(.body.weight(.medium))
             .foregroundStyle(Palette.cream.opacity(isEnabled ? 1 : 0.5))
             .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity, minHeight: 28)
-            .padding(.vertical, 14)
+            .frame(maxWidth: .infinity, minHeight: Metrics.controlHeight)
             .padding(.horizontal, 20)
-            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Palette.surfaceRaised))
-            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(Palette.divider, lineWidth: 1))
+            .overlay(RoundedRectangle(cornerRadius: Metrics.controlRadius, style: .continuous)
+                .strokeBorder(Palette.cream.opacity(0.22), lineWidth: 1))
             .pressEffect(configuration.isPressed)
             .contentShape(Rectangle())
     }
@@ -258,7 +257,7 @@ struct LinkButtonStyle: ButtonStyle {
     }
 }
 
-/// Large selectable answer (Tired / Okay / Rested, Yes / No, option rows).
+/// Selectable answer (Tired / Okay / Rested, Yes / No / Not sure, option rows).
 struct ChoiceStyle: ButtonStyle {
     var selected: Bool
     func makeBody(configuration: Configuration) -> some View {
@@ -266,14 +265,10 @@ struct ChoiceStyle: ButtonStyle {
             .font(.body.weight(.medium))
             .foregroundStyle(selected ? Palette.midnight : Palette.cream)
             .multilineTextAlignment(.center)
-            .frame(maxWidth: .infinity, minHeight: 44)
-            .padding(.vertical, 12)
+            .frame(maxWidth: .infinity, minHeight: 48)
             .padding(.horizontal, 8)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .fill(selected ? AnyShapeStyle(Palette.cream) : AnyShapeStyle(Palette.surfaceRaised.opacity(0.85))))
-            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(selected ? Palette.sage : Palette.divider, lineWidth: selected ? 2 : 1))
-            .shadow(color: selected ? Palette.cream.opacity(0.18) : .clear, radius: 10, y: 3)
+            .background(RoundedRectangle(cornerRadius: Metrics.controlRadius, style: .continuous)
+                .fill(selected ? Palette.cream : Palette.surfaceRaised))
             .pressEffect(configuration.isPressed)
             .contentShape(Rectangle())
     }
@@ -286,48 +281,93 @@ struct Eyebrow: View {
     init(_ text: String) { self.text = text }
     var body: some View {
         Text(text)
-            .font(.caption.weight(.semibold))
+            .font(.overline)
             .textCase(.uppercase)
-            .tracking(1.2)
-            .foregroundStyle(Palette.sage)
+            .tracking(1.1)
+            .foregroundStyle(Palette.creamMuted)
             .accessibilityAddTraits(.isHeader)
     }
 }
 
-struct SourceChip: View {
-    let source: SleepSource
+/// How a night's record is labelled: Imported · Apple Health, Manual, Corrected, or Demo data.
+struct RecordChip: View {
+    let kind: RecordKind
+    init(_ night: Night) { kind = night.recordKind }
+    init(kind: RecordKind) { self.kind = kind }
     var body: some View {
-        Label(source.label, systemImage: source.symbol)
-            .font(.caption.weight(.medium))
-            .foregroundStyle(source == .sample ? Palette.caution : Palette.creamMuted)
-            .padding(.horizontal, 10).padding(.vertical, 5)
-            .background(Capsule().fill(Palette.surfaceRaised))
-            .overlay(Capsule().strokeBorder(Palette.divider, lineWidth: 1))
-            .accessibilityLabel("Source: \(source.label)")
-    }
-}
-
-struct EditedMarker: View {
-    var body: some View {
-        Label("Edited", systemImage: "pencil")
-            .font(.caption.weight(.medium))
-            .foregroundStyle(Palette.slate)
+        Label(kind.label, systemImage: kind.symbol)
             .labelStyle(.titleAndIcon)
+            .font(.caption.weight(.medium))
+            .foregroundStyle(kind == .demo ? Palette.caution : Palette.creamMuted)
+            .padding(.horizontal, 10).padding(.vertical, 5)
+            .background(Capsule().fill(Palette.cream.opacity(0.07)))
+            .accessibilityLabel("Record: \(kind.label)")
     }
 }
 
-struct SampleBadge: View {
-    var text = "Sample data"
+struct DemoBadge: View {
+    var text = "Demo data"
     var body: some View {
         Label(text, systemImage: "testtube.2")
+            .labelStyle(.titleAndIcon)
             .font(.caption.weight(.semibold))
             .foregroundStyle(Palette.caution)
             .padding(.horizontal, 10).padding(.vertical, 5)
-            .background(Capsule().strokeBorder(Palette.caution.opacity(0.6), lineWidth: 1))
+            .background(Capsule().fill(Palette.caution.opacity(0.10)))
     }
 }
 
-/// Custom screen header used on the three root tabs (serif title, optional trailing button).
+/// Small caption showing where a number comes from (dates, sources, sample size).
+struct TraceLine: View {
+    let text: String
+    init(_ text: String) { self.text = text }
+    var body: some View {
+        Label(text, systemImage: "doc.text.magnifyingglass")
+            .font(.caption).foregroundStyle(Palette.creamMuted)
+            .labelStyle(.titleAndIcon)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityLabel("Based on \(text)")
+    }
+}
+
+/// Opens the profile sheet (settings, data, membership). Quiet: a plain glyph with a 44 pt target.
+struct ProfileButton: View {
+    @Environment(AppStore.self) private var store
+    var body: some View {
+        Button { store.showProfile = true } label: {
+            Image(systemName: "person.crop.circle")
+                .font(.system(size: 24, weight: .light))
+                .foregroundStyle(Palette.creamMuted)
+                .frame(width: 44, height: 44)
+        }
+        .accessibilityLabel("Profile and settings")
+    }
+}
+
+/// Banners that sit above a screen's content: storage problems and the demo label.
+struct StatusBanners: View {
+    @Environment(AppStore.self) private var store
+    var body: some View {
+        if let issue = store.storageIssue { StorageBanner(message: issue) }
+        if store.isDemo {
+            SampleNotice(text: "Demo · \(store.data.demoScenario ?? "Demo data")", actionTitle: "Manage") { store.showProfile = true }
+        }
+    }
+}
+
+/// Root tab header: serif title, quiet subtitle, profile button; then any status banners.
+struct RootHeader: View {
+    let title: String
+    var subtitle: String?
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            ScreenHeader(title: title, subtitle: subtitle) { ProfileButton() }
+            StatusBanners()
+        }
+    }
+}
+
+/// Serif title with an optional subtitle and trailing control.
 struct ScreenHeader<Trailing: View>: View {
     let title: String
     var subtitle: String?
@@ -337,7 +377,7 @@ struct ScreenHeader<Trailing: View>: View {
         HStack(alignment: .top) {
             VStack(alignment: .leading, spacing: 6) {
                 Text(title)
-                    .font(.serif(.largeTitle))
+                    .font(.display)
                     .foregroundStyle(Palette.cream)
                     .accessibilityAddTraits(.isHeader)
                 if let subtitle {
@@ -347,7 +387,7 @@ struct ScreenHeader<Trailing: View>: View {
             Spacer(minLength: 12)
             trailing
         }
-        .padding(.top, 8)
+        .padding(.top, 4)
     }
 }
 
@@ -364,11 +404,10 @@ struct RoundIconButton: View {
     var body: some View {
         Button(action: action) {
             Image(systemName: systemName)
-                .font(.title3)
+                .font(.system(size: 20, weight: .regular))
                 .foregroundStyle(Palette.cream)
                 .frame(width: 44, height: 44)
                 .background(Circle().fill(Palette.surfaceRaised))
-                .overlay(Circle().strokeBorder(Palette.divider, lineWidth: 1))
         }
         .accessibilityLabel(label)
     }
@@ -433,9 +472,10 @@ struct ScreenScroll<Content: View>: View {
     @ViewBuilder var content: Content
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 20) { content }
-                .padding(.horizontal, 20)
-                .padding(.bottom, 32)
+            VStack(alignment: .leading, spacing: 28) { content }
+                .padding(.horizontal, Metrics.margin)
+                .padding(.top, 8)
+                .padding(.bottom, 40)
                 .frame(maxWidth: 640)
                 .frame(maxWidth: .infinity)
         }

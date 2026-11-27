@@ -1,0 +1,280 @@
+{"duration_ms":"103089","share_with_app_devs":0,"roots_installed":0,"bug_type":"202","os_version":"iPhone OS 27.0.1 (24A446)","slice_uuid":"CDE21034-5010-32BF-841C-90F864D80C8C","is_first_party":1,"incident_id":"A07406EA-B9AF-4AB0-B5EC-596526E0BFEB","timestamp":"2026-10-11 22:34:43.00 +0530","app_name":"backupd","name":"backupd"}
+Date/Time:        2026-10-11 22:32:56.468 +0530
+End time:         2026-10-11 22:34:39.557 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: A07406EA-B9AF-4AB0-B5EC-596526E0BFEB
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x186828000
+
+Command:          backupd
+Path:             /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+Resource Coalition: "com.apple.backupd"(487)
+On Behalf Of:     8 samples backupd [30188] (8 samples originated by backupd [30188])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+PID:              30188
+
+Event:            cpu usage
+Action taken:     none
+CPU:              90 seconds cpu time over 103 seconds (87% cpu average), exceeding limit of 50% cpu over 180 seconds
+CPU limit:        90s
+Limit duration:   180s
+CPU used:         90s
+CPU duration:     103s
+Duration:         103.09s
+Duration Sampled: 99.21s (event starts 3.76s before samples)
+Steps:            9 (10 gigacycles/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 9.97% (682.23 MB / 6840.47 MB)
+
+Time Since Boot:  632715s
+Time Awake Since Boot: 395864s
+Time Since Wake:  5578s
+
+Total CPU Time:   89.049s
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 10, Combined -> 1
+Free disk space:  12.90 GB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 55.11% (11022/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN@ml=100, en_IN QWERTY;ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  8  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+  8  ??? (libsystem_pthread.dylib + 4604) [0x186d631fc]
+  8  ??? (libdispatch.dylib + 86244) [0x1b532e0e4]
+  8  ??? (libdispatch.dylib + 84736) [0x1b532db00]
+  8  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+  8  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+  8  ??? (backupd + 494232) [0x102764a98]
+  8  ??? (backupd + 265228) [0x10272cc0c]
+  8  ??? (backupd + 188548) [0x10271a084]
+  7  ??? (backupd + 192688) [0x10271b0b0]
+  7  ??? (backupd + 192688) [0x10271b0b0]
+  7  ??? (backupd + 192688) [0x10271b0b0]
+  7  ??? (backupd + 192688) [0x10271b0b0]
+  7  ??? (backupd + 192652) [0x10271b08c]
+  7  ??? (backupd + 190700) [0x10271a8ec]
+  7  ??? (backupd + 290156) [0x102732d6c]
+  7  ??? (backupd + 206300) [0x10271e5dc]
+  7  ??? (backupd + 1485344) [0x102856a20]
+  7  ??? (backupd + 1486316) [0x102856dec]
+  7  ??? (backupd + 1487232) [0x102857180]
+  7  ??? (backupd + 1367492) [0x102839dc4]
+  6  ??? (backupd + 1369856) [0x10283a700]
+  6  ??? (backupd + 1378036) [0x10283c6f4]
+  5  ??? (backupd + 1379416) [0x10283cc58]
+  3  ??? (backupd + 1381752) [0x10283d578]
+  2  ??? (backupd + 1389212) [0x10283f29c]
+  2  ??? (backupd + 1489236) [0x102857954]
+  2  ??? (backupd + 1495660) [0x10285926c]
+  2  ??? (backupd + 1713536) [0x10288e580]
+  2  ??? (backupd + 1612132) [0x102875964]
+  1  ??? (libprequelite.dylib + 15800) [0x2c8f78db8]
+  1  ??? (libprequelite.dylib + 10852) [0x2c8f77a64]
+  1  ??? (libprequelite.dylib + 11140) [0x2c8f77b84]
+  1  ??? (libobjc.A.dylib + 5940) [0x186c2d734]
+
+
+Powerstats for:   backupd [30188]
+UUID:             CDE21034-5010-32BF-841C-90F864D80C8C
+Path:             /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+Resource Coalition: 8 samples "com.apple.backupd"(487)
+On Behalf Of:     8 samples backupd [30188] (8 samples originated by backupd [30188])
+Architecture:     arm64e
+Parent:           UNKNOWN [1]
+UID:              0
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        4752 KB -> 9584 KB (+4832 KB) (max 10.91 MB )
+Pageins:          223 pages
+Start time:       2026-10-11 22:33:00.223 +0530
+End time:         2026-10-11 22:34:39.434 +0530
+Num samples:      8 (89%)
+Energy:           1143.74 uWh
+Num threads:      1
+Primary state:    4 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS Background, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    8 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 8 samples on AC
+  8  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    8  ??? (libsystem_pthread.dylib + 4604) [0x186d631fc]
+      8  ??? (libdispatch.dylib + 86244) [0x1b532e0e4]
+        8  ??? (libdispatch.dylib + 84736) [0x1b532db00]
+          8  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+            8  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+              8  ??? (backupd + 494232) [0x102764a98]
+                8  ??? (backupd + 265228) [0x10272cc0c]
+                  8  ??? (backupd + 188548) [0x10271a084]
+                    7  ??? (backupd + 192688) [0x10271b0b0]
+                      7  ??? (backupd + 192688) [0x10271b0b0]
+                        7  ??? (backupd + 192688) [0x10271b0b0]
+                          7  ??? (backupd + 192688) [0x10271b0b0]
+                            7  ??? (backupd + 192652) [0x10271b08c]
+                              7  ??? (backupd + 190700) [0x10271a8ec]
+                                7  ??? (backupd + 290156) [0x102732d6c]
+                                  7  ??? (backupd + 206300) [0x10271e5dc]
+                                    7  ??? (backupd + 1485344) [0x102856a20]
+                                      7  ??? (backupd + 1486316) [0x102856dec]
+                                        7  ??? (backupd + 1487232) [0x102857180]
+                                          7  ??? (backupd + 1367492) [0x102839dc4]
+                                            6  ??? (backupd + 1369856) [0x10283a700]
+                                              6  ??? (backupd + 1378036) [0x10283c6f4]
+                                                5  ??? (backupd + 1379416) [0x10283cc58]
+                                                  3  ??? (backupd + 1381752) [0x10283d578]
+                                                    2  ??? (backupd + 1389212) [0x10283f29c]
+                                                      2  ??? (backupd + 1489236) [0x102857954]
+                                                        2  ??? (backupd + 1495660) [0x10285926c]
+                                                          2  ??? (backupd + 1713536) [0x10288e580]
+                                                            2  ??? (backupd + 1612132) [0x102875964]
+                                                              1  ??? (libprequelite.dylib + 15800) [0x2c8f78db8]
+                                                                1  ??? (libprequelite.dylib + 10852) [0x2c8f77a64]
+                                                                  1  ??? (libprequelite.dylib + 11140) [0x2c8f77b84]
+                                                                    1  ??? (libobjc.A.dylib + 5940) [0x186c2d734]
+                                                                      1  <on behalf of backupd [30188] (originated by backupd [30188])>
+                                                              1  ??? (libprequelite.dylib + 15320) [0x2c8f78bd8]
+                                                                1  ??? (libprequelite.dylib + 10876) [0x2c8f77a7c]
+                                                                  1  ??? (libprequelite.dylib + 12916) [0x2c8f78274]
+                                                                    1  ??? (libprequelite.dylib + 10684) [0x2c8f779bc]
+                                                                      1  ??? (libsqlite3.dylib + 190468) [0x1a4af4804]
+                                                                        1  ??? (libsqlite3.dylib + 234276) [0x1a4aff324]
+                                                                          1  <on behalf of backupd [30188] (originated by backupd [30188])>
+                                                    1  ??? (backupd + 1386636) [0x10283e88c]
+                                                      1  ??? (Foundation + 278356) [0x187349f54]
+                                                        1  ??? (Foundation + 146812) [0x187329d7c]
+                                                          1  ??? (CoreFoundation + 86412) [0x186e3818c]
+                                                            1  <on behalf of backupd [30188] (originated by backupd [30188])>
+                                                  2  ??? (backupd + 1381288) [0x10283d3a8]
+                                                    1  ??? (libsystem_kernel.dylib + 32548) [0x23e727f24]
+                                                      1  <on behalf of backupd [30188] (originated by backupd [30188]), Kernel mode>
+                                                    1  ??? (backupd + 161216) [0x1027135c0]
+                                                      1  ??? (backupd + 1382936) [0x10283da18]
+                                                        1  ??? (backupd + 1373384) [0x10283b4c8]
+                                                          1  ??? (CoreFoundation + 333216) [0x186e745a0]
+                                                            1  ??? (CoreFoundation + 332320) [0x186e74220]
+                                                              1  ??? (CoreServicesInternal + 3224) [0x1967a5c98]
+                                                                1  ??? (CoreServicesInternal + 5032) [0x1967a63a8]
+                                                                  1  ??? (libsystem_kernel.dylib + 24608) [0x23e726020]
+                                                                    1  <on behalf of backupd [30188] (originated by backupd [30188]), Kernel mode>
+                                                1  ??? (backupd + 1379344) [0x10283cc10]
+                                                  1  ??? (libsystem_kernel.dylib + 26788) [0x23e7268a4]
+                                                    1  <on behalf of backupd [30188] (originated by backupd [30188]), Kernel mode>
+                                            1  ??? (backupd + 1369956) [0x10283a764]
+                                              1  ??? (backupd + 1377756) [0x10283c5dc]
+                                                1  ??? (backupd + 1378036) [0x10283c6f4]
+                                                  1  ??? (backupd + 1379416) [0x10283cc58]
+                                                    1  ??? (backupd + 1381288) [0x10283d3a8]
+                                                      1  ??? (backupd + 161216) [0x1027135c0]
+                                                        1  ??? (backupd + 1382936) [0x10283da18]
+                                                          1  ??? (libobjcMsgSend.dylib + 2048) [0x18e828800]
+                                                            1  <on behalf of backupd [30188] (originated by backupd [30188])>
+                    1  ??? (backupd + 192652) [0x10271b08c]
+                      1  ??? (backupd + 190700) [0x10271a8ec]
+                        1  ??? (backupd + 290156) [0x102732d6c]
+                          1  ??? (backupd + 197544) [0x10271c3a8]
+                            1  ??? (backupd + 2103480) [0x1028ed8b8]
+                              1  ??? (backupd + 986656) [0x1027dce20]
+                                1  ??? (backupd + 1696816) [0x10288a430]
+                                  1  ??? (<280B0E38-A411-390B-9316-A698B2D59F88> + 38480) [0x103e49650]
+                                    1  ??? (CoreServices + 646196) [0x18d691c34]
+                                      1  ??? (CoreServices + 215488) [0x18d6289c0]
+                                        1  ??? (CoreServices + 152472) [0x18d619398]
+                                          1  ??? (CoreServices + 848840) [0x18d6c33c8]
+                                            1  ??? (CoreServices + 350968) [0x18d649af8]
+                                              1  ??? (CoreServicesStore + 19732) [0x20d37bd14]
+                                                1  ??? (CoreServicesStore + 18308) [0x20d37b784]
+                                                  1  ??? (CoreServicesStore + 19484) [0x20d37bc1c]
+                                                    1  ??? (CoreServices + 484816) [0x18d66a5d0]
+                                                      1  ??? (CoreServices + 151648) [0x18d619060]
+                                                        1  ??? (CoreServices + 484332) [0x18d66a3ec]
+                                                          1  ??? (<280B0E38-A411-390B-9316-A698B2D59F88> + 38980) [0x103e49844]
+                                                            1  ??? (Foundation + 3617076) [0x187679134]
+                                                              1  ??? (Foundation + 550828) [0x18738c7ac]
+                                                                1  ??? (Foundation + 578184) [0x187393288]
+                                                                  1  ??? (Foundation + 565032) [0x18738ff28]
+                                                                    1  ??? (Foundation + 586284) [0x18739522c]
+                                                                      1  ??? (Foundation + 596296) [0x187397948]
+                                                                        1  ??? (Foundation + 596872) [0x187397b88]
+                                                                          1  ??? (Foundation + 551168) [0x18738c900]
+                                                                            1  ??? (CoreFoundation + 333216) [0x186e745a0]
+                                                                              1  ??? (CoreFoundation + 332320) [0x186e74220]
+                                                                                1  ??? (CoreServicesInternal + 3224) [0x1967a5c98]
+                                                                                  1  ??? (CoreServicesInternal + 5032) [0x1967a63a8]
+                                                                                    1  ??? (libsystem_kernel.dylib + 26280) [0x23e7266a8]
+                                                                                      1  <on behalf of backupd [30188] (originated by backupd [30188]), Kernel mode>
+
+  Binary Images:
+           0x1026ec000 -                ???  backupd                 <CDE21034-5010-32BF-841C-90F864D80C8C>  /System/Library/PrivateFrameworks/MobileBackup.framework/backupd
+           0x103e40000 -                ???  ???                     <280B0E38-A411-390B-9316-A698B2D59F88>
+           0x186c2c000 -        0x186c79a57  libobjc.A.dylib         <E8CED84C-011D-3351-9180-4127735B298E>  /usr/lib/libobjc.A.dylib
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186e23000 -        0x187305777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x187306000 -        0x18843c153  Foundation              <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18d5f4000 -        0x18d840fdf  CoreServices            <51E9D14E-5DB6-374F-9908-C95386D54C0D>  /System/Library/Frameworks/CoreServices.framework/CoreServices
+           0x18e828000 -        0x18e8290cf  libobjcMsgSend.dylib    <7FD10863-AD3E-3016-86B9-6BC22C40A170>  /usr/lib/objc/libobjcMsgSend.dylib
+           0x1967a5000 -        0x1967d93d3  CoreServicesInternal    <1D53F497-EE27-33E7-ADDB-38D64629A51D>  /System/Library/PrivateFrameworks/CoreServicesInternal.framework/CoreServicesInternal
+           0x1a4ac6000 -        0x1a4c7e76f  libsqlite3.dylib        <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x20d377000 -        0x20d3ad277  CoreServicesStore       <2C67955F-EBF1-3990-8FD4-AA5181DEE5C4>  /System/Library/PrivateFrameworks/CoreServicesStore.framework/CoreServicesStore
+           0x23e720000 -        0x23e75d21b  libsystem_kernel.dylib  <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+           0x2c8f75000 -        0x2c8f85d6f  libprequelite.dylib     <69840ED5-6B3C-3219-BEBB-A3E1E90A754C>  /usr/lib/libprequelite.dylib
+
+
+Powerstats for:   wifid
+UUID:             81477960-639D-3374-9128-7671BF6B9756
+Path:             /usr/sbin/wifid
+Resource Coalition: 1 sample "com.apple.wifid"(51)
+Architecture:     arm64e
+Start time:       2026-10-11 22:34:01.125 +0530
+End time:         2026-10-11 22:34:01.125 +0530
+Num samples:      1 (11%)
+Primary state:    1 samples Non-Frontmost App, Non-Suppressed, User mode, Effective Thread QoS User Initiated, Requested Thread QoS User Interactive, Override Thread QoS Unspecified, e-core
+User Activity:    1 samples Idle, 0 samples Active
+Power Source:     0 samples on Battery, 1 samples on AC
+  1  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    1  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      1  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        1  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          1  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            1  ??? (libdispatch.dylib + 42768) [0x1b5323710]
+              1  ??? (libdispatch.dylib + 100980) [0x1b5331a74]
+                1  ??? (libdispatch.dylib + 105392) [0x1b5332bb0]
+                  1  ??? (libdispatch.dylib + 26368) [0x1b531f700]
+                    1  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                      1  ??? (libdispatch.dylib + 132916) [0x1b5339734]
+                        1  ??? (IOKit + 5636) [0x195899604]
+                          1  ??? (IOKit + 4256) [0x1958990a0]
+                            1  ??? (IO80211 + 23780) [0x28d077ce4]
+                              1  ??? (libdispatch.dylib + 74032) [0x1b532b130]
+                                1  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                                  1  ??? (IO80211 + 27840) [0x28d078cc0]
+                                    1  ??? (IO80211 + 30712) [0x28d0797f8]
+                                      1  ??? (IO80211 + 84532) [0x28d086a34]
+                                        1  ??? (IO80211 + 108708) [0x28d08c8a4]
+                                          1  ??? (wifid + 76652) [0x100566b6c]
+                                            1  ??? (wifid + 142440) [0x100576c68]
+                                              1  ??? (wifid + 146040) [0x100577a78]
+                                                1  ??? (wifid + 185716) [0x100581574]
+                                                  1  ??? (wifid + 33348) [0x10055c244]
+                                                    1  ??? (wifid + 67528) [0x1005647c8]
+                                                      1  ??? (wifid + 68680) [0x100564c48]
+                                                        1  ??? (wifid + 68992) [0x100564d80]
+                                                          1  ??? (wifid + 71884) [0x1005658cc]
+                                                            1  ??? (CoreFoundation + 71884) [0x186e348cc]
+
+  Binary Images:
+           0x100554000 -                ???  wifid                   <81477960-639D-3374-9128-7671BF6B9756>  /usr/sbin/wifid
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186e23000 -        0x187305777  CoreFoundation          <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x195898000 -        0x19595f9c3  IOKit                   <38DD6D30-4343-3F3F-8869-0938BF2CA23D>  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x28d072000 -        0x28d0d296f  IO80211                 <62EAFCDC-E8E1-3CC6-8B5A-68A552BAD6D1>  /System/Library/PrivateFrameworks/IO80211.framework/IO80211

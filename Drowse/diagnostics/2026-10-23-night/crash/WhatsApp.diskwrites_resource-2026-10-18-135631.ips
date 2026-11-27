@@ -1,0 +1,251 @@
+{"roots_installed":0,"app_name":"WhatsApp","timestamp":"2026-10-18 13:56:31.00 +0530","app_version":"26.40.77","slice_uuid":"4C4C440B-5555-3144-A1B5-1FC54C9ED59E","adam_id":"310633997","build_version":"1088046803","bundleID":"net.whatsapp.WhatsApp","duration_ms":"36678542","is_first_party":0,"share_with_app_devs":0,"bug_type":"145","os_version":"iPhone OS 27.0.1 (24A446)","distributor_id":"com.apple.AppStore","name":"WhatsApp","incident_id":"2993EC7B-28EB-456D-8CEB-88C9B01D50ED"}
+Date/Time:        2026-10-18 03:45:06.271 +0530
+End time:         2026-10-18 13:56:24.813 +0530
+OS Version:       iPhone OS 27.0.1 (Build 24A446)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 2993EC7B-28EB-456D-8CEB-88C9B01D50ED
+
+Data Source:      Microstackshots
+Shared Cache:     A757941A-CCAB-3181-9C03-10AE25FEA7B2 slid base address 0x186828000
+
+Command:          WhatsApp
+Path:             /private/var/containers/Bundle/Application/666AF8E3-D0D1-43A3-A6F1-2B53455050A1/WhatsApp.app/WhatsApp
+Identifier:       net.whatsapp.WhatsApp
+Version:          26.40.77 (1088046803)
+Adam ID:          310633997
+Is First Party:   No
+Beta Identifier:  15D45D67-368F-4A00-9F1C-761627E077AF
+Resource Coalition: "net.whatsapp.WhatsApp"(10162)
+On Behalf Of:     4 samples UNKNOWN [39] (4 samples originated by UNKNOWN [39])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+PID:              55066
+
+Event:            disk writes
+Action taken:     none
+Writes:           1073.74 MB of file backed memory dirtied over 36679 seconds (29.27 KB per second average), exceeding limit of 12.43 KB per second over 86400 seconds
+Writes limit:     1073.74 MB
+Limit duration:   86400s
+Writes caused:    1073.74 MB
+Writes duration:  36679s
+Duration:         36678.54s
+Duration Sampled: 19919.94s (event starts 16758.49s before samples)
+Steps:            18 (720 samples lost, 10.49 MB/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 9.41% (643.67 MB / 6840.47 MB)
+
+Advisory levels:  Battery -> 2, User -> 3, ThermalPressure -> 0, Combined -> 2
+Free disk space:  6181.32 MB/119.08 GB, low space threshold 150 MB
+Low Power Mode:   Enabled (for first 3131.8s of samples)
+Vnodes Available: 51.26% (10251/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN@ml=100
+OS Cryptex File Extents: 3143
+
+Heaviest stack for the target process:
+  18  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+  14  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+  14  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+  14  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+  14  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+  14  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+  14  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+  11  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+  5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8192020) [0x1108a0014]
+  5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8192216) [0x1108a00d8]
+  5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 9695484) [0x110a0f0fc]
+  5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2486300) [0x11032f01c]
+  5   ??? (Foundation + 2245316) [0x18752a2c4]
+  5   ??? (Foundation + 2440436) [0x187559cf4]
+  5   ??? (Foundation + 1361764) [0x187452764]
+  5   ??? (Foundation + 624932) [0x18739e924]
+  5   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+
+
+Powerstats for:   WhatsApp [55066]
+UUID:             4C4C440B-5555-3144-A1B5-1FC54C9ED59E
+Path:             /private/var/containers/Bundle/Application/666AF8E3-D0D1-43A3-A6F1-2B53455050A1/WhatsApp.app/WhatsApp
+Identifier:       net.whatsapp.WhatsApp
+Version:          26.40.77 (1088046803)
+Adam ID:          310633997
+Is First Party:   No
+Beta Identifier:  15D45D67-368F-4A00-9F1C-761627E077AF
+Resource Coalition: 18 samples "net.whatsapp.WhatsApp"(10162)
+On Behalf Of:     4 samples UNKNOWN [39] (4 samples originated by UNKNOWN [39])
+Architecture:     arm64
+Parent:           UNKNOWN [1]
+UID:              501
+Footprint:        217.17 MB -> 191.05 MB (-26.12 MB)
+Pageins:          22641 pages
+Start time:       2026-10-18 08:24:24.758 +0530
+End time:         2026-10-18 13:56:24.702 +0530
+Num samples:      18 (100%)
+Energy:           3128.51 uWh
+Num threads:      13
+Primary state:    15 samples Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS User Initiated, Requested Thread QoS User Initiated, Override Thread QoS Unspecified, p-core
+User Activity:    0 samples Idle, 18 samples Active
+Power Source:     16 samples on Battery, 2 samples on AC
+  18  ??? (libsystem_pthread.dylib + 2320) [0x186d62910]
+    14  ??? (libsystem_pthread.dylib + 4664) [0x186d63238]
+      14  ??? (libdispatch.dylib + 87728) [0x1b532e6b0]
+        14  ??? (libdispatch.dylib + 89228) [0x1b532ec8c]
+          14  ??? (libdispatch.dylib + 46192) [0x1b5324470]
+            14  ??? (libdispatch.dylib + 43132) [0x1b532387c]
+              14  ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                11  ??? (libdispatch.dylib + 7372) [0x1b531accc]
+                  5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8192020) [0x1108a0014]
+                    5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8192216) [0x1108a00d8]
+                      5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 9695484) [0x110a0f0fc]
+                        5   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2486300) [0x11032f01c]
+                          5   ??? (Foundation + 2245316) [0x18752a2c4]
+                            5   ??? (Foundation + 2440436) [0x187559cf4]
+                              5   ??? (Foundation + 1361764) [0x187452764]
+                                5   ??? (Foundation + 624932) [0x18739e924]
+                                  5   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                                    5   <e-core>
+                  3   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7083744) [0x1107916e0]
+                    3   ??? (Foundation + 2440436) [0x187559cf4]
+                      3   ??? (Foundation + 1361764) [0x187452764]
+                        3   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7083944) [0x1107917a8]
+                          3   ??? (libsystem_c.dylib + 55872) [0x18e735a40]
+                            2   ??? (libsystem_c.dylib + 18144) [0x18e72c6e0]
+                              2   ??? (libsystem_c.dylib + 34636) [0x18e73074c]
+                                2   ??? (libsystem_c.dylib + 56076) [0x18e735b0c]
+                                  2   ??? (libsystem_kernel.dylib + 29624) [0x23e7273b8]
+                            1   ??? (libsystem_c.dylib + 18392) [0x18e72c7d8]
+                              1   ??? (libsystem_c.dylib + 56076) [0x18e735b0c]
+                                1   ??? (libsystem_kernel.dylib + 29624) [0x23e7273b8]
+                                  1   <e-core>
+                  2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7031400) [0x110784a68]
+                    2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7034604) [0x1107856ec]
+                      2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7031508) [0x110784ad4]
+                        2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 12739536) [0x110cf63d0]
+                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7285952) [0x1107c2cc0]
+                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 15567176) [0x110fa8948]
+                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7283636) [0x1107c23b4]
+                                1   ??? (Foundation + 1458692) [0x18746a204]
+                                  1   ??? (Foundation + 2245316) [0x18752a2c4]
+                                    1   ??? (Foundation + 187388) [0x187333bfc]
+                                      1   ??? (Foundation + 624932) [0x18739e924]
+                                        1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7285352) [0x1107c2a68]
+                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7282444) [0x1107c1f0c]
+                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7283636) [0x1107c23b4]
+                                1   ??? (Foundation + 1458692) [0x18746a204]
+                                  1   ??? (Foundation + 2245316) [0x18752a2c4]
+                                    1   ??? (Foundation + 187388) [0x187333bfc]
+                                      1   ??? (Foundation + 624932) [0x18739e924]
+                                        1   ??? (libsystem_kernel.dylib + 20528) [0x23e725030]
+                  1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2224936) [0x1102ef328]
+                    1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2294152) [0x110300188]
+                      1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2323756) [0x11030752c]
+                        1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2425972) [0x110320474]
+                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2426308) [0x1103205c4]
+                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2291396) [0x1102ff6c4]
+                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2273496) [0x1102fb0d8]
+                                1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2426460) [0x11032065c]
+                                  1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2426560) [0x1103206c0]
+                                    1   ??? (libdispatch.dylib + 74032) [0x1b532b130]
+                                      1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                                        1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2426676) [0x110320734]
+                                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2426948) [0x110320844]
+                                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2427028) [0x110320894]
+                                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2290344) [0x1102ff2a8]
+                                                1   ??? (Foundation + 2164076) [0x18751656c]
+                                                  1   ??? (Foundation + 2164932) [0x1875168c4]
+                                                    1   ??? (Foundation + 1018996) [0x1873fec74]
+                                                      1   ??? (Foundation + 1018444) [0x1873fea4c]
+                                                        1   ??? (Foundation + 2172072) [0x1875184a8]
+                                                          1   ??? (Foundation + 2172124) [0x1875184dc]
+                                                            1   ??? (Foundation + 2199412) [0x18751ef74]
+                                                              1   ??? (Foundation + 2088756) [0x187503f34]
+                                                                1   ??? (Foundation + 596296) [0x187397948]
+                                                                  1   ??? (Foundation + 596872) [0x187397b88]
+                                                                    1   ??? (Foundation + 552332) [0x18738cd8c]
+                                                                      1   ??? (Foundation + 553172) [0x18738d0d4]
+                                                                        1   ??? (libsystem_kernel.dylib + 25664) [0x23e726440]
+                                                                          1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Effective Thread QoS Default, Requested Thread QoS Default>
+                2   ??? (libdispatch.dylib + 72912) [0x1b532acd0]
+                  2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 6122536) [0x1106a6c28]
+                    2   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 6123348) [0x1106a6f54]
+                      2   ??? (libsqlite3.dylib + 572232) [0x1a4b51b48]
+                        2   ??? (libsqlite3.dylib + 1233348) [0x1a4bf31c4]
+                          2   ??? (libsqlite3.dylib + 412596) [0x1a4b2abb4]
+                            2   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                              2   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Non-Frontmost App, Effective Thread QoS Default, Requested Thread QoS User Interactive>
+                                1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39]), Non-Frontmost App, Effective Thread QoS Default, Requested Thread QoS User Interactive, e-core>
+                1   ??? (CoreData + 6968) [0x18fee1b38]
+                  1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2900616) [0x110394288]
+                    1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2157700) [0x1102dec84]
+                      1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2157700) [0x1102dec84]
+                        1   ??? (WhatsApp + 10510204) [0x105975f7c]
+                          1   ??? (WhatsApp + 10510536) [0x1059760c8]
+                            1   ??? (WhatsApp + 12932168) [0x105bc5448]
+                              1   ??? (WhatsApp + 4372308) [0x10539b754]
+                                1   ??? (CoreFoundation + 20964) [0x186e281e4]
+                                  1   ??? (CoreFoundation + 20684) [0x186e280cc]
+                                    1   ??? (WhatsApp + 4374724) [0x10539c0c4]
+                                      1   ??? (WhatsApp + 4377024) [0x10539c9c0]
+                                        1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 12496580) [0x110cbaec4]
+                                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 1474480) [0x110237fb0]
+                                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8253488) [0x1108af030]
+                                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 5739988) [0x1106495d4]
+                                                1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8253932) [0x1108af1ec]
+                                                  1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 8254152) [0x1108af2c8]
+                                                    1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2780092) [0x110376bbc]
+                                                      1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2780144) [0x110376bf0]
+                                                        1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2780224) [0x110376c40]
+                                                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2101056) [0x1102d0f40]
+                                                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2112956) [0x1102d3dbc]
+                                                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2198956) [0x1102e8dac]
+                                                                1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2154764) [0x1102de10c]
+                                                                  1   ??? (libdispatch.dylib + 74032) [0x1b532b130]
+                                                                    1   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+                                                                      1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2154820) [0x1102de144]
+                                                                        1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2113220) [0x1102d3ec4]
+                                                                          1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2115912) [0x1102d4948]
+                                                                            1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2780300) [0x110376c8c]
+                                                                              1   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 2809504) [0x11037dea0]
+                                                                                1   ??? (libsqlite3.dylib + 33000) [0x1a4ace0e8]
+                                                                                  1   ??? (libsqlite3.dylib + 191240) [0x1a4af4b08]
+                                                                                    1   ??? (libsqlite3.dylib + 333292) [0x1a4b175ec]
+                                                                                      1   ??? (libsqlite3.dylib + 572232) [0x1a4b51b48]
+                                                                                        1   ??? (libsqlite3.dylib + 1233348) [0x1a4bf31c4]
+                                                                                          1   ??? (libsqlite3.dylib + 412596) [0x1a4b2abb4]
+                                                                                            1   ??? (libsqlite3.dylib + 332272) [0x1a4b171f0]
+                                                                                              1   ??? (libsystem_kernel.dylib + 27740) [0x23e726c5c]
+                                                                                                1   <on behalf of UNKNOWN [39] (originated by UNKNOWN [39])>
+    4   ??? (libsystem_pthread.dylib + 4604) [0x186d631fc]
+      4   ??? (libdispatch.dylib + 86244) [0x1b532e0e4]
+        4   ??? (libdispatch.dylib + 84320) [0x1b532d960]
+          4   ??? (libdispatch.dylib + 114612) [0x1b5334fb4]
+            4   ??? (libdispatch.dylib + 7372) [0x1b531accc]
+              4   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 7067136) [0x11078d600]
+                4   ??? (<4C4C44DD-5555-3144-A11D-00C9A3F5DE05> + 17558480) [0x11118ebd0]
+                  4   ??? (libsystem_c.dylib + 55872) [0x18e735a40]
+                    4   ??? (libsystem_c.dylib + 18392) [0x18e72c7d8]
+                      4   ??? (libsystem_c.dylib + 56076) [0x18e735b0c]
+                        4   ??? (libsystem_kernel.dylib + 29624) [0x23e7273b8]
+                          1   <e-core>
+
+  Binary Images:
+           0x104f70000 -                ???  net.whatsapp.WhatsApp 26.40.77 (1088046803) <4C4C440B-5555-3144-A1B5-1FC54C9ED59E>  /private/var/containers/Bundle/Application/666AF8E3-D0D1-43A3-A6F1-2B53455050A1/WhatsApp.app/WhatsApp
+           0x1100d0000 -                ???  ???                                         <4C4C44DD-5555-3144-A11D-00C9A3F5DE05>
+           0x186d62000 -        0x186d6e247  libsystem_pthread.dylib                     <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x186e23000 -        0x187305777  CoreFoundation                              <9426FC9A-B36C-3096-B836-D17D6744A75B>  /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+           0x187306000 -        0x18843c153  Foundation                                  <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x18e728000 -        0x18e7a8feb  libsystem_c.dylib                           <28AF3269-1C11-3E0E-A0DE-3C428D05CEE6>  /usr/lib/system/libsystem_c.dylib
+           0x18fee0000 -        0x1902bd5ff  CoreData                                    <0930254E-071E-3D30-8D40-55F94849AAC0>  /System/Library/Frameworks/CoreData.framework/CoreData
+           0x1a4ac6000 -        0x1a4c7e76f  libsqlite3.dylib                            <4246DE1C-A475-3951-AC26-C8941180588A>  /usr/lib/libsqlite3.dylib
+           0x1b5319000 -        0x1b535fd17  libdispatch.dylib                           <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x23e720000 -        0x23e75d21b  libsystem_kernel.dylib                      <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib

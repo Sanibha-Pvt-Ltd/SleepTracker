@@ -1,0 +1,26 @@
+{
+  "diskSpaceUsageMetrics" : {
+    "totalCacheFolderSize" : "1081 kB",
+    "totalDataFileCount" : 147,
+    "totalBinaryFileCount" : 484,
+    "totalBinaryFileSize" : "118886 kB",
+    "totalCloneSize" : "0 kB",
+    "totalDiskSpaceUsedSize" : "122558132 kB",
+    "totalDiskSpaceCapacity" : "128000000 kB",
+    "totalDataFileSize" : "101683 kB"
+  },
+  "timeStampEnd" : "2026-10-24 22:13:57",
+  "appVersion" : "1.0",
+  "timeStampBegin" : "2026-10-24 22:13:57",
+  "metaData" : {
+    "appBuildVersion" : "1",
+    "pid" : -1,
+    "regionFormat" : "IN",
+    "isTestFlightApp" : false,
+    "osVersion" : "iPhone OS 27.0.1 (24A446)",
+    "deviceType" : "iPhone15,4",
+    "bundleIdentifier" : "sanibha.Drowse",
+    "platformArchitecture" : "arm64e",
+    "lowPowerModeEnabled" : false
+  }
+}

@@ -1,0 +1,350 @@
+{"app_name":"HuckleberryWidget","timestamp":"2026-10-01 15:11:22.00 +0530","app_version":"0.9.309","slice_uuid":"9a6f9311-2734-3c8f-aad1-e86568edb856","adam_id":"1169136078","build_version":"0.0.2","bundleID":"com.huckleberry-labs.app.HuckleberryWidget","platform":2,"share_with_app_devs":0,"is_first_party":0,"bug_type":"309","os_version":"iPhone OS 27.0 (24A437)","roots_installed":0,"incident_id":"F01A92FD-99D8-4012-AD0A-49670057E185","name":"HuckleberryWidget"}
+{
+  "uptime" : 170000,
+  "procRole" : "unknown",
+  "version" : 2,
+  "userID" : 501,
+  "deployVersion" : 210,
+  "modelCode" : "iPhone15,4",
+  "coalitionID" : 2971,
+  "osVersion" : {
+    "isEmbedded" : true,
+    "train" : "iPhone OS 27.0",
+    "releaseType" : "User",
+    "build" : "24A437"
+  },
+  "captureTime" : "2026-10-01 15:11:21.3005 +0530",
+  "codeSigningMonitor" : 2,
+  "incident" : "F01A92FD-99D8-4012-AD0A-49670057E185",
+  "pid" : 11188,
+  "translated" : false,
+  "cpuType" : "ARM-64",
+  "procLaunch" : "2026-10-01 15:11:20.9373 +0530",
+  "procStartAbsTime" : 4246691106928,
+  "procExitAbsTime" : 4246699081953,
+  "procName" : "HuckleberryWidget",
+  "procPath" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/PlugIns\/HuckleberryWidget.appex\/HuckleberryWidget",
+  "bundleInfo" : {"CFBundleShortVersionString":"0.9.309","CFBundleVersion":"0.0.2","CFBundleIdentifier":"com.huckleberry-labs.app.HuckleberryWidget"},
+  "storeInfo" : {"itemID":"1169136078","storeCohortMetadata":"10|date=1790845200000&sf=143467&cmp=41140-or-igag-sb-mic-assist-ptg&cpr=9008&cid=284815942&app=com.apple.AppStore&pgtp=Search&pgid=SearchTopResults&prpg=SearchLanding_SearchLanding&ctxt=Search&issrch=1&imptyp=card&kind=iosSoftware&lngid=2","distributorID":"com.apple.AppStore","deviceIdentifierForVendor":"0B35BB79-5042-413F-A0D7-70EEC0142A72","softwareVersionExternalIdentifier":"892175558","applicationVariant":"1:iPhone15,4:18","thirdParty":true},
+  "parentProc" : "launchd",
+  "parentPid" : 1,
+  "coalitionName" : "com.huckleberry-labs.app.HuckleberryWidget",
+  "crashReporterKey" : "9eced7f843e69e19d0d353998e266471e5cf485e",
+  "developerMode" : 1,
+  "bootProgressRegister" : "0x20800004",
+  "wasUnlockedSinceBoot" : 1,
+  "isLocked" : 0,
+  "throttleTimeout" : 10,
+  "codeSigningID" : "com.huckleberry-labs.app.HuckleberryWidget",
+  "codeSigningTeamID" : "APU8L33GKN",
+  "codeSigningFlags" : 570450689,
+  "codeSigningValidationCategory" : 4,
+  "codeSigningTrustLevel" : 5,
+  "codeSigningAuxiliaryInfo" : 0,
+  "instructionByteStream" : {"beforePC":"ARAA1MADX9aQBYCSARAA1MADX9awBYCSARAA1MADX9bQBYCSARAA1A==","atPC":"wANf1vAFgJIBEADUwANf1hAGgJIBEADUwANf1jAGgJIBEADUwANf1g=="},
+  "bootSessionUUID" : "49A1B242-8959-4BC1-BDCA-4C11647F48F9",
+  "basebandVersion" : "4.02.04",
+  "exception" : {"codes":"0x0000000000000000, 0x0000000000000000","rawCodes":[0,0],"type":"EXC_CRASH","signal":"SIGKILL"},
+  "termination" : {"namespace":"RUNNINGBOARD","flags":6,"code":3735883980},
+  "faultingThread" : 0,
+  "threads" : [{"triggered":true,"id":2547487,"threadState":{"x":[{"value":268451845},{"value":21592279046},{"value":8589934592},{"value":49490908151808},{"value":0},{"value":49490908151808},{"value":2},{"value":4294967295},{"value":0},{"value":0},{"value":2},{"value":0},{"value":0},{"value":11523},{"value":0},{"value":0},{"value":18446744073709551569},{"value":8505259864},{"value":0},{"value":4294967295},{"value":2},{"value":49490908151808},{"value":0},{"value":49490908151808},{"value":21592279046},{"value":6128131704},{"value":8589934592},{"value":18446744073709550527},{"value":10774626304,"symbolLocation":0,"symbol":"_libkernel_string_functions"}],"flavor":"ARM_THREAD_STATE64","lr":{"value":9832657672},"cpsr":{"value":4096},"fp":{"value":6128131552},"sp":{"value":6128131472},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":9832643796,"matchesCrashFrame":1},"far":{"value":0}},"queue":"com.apple.main-thread","frames":[{"imageOffset":3284,"symbol":"mach_msg2_trap","symbolLocation":8,"imageIndex":18},{"imageOffset":17160,"symbol":"mach_msg2_internal","symbolLocation":76,"imageIndex":18},{"imageOffset":16936,"symbol":"mach_msg_overwrite","symbolLocation":424,"imageIndex":18},{"imageOffset":16500,"symbol":"mach_msg","symbolLocation":24,"imageIndex":18},{"imageOffset":242796,"symbol":"__CFRunLoopServiceMachPort","symbolLocation":136,"imageIndex":19},{"imageOffset":238648,"symbol":"__CFRunLoopRun","symbolLocation":596,"imageIndex":19},{"imageOffset":243700,"symbol":"_CFRunLoopRunSpecificWithOptions","symbolLocation":344,"imageIndex":19},{"imageOffset":138664,"symbol":"-[NSRunLoop(NSRunLoop) runMode:beforeDate:]","symbolLocation":212,"imageIndex":20},{"imageOffset":2213076,"symbol":"-[NSRunLoop(NSRunLoop) run]","symbolLocation":64,"imageIndex":20},{"imageOffset":176652,"symbol":"_xpc_objc_main","symbolLocation":484,"imageIndex":21},{"imageOffset":188288,"symbol":"_xpc_main","symbolLocation":60,"imageIndex":21},{"imageOffset":188228,"symbol":"xpc_bs_main","symbolLocation":16,"imageIndex":21},{"imageOffset":270272,"symbol":"+[BSServicesConfiguration activateXPCService]","symbolLocation":64,"imageIndex":22},{"imageOffset":539516,"symbol":"_EXRunningExtension.resume()","symbolLocation":1080,"imageIndex":23},{"imageOffset":272808,"symbol":"_EXRunningExtension.start(with:)","symbolLocation":168,"imageIndex":23},{"imageOffset":509644,"symbol":"ExtensionMain.start(with:)","symbolLocation":732,"imageIndex":23},{"imageOffset":266308,"symbol":"EXExtensionMain(_:_:)","symbolLocation":3440,"imageIndex":23},{"imageOffset":3237076,"symbol":"NSExtensionMain","symbolLocation":200,"imageIndex":20},{"imageOffset":21944,"symbol":"start","symbolLocation":6616,"imageIndex":24}]},{"id":2547493,"frames":[],"threadState":{"x":[{"value":6128693248},{"value":4883},{"value":6128156672},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6128693248},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547494,"frames":[],"threadState":{"x":[{"value":6129266688},{"value":6147},{"value":6128730112},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6129266688},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547503,"frames":[],"threadState":{"x":[{"value":6129840128},{"value":13059},{"value":6129303552},{"value":0},{"value":409603},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6129840128},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547504,"frames":[],"threadState":{"x":[{"value":6130413568},{"value":14339},{"value":6129876992},{"value":6130412416},{"value":5193732},{"value":1},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6130412400},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547505,"frames":[],"threadState":{"x":[{"value":6130987008},{"value":13827},{"value":6130450432},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6130987008},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547506,"frames":[],"threadState":{"x":[{"value":6131560448},{"value":16643},{"value":6131023872},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6131560448},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547507,"frames":[],"threadState":{"x":[{"value":6132133888},{"value":20995},{"value":6131597312},{"value":0},{"value":409604},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6132133888},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547508,"frames":[],"threadState":{"x":[{"value":6132707328},{"value":20747},{"value":6132170752},{"value":0},{"value":409603},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6132707328},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547512,"threadState":{"x":[{"value":0},{"value":0},{"value":0},{"value":2147750635},{"value":18016597532737536},{"value":0},{"value":0},{"value":35},{"value":9832666256,"symbolLocation":0,"symbol":"unlink"},{"value":7827415197746856132},{"value":0},{"value":0},{"value":10080322607733120},{"value":10062730421687148},{"value":88064},{"value":17592186044416},{"value":10},{"value":18446744072367374336},{"value":0},{"value":5506041008},{"value":0},{"value":0},{"value":5506040640},{"value":8540588424},{"value":4},{"value":1},{"value":52},{"value":1},{"value":5506526144}],"flavor":"ARM_THREAD_STATE64","lr":{"value":9832666272},"cpsr":{"value":1073745920},"fp":{"value":6133275216},"sp":{"value":6133275216},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":9832666308},"far":{"value":0}},"queue":"com.google.fira.worker","frames":[{"imageOffset":25796,"symbol":"__unlink","symbolLocation":8,"imageIndex":18},{"imageOffset":25760,"symbol":"unlink","symbolLocation":16,"imageIndex":18},{"imageOffset":375224,"imageIndex":26},{"imageOffset":265740,"imageIndex":26},{"imageOffset":264124,"imageIndex":26},{"imageOffset":262048,"imageIndex":26},{"imageOffset":93984,"imageIndex":26},{"imageOffset":235416,"imageIndex":26},{"imageOffset":190468,"symbol":"sqlite3_step","symbolLocation":956,"imageIndex":26},{"imageOffset":6729544,"imageIndex":0},{"imageOffset":6729408,"imageIndex":0},{"imageOffset":6721424,"imageIndex":0},{"imageOffset":6719760,"imageIndex":0},{"imageOffset":6716888,"imageIndex":0},{"imageOffset":6718768,"imageIndex":0},{"imageOffset":6176152,"imageIndex":0},{"imageOffset":6170864,"imageIndex":0},{"imageOffset":6133936,"imageIndex":0},{"imageOffset":6302552,"imageIndex":0},{"imageOffset":6301900,"imageIndex":0},{"imageOffset":6300248,"imageIndex":0},{"imageOffset":6300064,"imageIndex":0},{"imageOffset":6691524,"imageIndex":0},{"imageOffset":7372,"symbol":"_dispatch_call_block_and_release","symbolLocation":32,"imageIndex":27},{"imageOffset":114612,"symbol":"_dispatch_client_callout","symbolLocation":16,"imageIndex":27},{"imageOffset":43132,"symbol":"_dispatch_lane_serial_drain","symbolLocation":644,"imageIndex":27},{"imageOffset":46192,"symbol":"_dispatch_lane_invoke","symbolLocation":312,"imageIndex":27},{"imageOffset":89228,"symbol":"_dispatch_root_queue_drain_deferred_wlh","symbolLocation":248,"imageIndex":27},{"imageOffset":87728,"symbol":"_dispatch_workloop_worker_thread","symbolLocation":640,"imageIndex":27},{"imageOffset":4664,"symbol":"_pthread_wqthread","symbolLocation":292,"imageIndex":28},{"imageOffset":2320,"symbol":"start_wqthread","symbolLocation":8,"imageIndex":28}]},{"id":2547513,"frames":[],"threadState":{"x":[{"value":6133854208},{"value":19715},{"value":6133317632},{"value":0},{"value":409603},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6133854208},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547514,"frames":[],"threadState":{"x":[{"value":6134427648},{"value":17679},{"value":6133891072},{"value":6134426496},{"value":5193732},{"value":1},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6134426480},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}},{"id":2547516,"frames":[],"threadState":{"x":[{"value":6135001088},{"value":18947},{"value":6134464512},{"value":0},{"value":409603},{"value":18446744073709551615},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0},{"value":0}],"flavor":"ARM_THREAD_STATE64","lr":{"value":0},"cpsr":{"value":4096},"fp":{"value":0},"sp":{"value":6135001088},"esr":{"value":1442840704,"description":"(Syscall)"},"pc":{"value":6752200968},"far":{"value":0}}}],
+  "usedImages" : [
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4338745344,
+    "size" : 14024704,
+    "uuid" : "9a6f9311-2734-3c8f-aad1-e86568edb856",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/PlugIns\/HuckleberryWidget.appex\/HuckleberryWidget",
+    "name" : "HuckleberryWidget"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357177344,
+    "size" : 65536,
+    "uuid" : "a5d8126d-eb72-39f4-88f2-893c1dfb79f1",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/BetterCodable.framework\/BetterCodable",
+    "name" : "BetterCodable"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357423104,
+    "size" : 65536,
+    "uuid" : "38d93984-ad0b-36da-aa67-79851343d5c2",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FBLPromises.framework\/FBLPromises",
+    "name" : "FBLPromises"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357029888,
+    "size" : 32768,
+    "uuid" : "ab1ec593-4162-30a3-b4f0-1631730b551a",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseAppCheckInterop.framework\/FirebaseAppCheckInterop",
+    "name" : "FirebaseAppCheckInterop"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4362649600,
+    "size" : 1048576,
+    "uuid" : "117e5431-64b9-3dec-a363-95d26108776c",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseAuth.framework\/FirebaseAuth",
+    "name" : "FirebaseAuth"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357619712,
+    "size" : 32768,
+    "uuid" : "754829fe-bb3b-3a34-b881-3e44dbfac8e4",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseAuthInterop.framework\/FirebaseAuthInterop",
+    "name" : "FirebaseAuthInterop"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357931008,
+    "size" : 81920,
+    "uuid" : "04aee321-88de-31c2-b5a0-48455fbe46ba",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseCore.framework\/FirebaseCore",
+    "name" : "FirebaseCore"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357718016,
+    "size" : 32768,
+    "uuid" : "8a1ec0ba-f6bd-3767-8ce5-fa421d0f5b13",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseCoreExtension.framework\/FirebaseCoreExtension",
+    "name" : "FirebaseCoreExtension"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4359979008,
+    "size" : 98304,
+    "uuid" : "90ee345c-1b3b-3ce0-b6e8-54ff970906dd",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseCoreInternal.framework\/FirebaseCoreInternal",
+    "name" : "FirebaseCoreInternal"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4360339456,
+    "size" : 98304,
+    "uuid" : "3f0f57e3-a4a1-310f-a7e7-bbf12a467286",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseInstallations.framework\/FirebaseInstallations",
+    "name" : "FirebaseInstallations"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4361142272,
+    "size" : 196608,
+    "uuid" : "db13a0ee-5e39-39c9-a4f9-c2b4af5d4811",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/FirebaseSharedSwift.framework\/FirebaseSharedSwift",
+    "name" : "FirebaseSharedSwift"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4361682944,
+    "size" : 163840,
+    "uuid" : "30fdf851-9374-3f5e-99f0-23333a8796b6",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/GTMSessionFetcher.framework\/GTMSessionFetcher",
+    "name" : "GTMSessionFetcher"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4360601600,
+    "size" : 147456,
+    "uuid" : "02208fd9-ab88-37f4-98c7-ae870f814615",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/GoogleUtilities.framework\/GoogleUtilities",
+    "name" : "GoogleUtilities"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4358291456,
+    "size" : 32768,
+    "uuid" : "64357958-fbf6-3ae8-94bd-9b922e3144e3",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/KeychainSwift.framework\/KeychainSwift",
+    "name" : "KeychainSwift"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4357816320,
+    "size" : 32768,
+    "uuid" : "9342ec10-e402-3bd7-9820-d5a3802b2cac",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/RecaptchaInterop.framework\/RecaptchaInterop",
+    "name" : "RecaptchaInterop"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4365336576,
+    "size" : 196608,
+    "uuid" : "588310a2-3147-3535-b8b9-e9996d6ea7c2",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/leveldb.framework\/leveldb",
+    "name" : "leveldb"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64",
+    "base" : 4358144000,
+    "size" : 32768,
+    "uuid" : "cf29fa44-5e52-3ae8-8d87-3e2dfe20912f",
+    "path" : "\/private\/var\/containers\/Bundle\/Application\/E37536A1-C162-4EA4-A0BB-66C2FAB16B8B\/Huckleberry.app\/Frameworks\/nanopb.framework\/nanopb",
+    "name" : "nanopb"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 4359372800,
+    "size" : 49152,
+    "uuid" : "ff574c5a-1c32-369c-8b7a-e4f6eff43026",
+    "path" : "\/private\/preboot\/Cryptexes\/OS\/usr\/lib\/libobjc-trampolines.dylib",
+    "name" : "libobjc-trampolines.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 9832640512,
+    "size" : 250396,
+    "uuid" : "5a7dc6be-551b-3b29-a928-a4079a90d4d2",
+    "path" : "\/usr\/lib\/system\/libsystem_kernel.dylib",
+    "name" : "libsystem_kernel.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6752989184,
+    "size" : 5121912,
+    "uuid" : "9426fc9a-b36c-3096-b836-d17d6744a75b",
+    "path" : "\/System\/Library\/Frameworks\/CoreFoundation.framework\/CoreFoundation",
+    "name" : "CoreFoundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6758113280,
+    "size" : 18047316,
+    "uuid" : "c041f1d0-5ef1-30a3-bf96-830976173b56",
+    "path" : "\/System\/Library\/Frameworks\/Foundation.framework\/Foundation",
+    "name" : "Foundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6752587776,
+    "size" : 398512,
+    "uuid" : "2f319df2-df97-31f1-920a-ac20d14e1737",
+    "path" : "\/usr\/lib\/system\/libxpc.dylib",
+    "name" : "libxpc.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7008133120,
+    "size" : 657232,
+    "uuid" : "512cbba4-b3f3-38d7-9022-845f567e8292",
+    "path" : "\/System\/Library\/PrivateFrameworks\/BoardServices.framework\/BoardServices",
+    "name" : "BoardServices"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6864261120,
+    "size" : 1337288,
+    "uuid" : "a89ffd59-b55c-3b53-ad77-2b735657d6e2",
+    "path" : "\/System\/Library\/Frameworks\/ExtensionFoundation.framework\/ExtensionFoundation",
+    "name" : "ExtensionFoundation"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6751444992,
+    "size" : 751416,
+    "uuid" : "d3f59b02-ee07-371b-b091-3f150a078ed8",
+    "path" : "\/usr\/lib\/dyld",
+    "name" : "dyld"
+  },
+  {
+    "size" : 0,
+    "source" : "A",
+    "base" : 0,
+    "uuid" : "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7252779008,
+    "size" : 1804144,
+    "uuid" : "4246de1c-a475-3951-ac26-c8941180588a",
+    "path" : "\/usr\/lib\/libsqlite3.dylib",
+    "name" : "libsqlite3.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 7529930752,
+    "size" : 290072,
+    "uuid" : "8cdf4610-f6a5-39cb-94bf-687fe349a4be",
+    "path" : "\/usr\/lib\/system\/libdispatch.dylib",
+    "name" : "libdispatch.dylib"
+  },
+  {
+    "source" : "P",
+    "arch" : "arm64e",
+    "base" : 6752198656,
+    "size" : 49736,
+    "uuid" : "694c772a-a9f8-3ac0-9417-7c304043a771",
+    "path" : "\/usr\/lib\/system\/libsystem_pthread.dylib",
+    "name" : "libsystem_pthread.dylib"
+  }
+],
+  "sharedCache" : {
+  "base" : 6746718208,
+  "size" : 6396329984,
+  "uuid" : "56f12af8-1e70-3098-af18-4e55adc63488"
+},
+  "vmSummary" : "ReadOnly portion of Libraries: Total=2.4G resident=0K(0%) swapped_out_or_unallocated=2.4G(100%)\nWritable regions: Total=35.1M written=402K(1%) resident=402K(1%) swapped_out=0K(0%) unallocated=34.7M(99%)\n\n                                VIRTUAL   REGION \nREGION TYPE                        SIZE    COUNT (non-coalesced) \n===========                     =======  ======= \nActivity Tracing                   256K        1 \nAttributeGraph Data               1024K        1 \nDispatch Continuations            6144K        1 \nFoundation                          16K        1 \nGuard                            385.0G        1 \nMalloc                            17.2M        9 \nMalloc Guard Page                 3184K        4 \nOS Alloc Once                       32K        1 \nSQLite Page Cache                  512K        4 \nStack                             7536K       13 \nStack Guard                        208K       13 \nUntagged                          1792K        3 \n__AUTH                            9124K      817 \n__AUTH_CONST                     121.1M     1238 \n__CTF                               824        1 \n__DATA                            53.6M     1264 \n__DATA_CONST                      40.0M     1307 \n__DATA_DIRTY                      18.1M     1155 \n__FONT_DATA                        2352        1 \n__LINKEDIT                       650.6M       19 \n__OBJC_RO                        130.5M        1 \n__OBJC_RW                         3363K        1 \n__TEXT                             1.8G     1342 \n__TPRO_CONST                       132K        4 \nmapped file                       35.5M        6 \npage table in kernel               402K        1 \nshared memory                       96K        4 \n===========                     =======  ======= \nTOTAL                            387.9G     7213 \n",
+  "legacyInfo" : {
+  "threadTriggered" : {
+    "queue" : "com.apple.main-thread"
+  }
+},
+  "logWritingSignature" : "f49a9539be1f9aad4aa454baa978656cac0e95be",
+  "bug_type" : "309",
+  "roots_installed" : 0,
+  "trmStatus" : 1,
+  "sandboxProfileName" : "container",
+  "spawnFlags" : 17420,
+  "voucherInfos" : [{"originatorName":"SpringBoard","proximateName":"chronod","thread_id":2547512}],
+  "trialInfo" : {
+  "rollouts" : [
+    {
+      "rolloutId" : "682ef9612c2ae30e2f38d3a4",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000006
+    },
+    {
+      "rolloutId" : "6761d0c9df60af01adb250fb",
+      "factorPackIds" : [
+
+      ],
+      "deploymentId" : 240000009
+    }
+  ],
+  "experiments" : [
+
+  ]
+}
+}

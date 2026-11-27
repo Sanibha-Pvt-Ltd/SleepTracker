@@ -8,8 +8,6 @@ struct SleepModeView: View {
     var body: some View {
         ZStack {
             Color.black.ignoresSafeArea()
-            RadialGradient(colors: [Palette.slate.opacity(0.12), .clear], center: .top, startRadius: 0, endRadius: 420)
-                .ignoresSafeArea().accessibilityHidden(true)
 
             VStack(spacing: 28) {
                 Spacer(minLength: 20)

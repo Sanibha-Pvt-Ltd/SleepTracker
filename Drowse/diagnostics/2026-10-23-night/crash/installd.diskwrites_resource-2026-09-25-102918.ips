@@ -1,0 +1,223 @@
+{"duration_ms":"10343325","share_with_app_devs":0,"roots_installed":0,"bug_type":"145","os_version":"iPhone OS 27.0 (24A437)","slice_uuid":"1D3B805C-FC04-3BD4-8252-BE3FEDED25EC","is_first_party":1,"incident_id":"2BD688E8-4BEE-4810-A43D-7F828841A63D","timestamp":"2026-09-25 10:29:18.00 +0530","app_name":"installd","name":"installd"}
+Date/Time:        2026-09-25 07:36:51.861 +0530
+End time:         2026-09-25 10:29:15.186 +0530
+OS Version:       iPhone OS 27.0 (Build 24A437)
+Architecture:     arm64e
+Report Version:   73
+Incident Identifier: 2BD688E8-4BEE-4810-A43D-7F828841A63D
+
+Data Source:      Microstackshots
+Shared Cache:     56F12AF8-1E70-3098-AF18-4E55ADC63488 slid base address 0x19bbd4000
+Shared Cache:     56F12AF8-1E70-3098-AF18-4E55ADC63488 slid base address 0x195bd8000
+
+Command:          installd
+Path:             /usr/libexec/installd
+Resource Coalition: "com.apple.mobile.installd"(489)
+On Behalf Of:     81 samples UNKNOWN [304] (81 samples originated by nsurlsessiond [216])
+Architecture:     arm64e
+Parent:           launchd [1]
+PID:              306
+
+Event:            disk writes
+Action taken:     none
+Writes:           1073.87 MB of file backed memory dirtied over 10343 seconds (103.82 KB per second average), exceeding limit of 12.43 KB per second over 86400 seconds
+Writes limit:     1073.74 MB
+Limit duration:   86400s
+Writes caused:    1073.87 MB
+Writes duration:  10343s
+Duration:         10343.33s
+Duration Sampled: 10338.45s (event starts 4.83s before samples)
+Steps:            276 (1 samples lost, 10.49 MB/step)
+
+Hardware model:   iPhone15,4
+Active cpus:      6
+Memory size:      5.55 GB
+HW page size:     16384
+VM page size:     16384
+Shared cache residency: 10.76% (736.28 MB / 6840.33 MB)
+
+Advisory levels:  Battery -> 3, User -> 3, ThermalPressure -> 0, Combined -> 3
+Free disk space:  16.76 GB/119.08 GB, low space threshold 150 MB
+Vnodes Available: 54.90% (10980/20000, 10000 allocated, 10000 soft limit)
+Models:           none
+
+Preferred User Language: en-IN, hi-IN
+Country Code:     IN
+Keyboards:        en_IN QWERTY;ml=100, en_IN ABC-India
+OS Cryptex File Extents: 9782
+
+Heaviest stack for the target process:
+  79  ??? (libsystem_pthread.dylib + 2320) [0x19c10e910]
+  79  ??? (libsystem_pthread.dylib + 4604) [0x19c10f1fc]
+  79  ??? (libdispatch.dylib + 86244) [0x1ca6d70e4]
+  79  ??? (libdispatch.dylib + 84320) [0x1ca6d6960]
+  79  ??? (libdispatch.dylib + 114612) [0x1ca6ddfb4]
+  79  ??? (libdispatch.dylib + 7372) [0x1ca6c3ccc]
+  79  ??? (installd + 120116) [0x1044f1534]
+  79  ??? (installd + 118568) [0x1044f0f28]
+  79  ??? (installd + 206424) [0x104506658]
+  78  ??? (installd + 201880) [0x104505498]
+  78  ??? (installd + 316644) [0x1045214e4]
+  78  ??? (installd + 304552) [0x10451e5a8]
+  78  ??? (installd + 319672) [0x1045220b8]
+  78  ??? (installd + 304152) [0x10451e418]
+  78  ??? (installd + 303084) [0x10451dfec]
+  78  ??? (libParallelCompression.dylib + 56216) [0x2db989b98]
+  78  ??? (libParallelCompression.dylib + 85432) [0x2db990db8]
+  78  ??? (libParallelCompression.dylib + 284248) [0x2db9c1658]
+  77  ??? (libParallelCompression.dylib + 88400) [0x2db991950]
+  77  ??? (libParallelCompression.dylib + 58368) [0x2db98a400]
+  77  ??? (libParallelCompression.dylib + 162288) [0x2db9a39f0]
+  53  ??? (libParallelCompression.dylib + 160876) [0x2db9a346c]
+  53  ??? (libParallelCompression.dylib + 134784) [0x2db99ce80]
+  53  ??? (libParallelCompression.dylib + 283932) [0x2db9c151c]
+  53  ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+
+
+Powerstats for:   installd [306]
+UUID:             1D3B805C-FC04-3BD4-8252-BE3FEDED25EC
+Path:             /usr/libexec/installd
+Shared Cache:     56F12AF8-1E70-3098-AF18-4E55ADC63488 slid base address 0x19bbd4000
+Resource Coalition: 81 samples "com.apple.mobile.installd"(489)
+On Behalf Of:     81 samples UNKNOWN [304] (81 samples originated by nsurlsessiond [216])
+Architecture:     arm64e
+Parent:           launchd [1]
+UID:              33
+Sudden Term:      Tracked (allows idle exit)
+Footprint:        6000 KB -> 10.75 MB (+5008 KB)
+Pageins:          4334 pages
+Start time:       2026-09-25 10:28:21.021 +0530
+End time:         2026-09-25 10:29:15.139 +0530
+Num samples:      81 (29%)
+Energy:           2270.56 uWh
+Num threads:      5
+Primary state:    81 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    0 samples Idle, 81 samples Active
+Power Source:     0 samples on Battery, 81 samples on AC
+  79  ??? (libsystem_pthread.dylib + 2320) [0x19c10e910]
+    79  ??? (libsystem_pthread.dylib + 4604) [0x19c10f1fc]
+      79  ??? (libdispatch.dylib + 86244) [0x1ca6d70e4]
+        79  ??? (libdispatch.dylib + 84320) [0x1ca6d6960]
+          79  ??? (libdispatch.dylib + 114612) [0x1ca6ddfb4]
+            79  ??? (libdispatch.dylib + 7372) [0x1ca6c3ccc]
+              79  ??? (installd + 120116) [0x1044f1534]
+                79  ??? (installd + 118568) [0x1044f0f28]
+                  79  ??? (installd + 206424) [0x104506658]
+                    78  ??? (installd + 201880) [0x104505498]
+                      78  ??? (installd + 316644) [0x1045214e4]
+                        78  ??? (installd + 304552) [0x10451e5a8]
+                          78  ??? (installd + 319672) [0x1045220b8]
+                            78  ??? (installd + 304152) [0x10451e418]
+                              78  ??? (installd + 303084) [0x10451dfec]
+                                78  ??? (libParallelCompression.dylib + 56216) [0x2db989b98]
+                                  78  ??? (libParallelCompression.dylib + 85432) [0x2db990db8]
+                                    78  ??? (libParallelCompression.dylib + 284248) [0x2db9c1658]
+                                      77  ??? (libParallelCompression.dylib + 88400) [0x2db991950]
+                                        77  ??? (libParallelCompression.dylib + 58368) [0x2db98a400]
+                                          77  ??? (libParallelCompression.dylib + 162288) [0x2db9a39f0]
+                                            53  ??? (libParallelCompression.dylib + 160876) [0x2db9a346c]
+                                              53  ??? (libParallelCompression.dylib + 134784) [0x2db99ce80]
+                                                53  ??? (libParallelCompression.dylib + 283932) [0x2db9c151c]
+                                                  53  ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                                                    53  <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+                                            22  ??? (libParallelCompression.dylib + 160980) [0x2db9a34d4]
+                                              22  ??? (libParallelCompression.dylib + 134784) [0x2db99ce80]
+                                                22  ??? (libParallelCompression.dylib + 283932) [0x2db9c151c]
+                                                  22  ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                                                    22  <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+                                            2   ??? (libParallelCompression.dylib + 161036) [0x2db9a350c]
+                                              2   ??? (libParallelCompression.dylib + 134628) [0x2db99cde4]
+                                                2   ??? (libParallelCompression.dylib + 283932) [0x2db9c151c]
+                                                  2   ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                                                    2   <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+                                      1   ??? (libParallelCompression.dylib + 87928) [0x2db991778]
+                                        1   ??? (libsystem_kernel.dylib + 85048) [0x253adfc38]
+                                          1   <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+                    1   ??? (installd + 202972) [0x1045058dc]
+                      1   ??? (installd + 364128) [0x10452ce60]
+                        1   ??? (installd + 42196) [0x1044de4d4]
+                          1   ??? (StreamingZip + 74628) [0x223905384]
+                            1   ??? (StreamingZip + 61864) [0x2239021a8]
+                              1   ??? (StreamingZip + 65020) [0x223902dfc]
+                                1   ??? (StreamingZip + 40436) [0x2238fcdf4]
+                                  1   ??? (StreamingZip + 51096) [0x2238ff798]
+                                    1   ??? (libsystem_c.dylib + 55872) [0x1a3ae0a40]
+                                      1   ??? (libsystem_c.dylib + 18392) [0x1a3ad77d8]
+                                        1   ??? (libsystem_c.dylib + 56076) [0x1a3ae0b0c]
+                                          1   ??? (libsystem_kernel.dylib + 29624) [0x253ad23b8]
+                                            1   <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+  2   ??? (libsystem_pthread.dylib + 2332) [0x19c10e91c]
+    2   ??? (libsystem_pthread.dylib + 16440) [0x19c112038]
+      2   ??? (libParallelCompression.dylib + 71988) [0x2db98d934]
+        2   ??? (libdispatch.dylib + 27956) [0x1ca6c8d34]
+          2   ??? (libdispatch.dylib + 114612) [0x1ca6ddfb4]
+            2   ??? (libParallelCompression.dylib + 168116) [0x2db9a50b4]
+              2   ??? (libParallelCompression.dylib + 171460) [0x2db9a5dc4]
+                2   ??? (libParallelCompression.dylib + 171996) [0x2db9a5fdc]
+                  2   ??? (libParallelCompression.dylib + 88008) [0x2db9917c8]
+                    2   ??? (libParallelCompression.dylib + 59284) [0x2db98a794]
+                      2   ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                        2   <on behalf of UNKNOWN [304] (originated by nsurlsessiond [216])>
+
+  Binary Images:
+           0x1044d4000 -                ???  installd                     <1D3B805C-FC04-3BD4-8252-BE3FEDED25EC>  /usr/libexec/installd
+           0x19c10e000 -        0x19c11a247  libsystem_pthread.dylib      <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x1a3ad3000 -        0x1a3b53feb  libsystem_c.dylib            <28AF3269-1C11-3E0E-A0DE-3C428D05CEE6>  /usr/lib/system/libsystem_c.dylib
+           0x1ca6c2000 -        0x1ca708d17  libdispatch.dylib            <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x2238f3000 -        0x22390c24f  StreamingZip                 <19E27B90-144F-3B55-8584-A21C664B8A68>  /System/Library/PrivateFrameworks/StreamingZip.framework/StreamingZip
+           0x253acb000 -        0x253b0821b  libsystem_kernel.dylib       <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib
+           0x2db97c000 -        0x2db9e2f4b  libParallelCompression.dylib <10F4814A-FBF4-3EB5-B267-2FD4F64A6CC8>  /usr/lib/libParallelCompression.dylib
+
+
+Powerstats for:   com.apple.StreamingUnzipService
+UUID:             985289FE-C37B-3E52-8294-7DAD2F9058AA
+Path:             /System/Library/PrivateFrameworks/StreamingZip.framework/XPCServices/com.apple.StreamingUnzipService.xpc/com.apple.StreamingUnzipService
+Identifier:       com.apple.StreamingUnzipService
+Version:          1.0 (1)
+Shared Cache:     56F12AF8-1E70-3098-AF18-4E55ADC63488 slid base address 0x19bbd4000
+Resource Coalition: 22 samples "com.apple.appstored"(459)
+On Behalf Of:     22 samples UNKNOWN [282] (22 samples originated by nsurlsessiond [216])
+Architecture:     arm64e
+Pageins:          1 pages
+Start time:       2026-09-25 10:27:55.572 +0530
+End time:         2026-09-25 10:28:58.602 +0530
+Num samples:      22 (8%)
+Energy:           70.69 uWh
+Primary state:    22 samples Non-Frontmost App, Non-Suppressed, Kernel mode, Effective Thread QoS Utility, Requested Thread QoS Utility, Override Thread QoS Unspecified, e-core
+User Activity:    0 samples Idle, 22 samples Active
+Power Source:     0 samples on Battery, 22 samples on AC
+  22  ??? (libsystem_pthread.dylib + 2320) [0x19c10e910]
+    22  ??? (libsystem_pthread.dylib + 4664) [0x19c10f238]
+      22  ??? (libdispatch.dylib + 87728) [0x1ca6d76b0]
+        22  ??? (libdispatch.dylib + 89228) [0x1ca6d7c8c]
+          22  ??? (libdispatch.dylib + 46192) [0x1ca6cd470]
+            22  ??? (libdispatch.dylib + 42768) [0x1ca6cc710]
+              22  ??? (libdispatch.dylib + 130340) [0x1ca6e1d24]
+                22  ??? (libdispatch.dylib + 42768) [0x1ca6cc710]
+                  22  ??? (libdispatch.dylib + 126088) [0x1ca6e0c88]
+                    22  ??? (libdispatch.dylib + 114684) [0x1ca6ddffc]
+                      22  ??? (libxpc.dylib + 118588) [0x19c189f3c]
+                        22  ??? (libxpc.dylib + 109204) [0x19c187a94]
+                          22  ??? (Foundation + 210600) [0x19c6e56a8]
+                            22  ??? (Foundation + 210876) [0x19c6e57bc]
+                              22  ??? (Foundation + 213296) [0x19c6e6130]
+                                22  ??? (Foundation + 216788) [0x19c6e6ed4]
+                                  22  ??? (com.apple.StreamingUnzipService + 61340) [0x1045f2f9c]
+                                    22  ??? (Foundation + 187388) [0x19c6dfbfc]
+                                      22  ??? (com.apple.StreamingUnzipService + 61836) [0x1045f318c]
+                                        18  ??? (com.apple.StreamingUnzipService + 71576) [0x1045f5798]
+                                          18  ??? (com.apple.StreamingUnzipService + 18396) [0x1045e87dc]
+                                            18  ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                                              18  <on behalf of UNKNOWN [282] (originated by nsurlsessiond [216])>
+                                        4   ??? (com.apple.StreamingUnzipService + 71208) [0x1045f5628]
+                                          4   ??? (com.apple.StreamingUnzipService + 18396) [0x1045e87dc]
+                                            4   ??? (libsystem_kernel.dylib + 20528) [0x253ad0030]
+                                              4   <on behalf of UNKNOWN [282] (originated by nsurlsessiond [216])>
+
+  Binary Images:
+           0x1045e4000 -                ???  com.apple.StreamingUnzipService 1.0 (1) <985289FE-C37B-3E52-8294-7DAD2F9058AA>  /System/Library/PrivateFrameworks/StreamingZip.framework/XPCServices/com.apple.StreamingUnzipService.xpc/com.apple.StreamingUnzipService
+           0x19c10e000 -        0x19c11a247  libsystem_pthread.dylib                 <694C772A-A9F8-3AC0-9417-7C304043A771>  /usr/lib/system/libsystem_pthread.dylib
+           0x19c16d000 -        0x19c1ce4af  libxpc.dylib                            <2F319DF2-DF97-31F1-920A-AC20D14E1737>  /usr/lib/system/libxpc.dylib
+           0x19c6b2000 -        0x19d7e8153  Foundation                              <C041F1D0-5EF1-30A3-BF96-830976173B56>  /System/Library/Frameworks/Foundation.framework/Foundation
+           0x1ca6c2000 -        0x1ca708d17  libdispatch.dylib                       <8CDF4610-F6A5-39CB-94BF-687FE349A4BE>  /usr/lib/system/libdispatch.dylib
+           0x253acb000 -        0x253b0821b  libsystem_kernel.dylib                  <5A7DC6BE-551B-3B29-A928-A4079A90D4D2>  /usr/lib/system/libsystem_kernel.dylib

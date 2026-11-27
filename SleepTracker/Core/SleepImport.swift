@@ -105,7 +105,7 @@ enum HealthSleepMapper {
     }
 }
 
-// MARK: - Merging automatic nights
+// MARK: - Merging imported nights
 
 struct MergeSummary: Equatable {
     var added = 0
@@ -115,9 +115,9 @@ struct MergeSummary: Equatable {
 }
 
 enum NightMerger {
-    /// Higher wins. `nil` = never replaced automatically (the user entered or edited it).
+    /// Higher wins. `nil` = never replaced automatically (the user entered or corrected it).
     static func rank(_ n: Night) -> Int? {
-        if n.edited || n.source == .manual { return nil }
+        if n.isCorrected || n.source == .manual { return nil }
         switch n.source {
         case .sample: return 0
         case .healthKit: return n.hasAsleepData ? 3 : 1
@@ -127,9 +127,9 @@ enum NightMerger {
     }
 
     /// One night per morning. Rules:
-    /// 1. Nights you typed in or edited are never replaced.
-    /// 2. Sample nights are replaced by any real night.
-    /// 3. Apple Health with time-asleep data > microphone estimate > Apple Health time-in-bed only.
+    /// 1. Nights you typed in or corrected are never replaced (corrections keep the original values separately).
+    /// 2. Demo nights are replaced by any real night.
+    /// 3. Apple Health with time-asleep data > microphone sound estimate > Apple Health time-in-bed only.
     /// 4. A newer reading from the same source updates the old one.
     static func merge(_ incoming: [Night], into nights: inout [Night]) -> MergeSummary {
         var summary = MergeSummary()

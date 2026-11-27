@@ -1,0 +1,18 @@
+{
+  "checkpoints" : [
+    {
+      "fileSeconds" : 0,
+      "wallClock" : "2026-10-22T10:41:46Z"
+    },
+    {
+      "fileSeconds" : 60.093,
+      "wallClock" : "2026-10-22T10:42:46Z"
+    }
+  ],
+  "device" : "iPhone15,4",
+  "inputSampleRate" : 48000,
+  "nightID" : "D8497D3F-82BA-41A0-A286-D3F424EAF09D",
+  "note" : "Audio written by Drowse DEBUG evaluation recording. Silence and interruptions are not padded: use the checkpoints.",
+  "sampleRate" : 16000,
+  "started" : "2026-10-22T10:41:45Z"
+}

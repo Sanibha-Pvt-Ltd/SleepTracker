@@ -1,34 +1,123 @@
 import SwiftUI
 
+/// Sheets presented from the Tonight tab. One at a time.
+enum TonightSheet: Identifiable {
+    case journal(Day)
+    case night(UUID)
+    case editTarget(UUID)
+    case checkIn(UUID)
+
+    var id: String {
+        switch self {
+        case .journal(let d): "journal-\(d.key)"
+        case .night(let id): "night-\(id.uuidString)"
+        case .editTarget(let id): "target-\(id.uuidString)"
+        case .checkIn(let id): "checkin-\(id.uuidString)"
+        }
+    }
+}
+
 struct TonightView: View {
     @Environment(AppStore.self) private var store
-    #if DEBUG
-    @State private var showSettings = UserDefaults.standard.bool(forKey: "showSettings")
-    #else
-    @State private var showSettings = false
-    #endif
-    @State private var showNightForm = false
+    @State private var sheet: TonightSheet?
 
     var body: some View {
+        let active = store.activeExperiment
+        let progress = active.map { store.progress(for: $0) }
         NavigationStack {
             ScreenScroll {
-                ScreenHeader(title: "Tonight", subtitle: "\(greeting) · \(Fmt.longDate(store.today))") {
-                    RoundIconButton(systemName: "gearshape", label: "Settings") { showSettings = true }
+                VStack(alignment: .leading, spacing: 20) {
+                    header
+                    StatusBanners()
                 }
-                if store.hasSampleNights {
-                    SampleNotice(actionTitle: "Manage") { showSettings = true }
+                // While listening, or after the app was closed mid-night, tracking is the most urgent thing.
+                if store.sleepSession != nil { SleepTrackingCard() }
+
+                VStack(alignment: .leading, spacing: 24) {
+                    Text(heading).font(.display).foregroundStyle(Palette.cream)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityAddTraits(.isHeader)
+                    TonightHeroCard { sheet = $0 }
                 }
-                // A recording in progress (or cut short) is the most urgent thing on the screen.
-                let trackingFirst = store.recorder.isRecording || store.hasInterruptedSession
-                if trackingFirst { SleepTrackingCard() }
-                CheckInCard { showNightForm = true }
-                TonightActionCard { showNightForm = true }
-                if !trackingFirst { SleepTrackingCard() }
+
+                if let e = active, e.status == .active, let p = progress, !p.isReady {
+                    TonightProgress(experiment: e, progress: p)
+                }
+
+                MorningCard { sheet = $0 }
+
+                supporting(active: active, progress: progress)
+                HealthSyncStatus()
             }
             .toolbar(.hidden, for: .navigationBar)
         }
-        .sheet(isPresented: $showSettings) { SettingsView() }
-        .sheet(isPresented: $showNightForm) { NightFormView(editing: nil, defaultWakeDay: store.today) }
+        .sheet(item: $sheet) { item in
+            switch item {
+            case .journal(let day):
+                JournalEntryForm(entry: store.journalEntry(for: day))
+            case .night(let id):
+                NavigationStack {
+                    NightDetailView(nightID: id)
+                        .toolbar {
+                            ToolbarItem(placement: .confirmationAction) {
+                                Button("Done") { sheet = nil }
+                            }
+                        }
+                }
+            case .editTarget(let id):
+                if let e = store.experiment(id: id) {
+                    TargetEditSheet(experiment: e)
+                }
+            case .checkIn(let id):
+                CheckInSheet(experimentID: id)
+            }
+        }
+    }
+
+    /// Small date and a quiet greeting on the left, profile on the right.
+    private var header: some View {
+        HStack(alignment: .center) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(Fmt.longDate(store.today)).font(.footnote.weight(.medium)).foregroundStyle(Palette.creamMuted)
+                Text(greeting).font(.footnote).foregroundStyle(Palette.creamFaint)
+            }
+            .accessibilityElement(children: .combine)
+            Spacer()
+            ProfileButton()
+        }
+    }
+
+    private var heading: String {
+        if let e = store.activeExperiment {
+            if e.status == .paused { return "Paused for now." }
+            if store.progress(for: e).isReady { return "Your result is ready." }
+            return "A small change for tonight."
+        }
+        if store.data.baselineCollection != nil { return "Gathering your baseline." }
+        if store.needsPremiumToStart { return "Ready for what's next?" }
+        return "A small change for tonight."
+    }
+
+    /// Supporting details live below the fold: last night's habit answer, reminders, tracking, pausing.
+    @ViewBuilder private func supporting(active: Experiment?, progress: ExperimentProgress?) -> some View {
+        let showReminder = active != nil || store.data.baselineCollection != nil
+        let showPause = active?.status == .active
+        if (active != nil && progress != nil) || showReminder || store.sleepSession == nil {
+            VStack(alignment: .leading, spacing: 16) {
+                if let e = active, let p = progress, e.status == .active {
+                    LastNightQuestion(experiment: e, progress: p)
+                }
+                if showReminder { ReminderCard() }
+                if store.sleepSession == nil { SleepTrackingCard() }
+                if showPause, let e = active {
+                    Button { store.pause(e.id) } label: {
+                        Label("Pause experiment", systemImage: "pause.circle")
+                    }
+                    .buttonStyle(LinkButtonStyle())
+                    .accessibilityHint("Your history is kept. Paused days don't count toward the seven nights.")
+                }
+            }
+        }
     }
 
     private var greeting: String {
@@ -40,370 +129,184 @@ struct TonightView: View {
     }
 }
 
-// MARK: - Morning check-in
+// MARK: - Reminders
 
-struct CheckInCard: View {
+/// Evening reminder for the habit question. Only shown while an experiment or baseline collection exists.
+private struct ReminderCard: View {
     @Environment(AppStore.self) private var store
-    let onLogNight: () -> Void
-    @State private var changing = false
-    @State private var showReport = false
 
     var body: some View {
-        let day = store.today
-        let answer = store.checkIn(on: day)
-        VStack(alignment: .leading, spacing: 16) {
-            Eyebrow("Morning check-in")
-            if let answer, !changing {
-                answered(answer, day: day)
-            } else if store.hasSkippedCheckIn(on: day) && !changing {
-                HStack {
-                    Label("Check-in skipped for today", systemImage: "forward.end")
-                        .font(.subheadline).foregroundStyle(Palette.creamMuted)
-                    Spacer()
-                    Button("Answer now") { changing = true }.buttonStyle(LinkButtonStyle())
-                }
-            } else {
-                prompt(day: day, current: answer)
-            }
-        }
-        .card(raised: true)
-        .calmAnimation(answer)
-        .sensoryFeedback(.selection, trigger: answer)
-    }
-
-    private func prompt(day: Day, current: RestedLevel?) -> some View {
-        VStack(alignment: .leading, spacing: 16) {
-            Text("How rested do you feel?")
-                .font(.serif(.title2)).foregroundStyle(Palette.cream)
-                .accessibilityAddTraits(.isHeader)
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 10) { options(day: day, current: current) }
-                VStack(spacing: 10) { options(day: day, current: current) }
-            }
-            Button("Skip for now") {
-                store.skipCheckIn(on: day)
-                changing = false
-            }
-            .buttonStyle(LinkButtonStyle())
-        }
-    }
-
-    @ViewBuilder private func options(day: Day, current: RestedLevel?) -> some View {
-        ForEach(RestedLevel.allCases) { level in
-            Button {
-                store.setCheckIn(level, on: day)
-                changing = false
-            } label: {
-                VStack(spacing: 8) {
-                    Image(systemName: level.symbol).font(.title2).symbolRenderingMode(.hierarchical)
-                    Text(level.label)
-                }
-                .padding(.vertical, 6)
-            }
-            .buttonStyle(ChoiceStyle(selected: current == level))
-            .accessibilityAddTraits(current == level ? .isSelected : [])
-        }
-    }
-
-    private func answered(_ level: RestedLevel, day: Day) -> some View {
-        VStack(alignment: .leading, spacing: 18) {
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 12) {
-                    feelingLabel(level)
-                    Spacer()
-                    Button("Change") { changing = true }.buttonStyle(LinkButtonStyle())
-                }
-                VStack(alignment: .leading, spacing: 4) {
-                    feelingLabel(level)
-                    Button("Change") { changing = true }.buttonStyle(LinkButtonStyle())
+        let r = store.data.reminder
+        VStack(alignment: .leading, spacing: 14) {
+            Toggle(isOn: enabledBinding) {
+                Label {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Evening reminder").font(.body.weight(.medium)).foregroundStyle(Palette.cream)
+                        Text("A gentle nudge to answer tonight's question.")
+                            .font(.footnote).foregroundStyle(Palette.creamMuted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                } icon: {
+                    Image(systemName: "bell").foregroundStyle(Palette.sage)
                 }
             }
-            HairlineDivider()
-            lastNight(day: day)
-        }
-    }
+            .tint(Palette.sage)
+            .frame(minHeight: 44)
 
-    private func feelingLabel(_ level: RestedLevel) -> some View {
-        HStack(spacing: 12) {
-            IconTile(systemName: level.symbol, tint: Palette.cream)
-            VStack(alignment: .leading, spacing: 2) {
-                Text("You feel").font(.footnote).foregroundStyle(Palette.creamMuted)
-                Text(level.label).font(.serif(.title2)).foregroundStyle(Palette.cream)
-            }
-            .fixedSize()
-        }
-        .accessibilityElement(children: .combine)
-    }
+            if r.enabled {
+                DatePicker("Reminder time", selection: timeBinding, displayedComponents: .hourAndMinute)
+                    .font(.subheadline)
+                    .foregroundStyle(Palette.cream)
+                    .tint(Palette.sage)
+                    .environment(\.colorScheme, .dark)
+                    .frame(minHeight: 44)
 
-    @ViewBuilder private func lastNight(day: Day) -> some View {
-        if let n = store.night(wakeDay: day) {
-            let avg = store.recentAverage(before: day)
-            VStack(alignment: .leading, spacing: 12) {
-                Eyebrow("Last night")
-                HStack(alignment: .firstTextBaseline, spacing: 10) {
-                    Text(Fmt.duration(n.durationMinutes))
-                        .font(.serif(.largeTitle, weight: .semibold)).monospacedDigit().foregroundStyle(Palette.cream)
-                        .accessibilityLabel(Fmt.spokenDuration(n.durationMinutes))
-                    Text("\(Fmt.time(n.bedtime)) – \(Fmt.time(n.wakeTime))")
-                        .font(.subheadline).monospacedDigit().foregroundStyle(Palette.creamMuted)
-                }
-                if let avg { ComparisonBar(value: n.durationMinutes, reference: avg.minutes) }
-                Text(observation(n, day: day)).font(.body).foregroundStyle(Palette.cream)
-                    .fixedSize(horizontal: false, vertical: true)
-                FlowLayout {
-                    SourceChip(source: n.source)
-                    if n.edited { EditedMarker() }
-                    if let a = n.awakenings {
-                        Label(Fmt.plural(a, "awakening"), systemImage: "waveform.path.ecg")
-                            .font(.caption.weight(.medium)).foregroundStyle(Palette.creamMuted)
+                Toggle(isOn: pausedBinding) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Pause reminders").font(.subheadline).foregroundStyle(Palette.cream)
+                        Text("Your time is kept. Turn this off to hear from Tonight again.")
+                            .font(.footnote).foregroundStyle(Palette.creamMuted)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                Text(n.durationMeaning).font(.footnote).foregroundStyle(Palette.creamMuted)
-                Button("See full sleep report") { showReport = true }.buttonStyle(SecondaryButtonStyle())
-            }
-            .sheet(isPresented: $showReport) {
-                NavigationStack {
-                    NightDetailView(nightID: n.id)
-                        .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { showReport = false } } }
-                }
-            }
-        } else {
-            VStack(alignment: .leading, spacing: 10) {
-                Eyebrow("Last night")
-                Text("No night is logged for last night yet. Add it so it counts in your comparisons.")
-                    .font(.body).foregroundStyle(Palette.cream)
-                Button("Log last night", action: onLogNight).buttonStyle(SecondaryButtonStyle())
-            }
-        }
-    }
+                .tint(Palette.sage)
+                .frame(minHeight: 44)
 
-    private func observation(_ n: Night, day: Day) -> String {
-        guard let avg = store.recentAverage(before: day) else {
-            return "Log a few more nights and Tonight will show how this one compares."
-        }
-        let diff = n.durationMinutes - avg.minutes
-        let base = "your recent average of \(Fmt.duration(avg.minutes)) (\(Fmt.plural(avg.count, "night")))"
-        if abs(diff) < 15 { return "About the same as \(base)." }
-        return "\(Fmt.magnitude(diff)) \(diff > 0 ? "longer" : "shorter") than \(base)."
-    }
-}
-
-/// Last night vs. recent average on one shared track. The sentence below it carries the meaning.
-struct ComparisonBar: View {
-    let value: Int
-    let reference: Int
-    var body: some View {
-        let hi = Double(max(value, reference)) * 1.12
-        VStack(alignment: .leading, spacing: 6) {
-            GeometryReader { geo in
-                let w = geo.size.width
-                ZStack(alignment: .leading) {
-                    Capsule().fill(Palette.cream.opacity(0.08))
-                    Capsule().fill(LinearGradient(colors: [Palette.sage.opacity(0.55), Palette.sage],
-                                                  startPoint: .leading, endPoint: .trailing))
-                        .frame(width: max(8, w * Double(value) / hi))
-                    Capsule().fill(Palette.cream)
-                        .frame(width: 3, height: 18)
-                        .offset(x: w * Double(reference) / hi - 1.5)
-                }
-                .frame(height: 18)
-            }
-            .frame(height: 18)
-            HStack(spacing: 14) {
-                legend(Palette.sage, "Last night")
-                legend(Palette.cream, "Recent average")
-            }
-        }
-        .accessibilityHidden(true)
-    }
-
-    private func legend(_ c: Color, _ t: String) -> some View {
-        HStack(spacing: 6) {
-            Capsule().fill(c).frame(width: 10, height: 4)
-            Text(t).font(.caption2).foregroundStyle(Palette.creamMuted)
-        }
-    }
-}
-
-// MARK: - Primary action card
-
-struct TonightActionCard: View {
-    @Environment(AppStore.self) private var store
-    let onLogNight: () -> Void
-
-    var body: some View {
-        if let e = store.activeExperiment {
-            let p = store.progress(for: e)
-            if p.isReady {
-                ResultReadyCard(experiment: e, progress: p)
-            } else if e.status == .paused {
-                PausedCard(experiment: e, progress: p)
-            } else {
-                ActiveExperimentCard(experiment: e, progress: p)
-            }
-        } else if store.data.nights.isEmpty {
-            NoNightsCard(onLogNight: onLogNight)
-        } else {
-            ChooseExperimentCard()
-        }
-    }
-}
-
-struct ActiveExperimentCard: View {
-    @Environment(AppStore.self) private var store
-    let experiment: Experiment
-    let progress: ExperimentProgress
-
-    var body: some View {
-        let index = progress.tonightIndex ?? progress.resolved.count
-        VStack(alignment: .leading, spacing: 18) {
-            HStack(spacing: 12) {
-                IconTile(systemName: experiment.kind.symbol)
-                Eyebrow("Tonight's experiment")
-            }
-            Text(experiment.planTitle)
-                .font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
-                .fixedSize(horizontal: false, vertical: true)
-                .accessibilityAddTraits(.isHeader)
-            VStack(alignment: .leading, spacing: 10) {
-                HStack(alignment: .firstTextBaseline) {
-                    Text("Night \(index) of \(progress.slotCount)")
-                        .font(.headline).monospacedDigit().foregroundStyle(Palette.cream)
-                    Spacer()
-                    Text("\(progress.validCount) recorded")
-                        .font(.footnote).monospacedDigit().foregroundStyle(Palette.creamMuted)
-                }
-                ProgressDots(slots: progress.slots)
-                if progress.slotCount > experiment.rules.targetValidNights {
-                    Text("Extended to make up for missing nights.")
+                if store.activeExperiment?.status == .paused {
+                    Text("Reminders stay quiet while your experiment is paused.")
                         .font(.footnote).foregroundStyle(Palette.creamMuted)
                 }
             }
-            EveningQuestion(experiment: experiment, evening: store.today)
-                .padding(16)
-                .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Palette.midnight.opacity(0.45)))
-            Button {
-                store.experimentsPath = [.progress(experiment.id)]
-                store.selectedTab = .experiments
-            } label: {
-                Label("View progress", systemImage: "arrow.right").labelStyle(TrailingIconLabelStyle())
+
+            if let notice = store.reminderNotice {
+                Label(notice, systemImage: "info.circle")
+                    .font(.footnote).foregroundStyle(Palette.caution)
+                    .fixedSize(horizontal: false, vertical: true)
             }
-            .buttonStyle(LinkButtonStyle())
         }
-        .heroCard()
+        .card(padding: 18)
+        .calmAnimation(r)
+    }
+
+    private var enabledBinding: Binding<Bool> {
+        Binding(
+            get: { store.data.reminder.enabled },
+            set: { value in
+                let minutes = store.data.reminder.minutes
+                Task { await store.setReminder(enabled: value, minutes: minutes) }
+            })
+    }
+
+    private var timeBinding: Binding<Date> {
+        Binding(
+            get: { store.today.at(minutes: store.data.reminder.minutes) },
+            set: { date in
+                let enabled = store.data.reminder.enabled
+                let minutes = NightWindow.clockMinutes(date)
+                Task { await store.setReminder(enabled: enabled, minutes: minutes) }
+            })
+    }
+
+    private var pausedBinding: Binding<Bool> {
+        Binding(
+            get: { store.data.reminder.paused },
+            set: { value in Task { await store.setRemindersPaused(value) } })
     }
 }
 
-/// Title then icon ("View progress →").
-struct TrailingIconLabelStyle: LabelStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        HStack(spacing: 6) { configuration.title; configuration.icon.font(.footnote) }
-    }
-}
+// MARK: - Apple Health status
 
-struct PausedCard: View {
+private struct HealthSyncStatus: View {
     @Environment(AppStore.self) private var store
-    let experiment: Experiment
-    let progress: ExperimentProgress
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            HStack(alignment: .top, spacing: 14) {
-                IconTile(systemName: "pause.fill", tint: Palette.caution)
+        VStack(alignment: .leading, spacing: 10) {
+            if store.healthConnected && store.isSyncingHealth {
+                HStack(spacing: 10) {
+                    ProgressView().tint(Palette.sage)
+                    Text("Syncing Apple Health…").font(.footnote).foregroundStyle(Palette.creamMuted)
+                }
+                .accessibilityElement(children: .combine)
+            }
+            if let error = store.healthError {
                 VStack(alignment: .leading, spacing: 4) {
-                    Eyebrow("Paused")
-                    Text(experiment.planTitle).font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
+                    Label(error, systemImage: "exclamationmark.triangle")
+                        .font(.footnote).foregroundStyle(Palette.caution)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if store.healthConnected && !store.isSyncingHealth {
+                        Button("Try again") { Task { await store.syncHealth() } }
+                            .buttonStyle(LinkButtonStyle())
+                    }
                 }
             }
-            ProgressDots(slots: progress.slots)
-            Text("Paused days don't count. The plan picks up where you left off, and your baseline stays frozen.")
-                .font(.subheadline).foregroundStyle(Palette.creamMuted)
-            Button("Resume experiment") { store.resume(experiment.id) }.buttonStyle(PrimaryButtonStyle())
         }
-        .heroCard()
+        .calmAnimation(store.isSyncingHealth)
     }
 }
 
-struct ResultReadyCard: View {
+// MARK: - Target edit
+
+/// Changing the target mid-experiment. The change is recorded and shown on the result.
+struct TargetEditSheet: View {
     @Environment(AppStore.self) private var store
+    @Environment(\.dismiss) private var dismiss
     let experiment: Experiment
-    let progress: ExperimentProgress
+    @State private var target: Int
 
-    var body: some View {
-        let enough = progress.validCount >= experiment.rules.minValidNights
-        VStack(alignment: .leading, spacing: 16) {
-            HStack(alignment: .top, spacing: 14) {
-                IconTile(systemName: enough ? "sparkles" : "hourglass.bottomhalf.filled", tint: enough ? Palette.sage : Palette.caution)
-                Eyebrow(enough ? "Result ready" : "Window ended").padding(.top, 12)
-            }
-            Text(enough ? "Your \(experiment.kind.title.lowercased()) result is ready" : "Your experiment window has ended")
-                .font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
-            ProgressDots(slots: progress.slots)
-            Text(enough
-                 ? "\(Fmt.plural(progress.validCount, "valid night")) recorded. See how they compare with your baseline."
-                 : "Only \(Fmt.plural(progress.validCount, "valid night")) were recorded. See what can and can't be said.")
-                .font(.subheadline).foregroundStyle(Palette.creamMuted)
-            Button("See result") {
-                store.experimentsPath = [.result(experiment.id)]
-                store.selectedTab = .experiments
-            }
-            .buttonStyle(PrimaryButtonStyle())
-        }
-        .heroCard()
+    init(experiment: Experiment) {
+        self.experiment = experiment
+        _target = State(initialValue: experiment.target)
     }
-}
-
-struct NoNightsCard: View {
-    @Environment(AppStore.self) private var store
-    let onLogNight: () -> Void
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            IconTile(systemName: "moon.stars")
-            Eyebrow("Start here")
-            Text("No nights yet").font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
-            Text("Log last night's bedtime and wake time to start your baseline. Experiments compare against your own history.")
-                .font(.body).foregroundStyle(Palette.creamMuted)
-            Button("Log last night", action: onLogNight).buttonStyle(PrimaryButtonStyle())
-            Button("Preview with sample data") { Task { await store.loadSamplePreview() } }
-                .buttonStyle(SecondaryButtonStyle())
-            Text("Sample data is made up and clearly labelled. You can delete it in Settings.")
-                .font(.footnote).foregroundStyle(Palette.creamMuted)
-        }
-        .heroCard()
-    }
-}
-
-struct ChooseExperimentCard: View {
-    @Environment(AppStore.self) private var store
-
-    private var lastResult: Experiment? { store.pastExperiments.first }
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            IconTile(systemName: "flask")
-            Eyebrow("One small change")
-            Text("Choose something to test tonight")
-                .font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
-            if store.needsPremiumToStart {
-                Text("Your free experiment is complete. Running another one needs Premium. All your nights and results stay available.")
-                    .font(.body).foregroundStyle(Palette.creamMuted)
-                Button("See Premium preview") { store.showSubscriptionPreview = true }
-                    .buttonStyle(PrimaryButtonStyle())
-            } else {
-                Text("Pick one change, follow it for seven nights, and compare with your own baseline. Your first full experiment is free.")
-                    .font(.body).foregroundStyle(Palette.creamMuted)
-                Button("Choose an experiment") { store.selectedTab = .experiments }
-                    .buttonStyle(PrimaryButtonStyle())
-            }
-            if let last = lastResult {
-                Button("See last result: \(last.kind.title)") {
-                    store.experimentsPath = [.result(last.id)]
-                    store.selectedTab = .experiments
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 20) {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Eyebrow(experiment.kind.title)
+                        Text(experiment.kind.planTitle(target))
+                            .font(.serif(.title2)).foregroundStyle(Palette.cream)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text(experiment.kind.targetFieldName)
+                            .font(.subheadline.weight(.semibold)).foregroundStyle(Palette.creamMuted)
+                        TargetPicker(kind: experiment.kind, target: $target)
+                    }
+                    .card()
+                    Label("The change is recorded from today and shown on your result, so you can see when the plan changed.",
+                          systemImage: "doc.text.magnifyingglass")
+                        .font(.footnote).foregroundStyle(Palette.creamMuted)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if !experiment.targetChanges.isEmpty {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Earlier changes").font(.footnote.weight(.semibold)).foregroundStyle(Palette.sage)
+                            ForEach(Array(experiment.targetChanges.enumerated()), id: \.offset) { _, c in
+                                Text("\(Fmt.shortDate(c.day)): \(experiment.kind.targetLabel(c.from)) → \(experiment.kind.targetLabel(c.to))")
+                                    .font(.footnote).foregroundStyle(Palette.creamMuted)
+                            }
+                        }
+                    }
                 }
-                .buttonStyle(LinkButtonStyle())
+                .padding(20)
+            }
+            .background(ScreenBackground())
+            .navigationTitle("Edit target")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Cancel") { dismiss() }
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Save") {
+                        store.changeTarget(experiment.id, to: target)
+                        dismiss()
+                    }
+                    .disabled(target == experiment.target)
+                }
             }
         }
-        .heroCard()
+        .presentationDetents([.medium, .large])
     }
 }

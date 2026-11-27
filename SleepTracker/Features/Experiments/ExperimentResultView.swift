@@ -1,241 +1,367 @@
 import SwiftUI
 
+/// The comparison for one experiment: frozen for finished experiments, live ("so far") for running ones.
 struct ExperimentResultView: View {
     @Environment(AppStore.self) private var store
-    let experimentID: UUID
+    let id: UUID
+    @State private var viewed = false
 
     var body: some View {
         ScreenScroll {
-            if let e = store.experiment(id: experimentID) {
-                content(e, store.result(for: e))
+            if let e = store.experiment(id: id) {
+                ResultContent(experiment: e)
             } else {
-                Text("This experiment no longer exists.").foregroundStyle(Palette.creamMuted)
+                VStack(alignment: .leading, spacing: 12) {
+                    Text("This experiment is no longer available")
+                        .font(.serif(.title2)).foregroundStyle(Palette.cream)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityAddTraits(.isHeader)
+                    Text("It may have been deleted along with demo data or all data.").experimentBody()
+                    Button("Back to experiments") { store.experimentsPath = [] }
+                        .buttonStyle(SecondaryButtonStyle())
+                }
+                .padding(.top, 8)
             }
         }
         .navigationTitle("Result")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
+        .onAppear {
+            guard !viewed else { return }
+            viewed = true
+            store.markResultViewed(id)
+        }
+    }
+}
+
+private struct ResultContent: View {
+    @Environment(AppStore.self) private var store
+    let experiment: Experiment
+
+    var body: some View {
+        let e = experiment
+        let r = store.result(for: e)
+        let p = store.progress(for: e)
+        let inProgress = e.status.isRunning && !p.isReady && !p.canFinishEarly
+
+        VStack(alignment: .leading, spacing: 28) {
+        ResultLead(experiment: e, result: r, progress: p, inProgress: inProgress)
+        if !inProgress && (r.outcome == .insufficient || r.suggestsLongerObservation) {
+            LongerObservationNote(experiment: e, result: r)
+        }
+
+        HairlineDivider()
+        ResultComparisonSection(experiment: e, result: r, inProgress: inProgress)
+
+        HairlineDivider()
+        ResultRestfulnessSection(experiment: e, result: r)
+
+        HairlineDivider()
+        VStack(alignment: .leading, spacing: 24) {
+            ResultAdherenceSection(result: r)
+            HairlineDivider()
+            ResultMissingEntriesSection(result: r)
+            HairlineDivider()
+            ResultTargetChangesSection(experiment: e)
+            HairlineDivider()
+            ResultNotesSection(notes: store.notes(for: e))
+            HairlineDivider()
+            ResultWhyTriedSection(reasons: e.recommendationReasons)
+        }
+
+        HairlineDivider()
+        ResultLimitationsSection(experiment: e)
+
+        if !inProgress {
+            HairlineDivider()
+            ResultNextSection(experiment: e)
+        }
+        ResultActions(experiment: e, result: r, progress: p, inProgress: inProgress)
+        }
+    }
+}
+
+// MARK: - Lead
+
+/// The plain-language observation, large, with the causation caveat directly beneath it.
+private struct ResultLead: View {
+    let experiment: Experiment
+    let result: ExperimentResult
+    let progress: ExperimentProgress
+    let inProgress: Bool
+
+    private var nightLine: String {
+        if let n = progress.tonightNumber { return "Night \(n) of \(progress.slots.count)" }
+        return "\(progress.validCount) of \(progress.targetNights) usable nights so far"
     }
 
-    @ViewBuilder private func content(_ e: Experiment, _ r: ExperimentResult) -> some View {
-        let running = e.status.isRunning
-        VStack(alignment: .leading, spacing: 14) {
-            HStack(alignment: .top, spacing: 14) {
-                IconTile(systemName: outcomeSymbol(r.outcome),
-                         tint: r.outcome == .insufficient || r.outcome == .disagreement ? Palette.caution : Palette.sage)
-                VStack(alignment: .leading, spacing: 4) {
-                    Eyebrow(running ? "Result preview" : (e.status == .stopped ? "Stopped early" : "Result"))
-                    Text(e.planTitle).font(.subheadline).foregroundStyle(Palette.creamMuted)
-                }
-                Spacer(minLength: 0)
-            }
-            if e.includesSampleData { SampleBadge() }
-            Text(headline(r)).font(.serif(.title, weight: .semibold)).foregroundStyle(Palette.cream)
-                .fixedSize(horizontal: false, vertical: true)
-                .accessibilityAddTraits(.isHeader)
-            if r.outcome != .insufficient {
-                ViewThatFits(in: .horizontal) {
-                    HStack(spacing: 10) { summaryTiles(e, r) }.fixedSize(horizontal: false, vertical: true)
-                    VStack(spacing: 10) { summaryTiles(e, r) }
-                }
-            }
-            Text(detail(r, e)).font(.body).foregroundStyle(Palette.cream)
-                .fixedSize(horizontal: false, vertical: true)
-            if r.outcome == .disagreement {
-                Text("Recorded sleep and morning feelings don't agree here. With so few nights, either can be noise, so neither is the “right” answer.")
-                    .font(.subheadline).foregroundStyle(Palette.caution)
-            }
+    private var status: String {
+        switch experiment.status {
+        case .active:
+            if inProgress { return "In progress — so far" }
+            return progress.isReady ? "Result ready" : "Ready to review early"
+        case .paused: return inProgress ? "Paused — so far" : "Paused · ready to review"
+        case .completed: return "Completed"
+        case .stopped: return "Stopped early · partial comparison"
         }
-        .heroCard()
+    }
 
-        sleepCard(e, r)
-        restedCard(e, r)
-        adherenceCard(r)
-
-        VStack(alignment: .leading, spacing: 8) {
-            Label("Other changes could also explain the difference.", systemImage: "info.circle")
-                .font(.headline).foregroundStyle(Palette.cream)
-            Text("This compares your own averages. It can't show that the experiment caused any change. Not a medical device. All numbers are estimates.")
-                .font(.footnote).foregroundStyle(Palette.creamMuted)
-        }
-        .card()
-
-        if running {
-            VStack(spacing: 10) {
-                Button("Save result and finish") {
-                    store.finish(e.id)
-                }
-                .buttonStyle(PrimaryButtonStyle())
-                Text("Saving freezes this result. Nights you edit afterwards won't change it.")
-                    .font(.footnote).foregroundStyle(Palette.creamMuted)
+    var body: some View {
+        let e = experiment
+        VStack(alignment: .leading, spacing: 16) {
+            FlowLayout(spacing: 10, lineSpacing: 6) {
+                Text(status)
+                    .font(.overline).textCase(.uppercase).tracking(1.1)
+                    .foregroundStyle(result.category == .promising && !inProgress ? Palette.sage : Palette.creamMuted)
+                    .accessibilityAddTraits(.isHeader)
+                if e.includesSampleData { DemoBadge(text: "Includes demo data") }
             }
-        } else {
-            VStack(spacing: 10) {
-                if store.needsPremiumToStart {
-                    Text("Your free experiment is complete. Another needs Premium. This result and all your nights stay available.")
+
+            Text(ResultEngine.headline(result))
+                .font(.serif(.title)).foregroundStyle(Palette.cream)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(ResultEngine.causationCaveat)
+                .font(.subheadline).foregroundStyle(Palette.creamMuted)
+                .fixedSize(horizontal: false, vertical: true)
+
+            FlowLayout(spacing: 10, lineSpacing: 4) {
+                Text(e.planTitle).font(.footnote.weight(.medium)).foregroundStyle(Palette.cream)
+                if !inProgress {
+                    Label(result.category.title, systemImage: result.category.symbol)
+                        .font(.footnote)
+                        .foregroundStyle(result.category == .promising ? Palette.sage : Palette.creamMuted)
+                }
+            }
+            .padding(.top, 2)
+
+            if inProgress {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(verbatim: nightLine)
+                        .font(.headline).monospacedDigit().foregroundStyle(Palette.cream)
+                    ProgressDots(slots: progress.slots)
+                    Text("The comparison below is partial and will change as nights are added.")
                         .font(.footnote).foregroundStyle(Palette.creamMuted)
-                    Button("See Premium preview") { store.showSubscriptionPreview = true }
-                        .buttonStyle(SecondaryButtonStyle())
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                Button("Back to experiments") { store.experimentsPath = [] }.buttonStyle(PrimaryButtonStyle())
+                .padding(.top, 4)
             }
         }
+        .padding(.top, 8)
     }
+}
 
-    // MARK: Copy
+// MARK: - Insufficient / mixed
 
-    private func headline(_ r: ExperimentResult) -> String {
-        switch r.outcome {
-        case .insufficient: "Not enough nights to tell"
-        case .longer: "Recorded sleep was longer on experiment nights"
-        case .shorter: "Recorded sleep was shorter on experiment nights"
-        case .similar: "Recorded sleep was about the same"
-        case .disagreement: "Sleep time and morning feelings point different ways"
+private struct LongerObservationNote: View {
+    @Environment(AppStore.self) private var store
+    let experiment: Experiment
+    let result: ExperimentResult
+
+    private var title: String {
+        switch result.outcome {
+        case .insufficient: "Not enough usable nights to compare"
+        case .disagreement: "Mixed: sleep time and restfulness point different ways"
+        default: "Similar: no clear difference yet"
         }
     }
 
-    private func outcomeSymbol(_ o: Outcome) -> String {
-        switch o {
-        case .insufficient: "questionmark.circle"
-        case .longer: "arrow.up.right"
-        case .shorter: "arrow.down.right"
-        case .similar: "equal"
-        case .disagreement: "arrow.left.arrow.right"
-        }
-    }
-
-    @ViewBuilder private func summaryTiles(_ e: Experiment, _ r: ExperimentResult) -> some View {
-        if let d = r.durationDiffMinutes {
-            summaryTile(value: "\(d >= 0 ? "+" : "−")\(Fmt.magnitude(d))", caption: "average recorded sleep",
-                        spoken: "\(d >= 0 ? "Plus" : "Minus") \(Fmt.spokenDuration(abs(d))) average recorded sleep")
-        }
-        if let p = r.restedShareDiffPoints {
-            summaryTile(value: "\(p >= 0 ? "+" : "−")\(abs(p)) \(abs(p) == 1 ? "pt" : "pts")", caption: "rested mornings",
-                        spoken: "\(p >= 0 ? "Plus" : "Minus") \(Fmt.plural(abs(p), "percentage point")) rested mornings")
-        } else {
-            summaryTile(value: "–", caption: "too few check-ins", spoken: "Too few check-ins to compare feelings")
-        }
-    }
-
-    private func summaryTile(value: String, caption: String, spoken: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(value).font(.title2.weight(.semibold)).monospacedDigit().foregroundStyle(Palette.cream)
-            Text(caption).font(.caption).foregroundStyle(Palette.creamMuted)
-        }
-        .padding(14)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Palette.midnight.opacity(0.45)))
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(spoken)
-    }
-
-    private func detail(_ r: ExperimentResult, _ e: Experiment) -> String {
-        if r.outcome == .insufficient {
+    private var explanation: String {
+        let rules = experiment.rules
+        switch result.outcome {
+        case .insufficient:
             var parts: [String] = []
-            if r.validNights < e.rules.minValidNights {
-                parts.append("\(Fmt.plural(r.validNights, "valid experiment night")) (need at least \(e.rules.minValidNights))")
+            if result.validNights < rules.minValidNights {
+                parts.append("the experiment has \(Fmt.plural(result.validNights, "usable night")) (at least \(rules.minValidNights) needed)")
             }
-            if r.baselineNights < e.rules.minBaselineNights {
-                parts.append("\(Fmt.plural(r.baselineNights, "baseline night")) (need at least \(e.rules.minBaselineNights))")
+            if result.baselineNights < rules.minBaselineNights {
+                parts.append("the baseline has \(Fmt.plural(result.baselineNights, "usable night")) (at least \(rules.minBaselineNights) needed)")
             }
-            return "You have " + parts.joined(separator: " and ") + ". The numbers below are shown for reference only. No comparison is made."
+            let why = parts.isEmpty ? "There are too few usable nights" : parts.joined(separator: " and ").capitalizedFirst
+            return "\(why). No comparison is made; the numbers below are for reference only."
+        case .disagreement:
+            return "Recorded sleep and how rested you felt don't agree here. With a week of nights, either can be noise, so neither is the “right” answer."
+        default:
+            return "The difference in average recorded sleep is under the \(rules.similarMinutes)-minute threshold these rules use. A smaller change could still be there, or none at all."
         }
-        var s = ""
-        if let d = r.durationDiffMinutes, let a = r.averageMinutes, let b = e.baseline.averageMinutes {
-            switch r.durationVerdict {
-            case .longer: s = "Experiment nights averaged \(Fmt.magnitude(d)) longer than your baseline (\(Fmt.duration(a)) vs \(Fmt.duration(b)))."
-            case .shorter: s = "Experiment nights averaged \(Fmt.magnitude(d)) shorter than your baseline (\(Fmt.duration(a)) vs \(Fmt.duration(b)))."
-            default: s = "Experiment nights were within \(e.rules.similarMinutes) minutes of your baseline (\(Fmt.duration(a)) vs \(Fmt.duration(b)))."
-            }
-        }
-        switch r.feelingVerdict {
-        case .moreRested: s += " A larger share of check-in mornings were Rested."
-        case .fewerRested: s += " A smaller share of check-in mornings were Rested."
-        case .similar: s += " The share of Rested mornings was similar."
-        case .notEnoughCheckIns: s += " Not enough morning check-ins to compare feelings (need \(e.rules.minCheckInsPerSide) on each side)."
-        }
-        return s
     }
 
-    // MARK: Cards
+    private var canExtend: Bool {
+        (experiment.status.isRunning || experiment.status == .completed) && experiment.decision == nil
+            && (store.activeExperiment == nil || store.activeExperiment?.id == experiment.id)
+    }
 
-    private func sleepCard(_ e: Experiment, _ r: ExperimentResult) -> some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Eyebrow("Recorded sleep")
-            let scale = DurationScale.fitting(e.baseline.durations + r.durations)
-            durationRow(title: "Baseline", values: e.baseline.durations, avg: e.baseline.averageMinutes, tint: Palette.slate, range: scale)
-            durationRow(title: "Experiment", values: r.durations, avg: r.averageMinutes, tint: Palette.sage, range: scale)
-            DurationAxis(range: scale)
-            HairlineDivider()
-            if let d = r.durationDiffMinutes {
-                ValueRow(label: "Difference in average", value: "\(d >= 0 ? "+" : "−")\(Fmt.magnitude(d))")
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(title)
+                .font(.subheadline.weight(.semibold)).foregroundStyle(Palette.caution)
+                .fixedSize(horizontal: false, vertical: true)
+            Text(explanation).experimentBody()
+            if canExtend {
+                Text("Observing for longer adds \(Fmt.plural(experiment.rules.targetValidNights, "more night")) to the plan. Your baseline stays the same.")
+                    .font(.subheadline.weight(.medium)).foregroundStyle(Palette.cream)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.leading, 14)
+        .overlay(alignment: .leading) {
+            Rectangle().fill(Palette.caution.opacity(0.5)).frame(width: 2)
+        }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+private extension String {
+    var capitalizedFirst: String {
+        guard let f = first else { return self }
+        return f.uppercased() + dropFirst()
+    }
+}
+
+// MARK: - Actions
+
+/// The end of the screen: exactly one primary step, everything else secondary or a link.
+private struct ResultActions: View {
+    @Environment(AppStore.self) private var store
+    let experiment: Experiment
+    let result: ExperimentResult
+    let progress: ExperimentProgress
+    let inProgress: Bool
+    @State private var confirmStop = false
+
+    private func stoppedLine(_ e: Experiment) -> String {
+        let when = e.endedDay.map { " on \(Fmt.longDate($0))" } ?? ""
+        return "Stopped\(when). The partial comparison is kept here and in past experiments."
+    }
+
+    private var showDecisions: Bool {
+        guard experiment.decision == nil else { return false }
+        if experiment.status.isRunning { return progress.isReady || progress.canFinishEarly }
+        return experiment.status == .completed
+    }
+
+    /// Only one experiment can be active, so a finished one can't be extended while another runs.
+    private var canObserveLonger: Bool {
+        (experiment.status.isRunning || experiment.status == .completed)
+            && (store.activeExperiment == nil || store.activeExperiment?.id == experiment.id)
+    }
+
+    var body: some View {
+        let e = experiment
+        let saved = store.isObservationSaved(experimentID: e.id)
+        VStack(alignment: .leading, spacing: 12) {
+            if let d = e.decision {
+                Eyebrow("Your decision")
+                Label(d.label, systemImage: d == .continueRoutine ? "arrow.triangle.2.circlepath" : "arrow.right.circle")
+                    .font(.headline).foregroundStyle(Palette.cream)
+                if let end = e.endedDay {
+                    Text("Result saved on \(Fmt.longDate(end)). Later edits to your nights won't change it.")
+                        .font(.footnote).foregroundStyle(Palette.creamMuted)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            } else if showDecisions {
+                decisions
+            } else if e.status == .stopped {
+                Eyebrow("Stopped early")
+                Text(verbatim: stoppedLine(e))
+                    .experimentBody()
+                Button("Choose another experiment") { store.experimentsPath = [] }
+                    .buttonStyle(SecondaryButtonStyle())
+            }
+
+            if inProgress {
+                inProgressActions
             } else {
-                Text("No difference is calculated without enough nights.").font(.footnote).foregroundStyle(Palette.creamMuted)
+                saveButton(saved: saved, primary: !showDecisions)
             }
-            Text("Each dot is one night; the bar marks the average. Manual nights are logged bed-to-wake windows, not measured sleep.")
+        }
+        .padding(.top, 4)
+        .calmAnimation(saved)
+        .confirmationDialog("Stop this experiment?", isPresented: $confirmStop, titleVisibility: .visible) {
+            Button("Stop and keep what was recorded", role: .destructive) { store.stop(e.id) }
+            Button("Keep going", role: .cancel) {}
+        } message: {
+            Text("The nights so far stay in your Journal, and this partial comparison is kept under Past experiments.")
+        }
+    }
+
+    @ViewBuilder private func saveButton(saved: Bool, primary: Bool) -> some View {
+        let button = Button {
+            store.saveObservation(for: experiment.id)
+        } label: {
+            Label {
+                Text(verbatim: saved ? "Saved to Insights" : "Save this observation")
+            } icon: {
+                Image(systemName: saved ? "checkmark" : "bookmark")
+            }
+        }
+        .disabled(saved)
+        .accessibilityHint(saved ? "" : "Keeps this result, with its dates and sources, in Insights")
+        if saved {
+            button.buttonStyle(SecondaryButtonStyle())
+        } else if primary {
+            button.buttonStyle(PrimaryButtonStyle())
+        } else {
+            button.buttonStyle(LinkButtonStyle())
+        }
+    }
+
+    @ViewBuilder private var decisions: some View {
+        let e = experiment
+        let highlightLonger = result.suggestsLongerObservation && canObserveLonger
+        Eyebrow("What next?")
+        if e.status.isRunning && !progress.isReady && progress.canFinishEarly {
+            Text("You have \(Fmt.plural(progress.validCount, "usable night")): enough to decide now, or keep going until \(progress.targetNights).")
+                .experimentBody()
+        }
+        if highlightLonger {
+            observeButton(primary: true)
+            continueButton(primary: false)
+        } else {
+            continueButton(primary: true)
+            if canObserveLonger { observeButton(primary: false) }
+        }
+        Button("Choose another experiment") {
+            store.decide(e.id, .chooseAnother)
+            store.experimentsPath = []
+        }
+        .buttonStyle(SecondaryButtonStyle())
+        if !canObserveLonger {
+            Text("Another experiment is running, so this one can't be extended right now.")
                 .font(.footnote).foregroundStyle(Palette.creamMuted)
+                .fixedSize(horizontal: false, vertical: true)
         }
-        .card()
+        Text("Continuing or choosing another saves this result as it is now. Observing for longer adds \(e.rules.targetValidNights) more nights with the same baseline.")
+            .font(.footnote).foregroundStyle(Palette.creamMuted)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
-    private func durationRow(title: String, values: [Int], avg: Int?, tint: Color, range: ClosedRange<Int>) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Palette.cream)
-                Spacer()
-                Text(avg.map(Fmt.duration) ?? "–").font(.title3.weight(.semibold)).monospacedDigit().foregroundStyle(Palette.cream)
-            }
-            Text(Fmt.plural(values.count, "night")).font(.footnote).monospacedDigit().foregroundStyle(Palette.creamMuted)
-            DurationDotStrip(values: values, range: range, tint: tint)
+    @ViewBuilder private func continueButton(primary: Bool) -> some View {
+        let button = Button {
+            store.decide(experiment.id, .continueRoutine)
+        } label: {
+            Label("Continue this routine", systemImage: "arrow.triangle.2.circlepath")
         }
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(title)
-        .accessibilityValue(avg.map { "Average \(Fmt.spokenDuration($0)) across \(Fmt.plural(values.count, "night"))" } ?? "No nights")
+        if primary { button.buttonStyle(PrimaryButtonStyle()) } else { button.buttonStyle(SecondaryButtonStyle()) }
     }
 
-    private func restedCard(_ e: Experiment, _ r: ExperimentResult) -> some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Eyebrow("Rested mornings")
-            restedRow(title: "Baseline", levels: e.baseline.checkIns)
-            restedRow(title: "Experiment", levels: r.checkIns)
-            HairlineDivider()
-            if let p = r.restedShareDiffPoints {
-                ValueRow(label: "Difference in rested share", value: "\(p >= 0 ? "+" : "−")\(abs(p)) points")
-            }
-            let missing = max(0, r.resolvedEvenings - r.checkIns.count)
-            Text("Only mornings with a check-in are counted, so each side has its own total.\(missing > 0 ? " \(Fmt.plural(missing, "experiment morning")) had no check-in." : "")")
-                .font(.footnote).foregroundStyle(Palette.creamMuted)
+    @ViewBuilder private func observeButton(primary: Bool) -> some View {
+        let button = Button {
+            store.observeLonger(experiment.id)
+        } label: {
+            Label("Observe for longer", systemImage: "calendar.badge.plus")
         }
-        .card()
+        if primary {
+            button.buttonStyle(PrimaryButtonStyle()).accessibilityHint("Suggested for this result")
+        } else {
+            button.buttonStyle(SecondaryButtonStyle())
+        }
     }
 
-    private func restedRow(title: String, levels: [RestedLevel]) -> some View {
-        let rested = levels.filter { $0 == .rested }.count
-        let text = levels.isEmpty ? "No check-ins" : "\(rested) of \(levels.count) check-ins Rested"
-        return VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .firstTextBaseline) {
-                Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Palette.cream)
-                Spacer()
-                Text(levels.isEmpty ? "–" : Fmt.percent(rested, of: levels.count))
-                    .font(.title3.weight(.semibold)).monospacedDigit().foregroundStyle(Palette.cream)
-            }
-            Text(text).font(.footnote).monospacedDigit().foregroundStyle(Palette.creamMuted)
-            CheckInDots(levels: levels)
-        }
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(title)
-        .accessibilityValue(text)
-    }
-
-    private func adherenceCard(_ r: ExperimentResult) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Eyebrow("Plan adherence")
-            ValueRow(label: "Followed the plan", value: "\(r.adherenceYes)")
-            ValueRow(label: "Didn't follow the plan", value: "\(r.adherenceNo)")
-            ValueRow(label: "No answer", value: "\(r.adherenceUnanswered)")
-            Text("Recorded separately. Every valid night is included above, whatever you answered.")
-                .font(.footnote).foregroundStyle(Palette.creamMuted)
-        }
-        .card()
+    @ViewBuilder private var inProgressActions: some View {
+        Button("Go to Tonight") { store.selectedTab = .tonight }
+            .buttonStyle(PrimaryButtonStyle())
+        Button("Stop experiment", role: .destructive) { confirmStop = true }
+            .buttonStyle(LinkButtonStyle())
+            .accessibilityHint("Asks for confirmation first")
     }
 }

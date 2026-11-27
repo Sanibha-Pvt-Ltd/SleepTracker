@@ -1,97 +1,88 @@
-# Tonight (working name)
+# Tonight — Sleep Detective
 
-> Stop tracking bad sleep. Start testing what helps.
+**Better sleep starts tonight.** A native SwiftUI iOS app that helps people answer: *what should I try tonight, and what happened when I tried it?*
 
-A native SwiftUI prototype: turn existing sleep history into one small change to try tonight, guide one seven-night experiment at a time, then compare recorded sleep and morning feelings with your own baseline. **Not a medical device. All numbers are estimates.**
+Loop: understand your baseline → choose one small habit change → observe seven nights → review results → decide what to try next.
+
+Not a medical device. No sleep score, no diagnosis, no streaks.
 
 ## Run it
 
-1. Open `SleepTracker.xcodeproj` in Xcode 26 or later (project targets iOS 27, SwiftUI, no third-party packages).
-2. Pick an iPhone simulator (or a device with your own signing team) and press Run.
-3. First launch shows onboarding. Later launches open the three tabs: **Tonight**, **Experiments**, **Nights**.
+Open `SleepTracker.xcodeproj` in Xcode and run the **SleepTracker** scheme on an iPhone simulator or device (iOS 26).
 
-To explore every state quickly: **Tonight → gear → Sample scenarios**, then pick one.
+- The shared scheme attaches `Config/Tonight.storekit`, so plans and test prices load when run **from Xcode**. Launching the built app any other way (e.g. `simctl launch`) shows the paywall's "Plans couldn't be loaded" state, by design.
+- Demo scenarios: Profile (top-right button) → Demo scenarios: **New user**, **Experiment in progress**, **Completed experiment**. Demo records are labelled "Demo data" everywhere and can be deleted in Profile → Your data.
+- Debug launch arguments (compiled out of release builds): `-scenario newUser|inProgress|completed`, `-tab experiments|journal|insights`, `-route result|detail|past` (with `-kind caffeine`), `-showProfile 1`, `-showPaywall 1`, `-connectHealth 1`, `-onboardingStep 0…6`, `-checkIn rested`, `-freshStart 1`, `-fakeSession 1` (synthetic interrupted recording, numbers only), `-finishFakeSession 1`, `-showSleepMode 1`, `-startSleepSession 1`.
 
-| Scenario | What you see |
+## Design system
+
+`Theme/Theme.swift` holds every token: `Palette` (#11191B midnight ground, #F4EFE5 ivory text, #ACC3AE sage accent, #1B2527 surface, muted secondary and faint tertiary text), `Metrics` (24 pt margin, radii, 52 pt controls), serif for key headings only (`.display`, `.serif(.title2)`) with sans for everything else, flat `.card()` and one `.heroCard()` per screen, and one filled `PrimaryButtonStyle` per screen. `Features/Shared/AppTabBar.swift` is the compact bottom navigation. No gradients, glows or shadows. Checked on iPhone 17e (narrow) and iPhone 18 Pro Max (wide).
+
+## Tests
+
+`SleepTrackerUITests/JourneyTests.swift` taps through the real UI on the simulator: new user → onboarding → baseline collection → log a night → relaunch (data persists); active experiment → habit check-in → pause → resume → relaunch; completed experiment → result → decision → next suggestion → Insights; one record per morning. Run with `xcodebuild test -scheme SleepTracker -destination 'platform=iOS Simulator,name=<device>'`.
+
+## Navigation
+
+Four tabs, with Profile (settings, data, membership) behind the person button on each:
+
+| Tab | What it does |
 |---|---|
-| Empty | No nights, no experiments |
-| Experiment in progress | Caffeine cutoff, "Night 3 of 7", evening question |
-| Experiment paused | Paused card, Resume |
-| Result ready | Seven valid nights, "See result" |
-| Completed results | Longer/similar/disagreement results in Past experiments; free experiment used, so starting another shows the Premium preview |
-| Insufficient data | 14 evenings, 4 valid nights → "Not enough nights to tell" |
+| Tonight | Microphone sleep tracking (Start sleep tracking → dim Sleep mode → "I'm awake: save my night"; recovery card if the app was closed mid-night). One clear action ("Tonight's experiment: try your 2 PM caffeine cutoff."), editable target, seven-night progress, habit question (Yes / No / Not sure), optional reminder (can be paused), morning "How rested do you feel?", small morning summary vs your recent baseline. Baseline collection and "result ready" states. |
+| Experiments | Library of five experiments (bedtime consistency, caffeine timing, evening screens, bedroom environment, wind-down), ordered by explicit rules with the reasons shown. Detail: question explored, why it may be worth observing, target, seven planned nights, daily check-in, comparable outcomes, limitations. Result screen and past experiments. |
+| Journal | Manual diary: bedtime, wake time (nights across midnight resolved automatically), estimated time asleep separate from time in bed, optional awake time, how rested, adherence, short note. Corrections to imported nights keep the original values. |
+| Insights | Finished experiments grouped as promising / unclear / not enough data, simple trends, saved observations, all traceable to dates, sources and number of nights. Gentle guidance only when tiredness or short sleep persists. |
 
-Loading a scenario replaces local data. All scenario data is `source = .sample` and labelled "Sample data" in the UI. Settings → Delete sample data removes it (and any experiment built on it). Settings → Delete all my data wipes everything.
+## Rules (explicit and configurable)
 
-Debug builds also accept launch arguments (`-scenario active -tab experiments -route result -showSettings 1 -showNightForm 1 -checkIn rested -freshStart 1 -samplePreview 1 -onboardingStep 4 -openLatestNight 1 -fakeSession 1 -finishFakeSession 1 -showSleepMode 1 -startSleepSession 1 -connectHealth 1`), used for screenshots. They're compiled out of release builds.
+- **One night per morning.** Records are keyed by wake day; a second record for the same morning is refused and the user is pointed to the existing one, so nothing is counted twice.
+- **Sources and labels.** Imported · Apple Health, Sound estimate · iPhone, Manual, Corrected, Demo data. Priority for one morning: manual/corrected (never replaced) > Apple Health with time asleep > sound estimate > Apple Health time in bed only > demo. Correcting an imported night stores the original values (`Night.imported`), labels it Corrected, and can be undone.
+- **Three counts, kept distinct.** *Elapsed* = plan evenings whose morning has arrived (paused days excluded). *Logged* = of those, mornings with any record. *Usable* = of those, records inside 2–16 h, the only ones compared. Logged-but-unusable and no-record nights are explained separately.
+- **Baseline and experiment nights never overlap.** Baseline = mornings up to and including the start day, frozen at start; experiment nights = mornings after. The Journal labels each night "Baseline for…" or "Experiment night N".
+- **Overnight times** are read as the shorter of "earlier on the wake day" or "the evening before" (11 PM→7 AM = 8 h, 1:30 AM→8 AM = 6.5 h).
+- **Observe for longer** adds 7 planned nights; days between finishing and extending are not counted.
+- **Storage problems** (can't save, or an unreadable saved file kept aside) show a banner on every tab.
+- **Baseline.** Usable nights (2–16 h) in the 14 mornings up to the start day, frozen when the experiment starts. Fewer than 5 → a baseline collection period starts first; the planned experiment begins once there are enough.
+- **Result.** At least 5 usable experiment nights and 5 baseline nights, else "Not enough data". Within ±20 min = similar. Restfulness is compared separately (needs 3 check-ins per side; ±15 points). Sleep and restfulness pointing different ways = mixed. Missing nights stay missing and are listed. Results always say "Other changes could also explain the difference." No statistical confidence is claimed.
+- **After a result:** continue this routine, observe for longer (+7 planned nights, same baseline), or choose another experiment.
+- **Recommendations** (`Core/Insights.swift → Recommender`): stated frustration (+30/+25/+20), bedtimes varying by ≥45 min (+25 bedtime consistency), typical bedtime after 12:30 AM (+10 screens), already tried (−40), already continuing (−100). Each applied rule produces the sentence shown to the user.
+- Thresholds live in `ComparisonRules` and are editable in Profile → Comparison rules. Each experiment keeps the rules it started with.
 
-## What works
+## Microphone sleep tracking
 
-- Onboarding (7 steps), no account, no paywall before you see your nights.
-- Morning check-in (Tired / Okay / Rested, skippable) that reveals last night's duration and a factual observation after answering.
-- Manual night logging/editing/deleting with source labels, "Edited" markers, a 30-night dot trend. Manual bed/wake times are a *logged window*, never measured sleep. Stages/awakenings appear only when a source supplied them; editing a night's times drops everything the source supplied.
-- **Apple Health** (read-only, sleep only): connect in onboarding or Settings → Sleep sources. Imports the last 30 nights on connect, and again every time the app comes to the foreground or you tap Sync now.
-- **Microphone sleep tracking**: Tonight → Start sleep tracking opens a dim Sleep mode. It keeps listening with the screen locked (background audio mode). In the morning, "I'm awake" estimates the night. If the app was closed overnight, Tonight offers to save what was recorded.
-- Five experiments with explanation, limitations, editable target, one daily yes/no question. One at a time. Setup, progress, pause/resume, stop, result, past experiments. Results are frozen when finished or stopped and stay accessible.
-- Result screen: baseline vs experiment average recorded sleep with night counts; rested mornings with separate denominators; adherence recorded separately; always "Other changes could also explain the difference."; longer / shorter / similar / insufficient / disagreement.
-- Premium gating: the first *complete* experiment is free (a result with "Not enough nights to tell" does not use it up; stopped ones don't count). Nights and results are never gated. Subscription preview is dismissible with unpriced Monthly/Annual placeholders and a disabled button.
-- Settings: reminders (real local notifications; permission is requested only when you turn it on), pause mode, comparison rules, data deletion, privacy, safety note.
-- Local persistence: one atomic JSON file in Application Support (`tonight-data.json`). An unreadable file is moved aside, not overwritten.
-- Dynamic Type (layouts reflow with `ViewThatFits`), VoiceOver labels/values on charts and dots, shapes + text in addition to colour, Reduce Motion respected via `calmAnimation`.
+- `Data/SleepRecorder.swift`: AVAudioEngine tap with `.record`/`.measurement`, background audio mode (`Config/Info.plist`) so it keeps listening with the screen locked. Each buffer becomes a loudness number and is discarded; only sound events per minute are stored, flushed every 30 s into `AppData.sleepSession` so a crash loses little.
+- `Core/SleepImport.swift → SoundSleepEstimator`: onset = first 15-minute mostly-quiet stretch, wake = end of the last one (active edges trimmed), awake periods = busy runs of ≥3 min in between; under 30 min of estimated sleep → nothing saved. No stages are ever estimated.
+- Thresholds (`SoundEstimatorRules`) are provisional and unvalidated against a watch.
 
-## Provisional comparison rules
+## Membership
 
-Defined in `Core/Models.swift` (`ComparisonRules`), editable in Settings → Comparison rules, and copied onto each experiment when it starts so later changes never rewrite a result. They are heuristics, not validated statistics.
+- Free: sleep history, manual logging, baseline observations, and the first complete experiment.
+- Premium: further guided experiments, result comparisons, ongoing personalised plans.
+- Test prices in `Config/Tonight.storekit`: Annual $49.99, Monthly $7.99, Lifetime $99.99. Product IDs in `PricingConfig`. No trials are configured or mentioned.
+- StoreKit 2 (`Data/Purchases.swift`): products, purchase with verification, `Transaction.updates`, restore (`AppStore.sync()`), Manage subscription sheet. Premium is shown only when a verified entitlement exists.
+- The dismissible premium offer appears at the end of onboarding, after the baseline, suggestion and plan.
 
-| Rule | Default |
-|---|---|
-| Valid night | A logged/recorded night between 2 h and 16 h whose wake day matches the morning after an experiment evening |
-| Aim for | 7 valid experiment nights |
-| Extend | Up to 7 more evenings when nights are missing (paused days don't count) |
-| Insufficient | < 5 valid experiment nights **or** < 5 baseline nights → "Not enough nights to tell" |
-| Baseline | Valid nights in the 14 mornings up to the start day, **frozen at start** |
-| "Similar" sleep | Averages within 20 min |
-| Rested comparison | Only mornings with a check-in; needs ≥ 3 on each side; differs at ≥ 15 percentage points |
-| Disagreement | Longer sleep but fewer rested mornings, or shorter sleep but more rested |
-| Adherence | Yes / No / No answer counted separately; **never** excludes a night |
+## Privacy and measurement
 
-Logic lives in `Core/ResultEngine.swift` (pure functions).
-
-## Sleep sources
-
-Comparisons use `Night.durationMinutes`: recorded/estimated **time asleep** when the source has it, otherwise the bed-to-wake window.
-
-**Apple Health** (`Data/HealthKitSleepProvider.swift` → `Core/SleepImport.swift`, `HealthSleepMapper`)
-- Records more than 2 h apart are separate nights; nights under 1 h (naps) are ignored; one night per wake day.
-- Time asleep, stages and awakenings come from **one** source per night, the one with the most time asleep, so a watch and a sleep app writing the same night aren't added together.
-- Bed/wake times come from "In bed" records when present. A night with only "In bed" (e.g. iPhone sleep schedule) gets no time-asleep value and is shown as a window.
-- iOS never tells apps whether read access was denied, so "no sleep found" is reported instead.
-
-**Microphone** (`Data/SleepRecorder.swift` → `SoundSleepEstimator`)
-- Audio is reduced on the audio thread to a loudness value per buffer and discarded. A sound event is a buffer ≥ 12 dB above an adaptive background level (2 s apart at most once). Only **events per minute** are kept, plus –1 for minutes with no audio (e.g. during a call).
-- Estimate (provisional, `SoundEstimatorRules`): a minute with ≥ 3 events is "active"; sleep starts at the first 15-minute stretch with ≤ 2 active minutes and ends after the last one; inside that span, runs of ≥ 3 active minutes are awake periods. Under 30 min estimated sleep → nothing saved. No sleep stages are ever estimated from sound.
-- The thresholds are untested guesses. Tune them against real nights (e.g. compared with an Apple Watch) before trusting the numbers.
-
-**One night per morning** (`NightMerger`)
-1. Nights you typed in or edited are never replaced.
-2. Sample nights are replaced by any real night.
-3. Apple Health with time asleep > microphone estimate > Apple Health time-in-bed only.
-4. A newer reading from the same source updates the old one.
+- All data is a local JSON file (`Application Support/tonight-data.json`, complete file protection). No account, no server.
+- Apple Health: read-only, sleep only. Microphone: no audio is recorded or saved, only per-minute counts. Export (JSON via share sheet) and delete all are in Profile.
+- Product measurement (`Data/Analytics.swift`) is a local event log behind `AnalyticsTracking`: onboarding completion, data-source selection, baseline availability, experiment selection/activation, check-ins, result views, second-experiment activation, paywall views, subscription conversion. Properties come from enums only, so sleep values, Health records and journal text can't be recorded. Main metric: completed personal sleep experiments, shown separately from any claim about sleep.
 
 ## Architecture
 
 ```
-Core/      Day, Models, ResultEngine, SleepImport (Health mapping, merge, sound estimate), Formatting   (no UI, no I/O)
-Data/      AppStore (@Observable), Persistence, SampleData, HealthKitSleepProvider, SleepRecorder, Integrations
-Config/    Info.plist (background audio), SleepTracker.entitlements (HealthKit)
-Theme/     Palette, fonts, card/button styles, dot-strip charts
-Features/  Onboarding, Tonight, Experiments, Nights, Settings
+Core/      Models, NightWindow, ResultEngine (pure), Recommender + Insights (pure), Day, Fmt, HealthSleepMapper + NightMerger
+Data/      AppStore (@Observable state + actions), Persistence, HealthKitSleepProvider, Purchases (StoreKit 2),
+           Analytics, Integrations (reminders, protocols), SampleData (demo scenarios)
+Features/  Onboarding, Tonight, Experiments, Journal, Insights, Profile (settings + paywall), Shared
+Theme/     Palette, typography, cards, buttons, charts
 ```
 
-## Unfinished integrations
+Integrations sit behind protocols (`SleepDataProviding`, `HealthAvailability`, `PurchaseProviding`, `ReminderScheduling`, `AnalyticsTracking`, `PersistenceStoring`). All summaries are computed from stored records.
 
-- **HealthKit on a device:** requires the HealthKit capability on your App ID. Xcode's automatic signing adds it from `Config/SleepTracker.entitlements` when you build to a device with your team. The Simulator has no sleep data unless you add some in its Health app.
-- **StoreKit 2:** not connected. `EntitlementProviding` is the seam. No products, prices, purchase, restore, or receipt handling exist; the preview intentionally shows no prices.
-- **Microphone estimate is unvalidated.** It hasn't been compared against a reference (watch or sleep lab) yet. It has also only been run in the Simulator (Mac microphone), not overnight on an iPhone. Check battery use and background survival on a real device before relying on it.
-- **Not built (by design for this build):** sleep scores, smart alarms, audio recording/playback, snore detection, AI chat, diagnosis, streaks, badges, ads, social.
-- **Known gaps:** no unit-test target yet (the engine and importers are pure and test-ready); no iPad-specific layout; no data export; bedtime-consistency experiment doesn't compute actual bedtime variance; no widget/Live Activity for an active recording.
+## Platform limitations
+
+- **Apple Health** needs a device with Health and the HealthKit capability enabled on the App ID. The simulator has no sleep data, so imports were checked with logic tests, not real watch data. iOS doesn't tell apps whether read access was granted; a declined permission looks like "no sleep found".
+- **Purchases** use the local StoreKit configuration in development. Real prices, tax and availability come from App Store Connect once products are created there.
+- **Reminders** are local notifications; their text never contains sleep data.
+- **Microphone** tracking is a rough, unvalidated estimate and goes beyond the written spec's MVP scope (added on request). Live recording failed in this machine's simulator (audio server RPC timeout), so it needs one real night on an iPhone to confirm background listening and battery use.
